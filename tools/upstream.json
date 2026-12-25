@@ -1,0 +1,102 @@
+{
+ "revision": "7bd2e7697a3cb5f74ff05bd718babdb927f8b60d",
+ "synced": "2026-12-25T21:40:04Z",
+ "files": {
+  "data/parquet/metadata_common_attributes.parquet": {
+   "size": 530076197,
+   "sha256": "2c38dfc93ae143bcb1727b53207f9f6bb82a53214b9410ce4762a70030e4e659"
+  },
+  "data/parquet/simplemaps.parquet": {
+   "size": 272432856,
+   "sha256": "a0a3496828c98ba300a358d1e59e228294a90f618b13d350c0999a3c19658cfe"
+  },
+  "data/parquet/contextual.parquet": {
+   "size": 287076555,
+   "sha256": "0ceca0bd9a63b629c254ceb3b2bd9c18fcf971a13aa1a3f0ebc70852854290a8"
+  },
+  "data/parquet/climate.parquet": {
+   "size": 272201380,
+   "sha256": "869e4a470dc9650726b5d3b90ad0d2890bd8651f96c851c0bb495e7f9e3ce6de"
+  },
+  "data/parquet/season.parquet": {
+   "size": 274280294,
+   "sha256": "28186785e7e38c2715af15d7e8ac989c1ffbba482f73ed81193172f1af0d0769"
+  },
+  "data/parquet/ephem.parquet": {
+   "size": 292929238,
+   "sha256": "f0ab05ce08a1859a68e80c7321249f475a8c17621858a98b5336d5ceac86916c"
+  },
+  "data/parquet/ghsl.parquet": {
+   "size": 272618441,
+   "sha256": "815a6d3ad257de9cb899931abf4e66f8be363472ae96cb920d9d347ac6cc27f6"
+  },
+  "data/parquet/gadm.parquet": {
+   "size": 275677362,
+   "sha256": "da3198c34e86ff9134eddbec3ac98b4b625d15fccc8b7250e881367bf153c512"
+  },
+  "data/parquet/h3.parquet": {
+   "size": 458715047,
+   "sha256": "eb8286dc5405ac2e7980ac44ce0410242398049f726b351d056e38112fdfdeca"
+  },
+  "data/parquet/osm.parquet": {
+   "size": 556973500,
+   "sha256": "8d5a55f57cdc3e27aea3bc2ce4278d8048424e9556d5f9530f2642ac236302eb"
+  },
+  "data/parquet/speed.parquet": {
+   "size": 597479251,
+   "sha256": "c181e49de6615aec877f79ac9c69e660ac4a5f8eb87e0cadbae56a2b7ccef416"
+  },
+  "data/parquet/perception.parquet": {
+   "size": 394758116,
+   "sha256": "77d1fd653b2c8c4f90bd1a97897804fdbd213b837f6fd5007e8bc00ef8f5cb11"
+  },
+  "data/parquet/places365.parquet": {
+   "size": 285312440,
+   "sha256": "44b26a5775544973cb73c374a71243cdfff66f6de04349aeeebbcd02843207e4"
+  },
+  "data/parquet/segmentation.parquet": {
+   "size": 1040809977,
+   "sha256": "b0c4b7ce43b3ef957bf2ea3d2c40a4321385077af8351edf371fb0a18d1b71a2"
+  },
+  "data/parquet/instances.parquet": {
+   "size": 459992374,
+   "sha256": "fa52cd7feb01ce8483a8934c85524e5d442a2d6618f60675d721799e22d590e2"
+  },
+  "data/parquet/metadata_mly1.parquet": {
+   "size": 430160127,
+   "sha256": "d3f2e662b5de6b5281ef7818a3577a3fa6b05c673b36e06bc887d94480b89478"
+  },
+  "data/parquet/metadata_mly2.parquet": {
+   "size": 712013730,
+   "sha256": "0f7a373d22208a3081b35a5467ec35992b3d5bab36667c25ef06296bd4623459"
+  },
+  "data/parquet/metadata_mly3.parquet": {
+   "size": 263461909,
+   "sha256": "2ce32a6df77708b2d9d4d674df86686c743ec7b0982717ed82eaa2f588f0f41c"
+  },
+  "data/parquet/metadata_mly4.parquet": {
+   "size": 1472951287,
+   "sha256": "82329fc19b4e127c1554ee8fa078e9200b558b788e6979c793b5cd57e629117b"
+  },
+  "data/parquet/metadata_mly5.parquet": {
+   "size": 442777427,
+   "sha256": "65d6ca760aec2d4e1fa13ed0de4f0480b0a70d435f465162e44ccf7482136f56"
+  },
+  "data/parquet/metadata_kv.parquet": {
+   "size": 117909037,
+   "sha256": "d53cec3b4d6902ef08842e675a8c561ec1801e4ca9e6fd4d7fa73f4f2072fbfc"
+  },
+  "info.csv": {
+   "size": 37101,
+   "sha256": "ad4fb01eb6ecba9cd36bbc5c05549e428835f7d914ef6d4d457a4ac3faed8743"
+  },
+  "cities688.csv": {
+   "size": 104820,
+   "sha256": "e290ce4ee7970a10717d2aec495f716258dbf5e34b7a3829292cfc7c02ba57e7"
+  },
+  "data/metadata_common_attributes.csv": {
+   "size": 2380705676,
+   "sha256": "848b8c20ccea1bd83555bdfec04cc043e8d86f6653ece9c3b49f5c8d3c000887"
+  }
+ }
+}

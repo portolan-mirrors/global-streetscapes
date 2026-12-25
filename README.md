@@ -1,97 +1,43 @@
-# Portolan Catalog Template
+# Global Streetscapes: Portolan mirror
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+A [Portolan](https://www.portolan-sdi.org/) catalog of [Global Streetscapes](https://ual.sg/project/global-streetscapes/),
+by the [Urban Analytics Lab](https://ual.sg/) of the National University of Singapore: the
+attributes of about 10 million crowdsourced street-level images from Mapillary and KartaView in
+688 cities, as one GeoParquet per city with point geometry, PMTiles, styles and agent guides.
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+- Catalog: <https://data.source.coop/portolan-mirrors/global-streetscapes/catalog.json>
+- Data browser: <https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/catalog.json>
+- Hosting page: <https://source.coop/portolan-mirrors/global-streetscapes>
+- Source: <https://huggingface.co/datasets/NUS-UAL/global-streetscapes> (the attribute tables, not gated)
+- Request: [portolan-data#210](https://github.com/portolan-sdi/portolan-data/issues/210)
 
-## Three kinds of file
-
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
-
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
-
-## Layout
-
-| Path | What it is |
-|---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tools/upload_data.py` | The data upload. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
-
-## Publish
-
-```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
-```
-
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
-
-## Upload the data
-
-The data is too large for git, so it lives outside `catalog/`.
-`tools/upload_data.py` carries it to the same bucket prefix. Set `data_dir` in
-`catalog.publish.yaml` to the directory that holds it.
-
-```bash
-python3 tools/upload_data.py            # dry run: what would change
-python3 tools/upload_data.py --confirm  # upload; needs AWS credentials
-```
-
-Both scripts share one set of rules. `upload_data.py` imports the sentinel
-guard, the content types, the change detection, and the upload pool from
-`publish.py`. It changes one thing, the directory it walks. Only the suffixes
-in its allow-list upload, so staged scratch files stay out of the bucket.
-
-## Test
-
-```bash
-python3 tests/run_all.py
-```
-
-| Gate | What it checks |
-|---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
-| `test_links.py` | Every relative link and asset href resolves |
-| `test_publish.py` | Nothing outside `catalog/` can be uploaded |
-| `test_upload_data.py` | Only staged files with an allowed suffix upload |
-| `test_stac_valid.py` | Valid STAC 1.1.0 and declared extensions, via `stac-node-validator` |
-| `test_conformance.py` | Portolan conformance, via `rashid` |
-
-Both validator gates fail when their tools are absent. CI installs both.
-For local runs, install them first (Node.js 22.12.0 or newer is required):
-
-```bash
-python -m pip install 'rashid>=0.5.2,<0.6.0'
-npm install --global stac-node-validator@2.0.0
-```
-
-## What this template does not decide
-
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
+The street-level images are not copied. Each row keeps its platform (`source`) and the platform's
+image id (`orig_id`, `sequence_id`, `sequence_index`).
 
 ## License
 
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+Data: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as the publisher released
+it; share-alike, so this derived GeoParquet is CC BY-SA 4.0 as well. Cite Hou et al. (2024),
+[doi:10.1016/j.isprsjprs.2024.06.023](https://doi.org/10.1016/j.isprsjprs.2024.06.023). The images
+keep the terms of Mapillary and KartaView. Code in `tools/` and `tests/`: Apache-2.0 ([LICENSE](LICENSE)).
+
+## How this mirror stays current
+
+The publisher updates the dataset rarely: the newest change on Hugging Face is of 2025-02-19 (the
+Parquet copies of the tables). A [weekly workflow](.github/workflows/sync.yml) asks the Hugging
+Face API for the sha256 of every file this mirror reads and compares them with
+[tools/upstream.json](tools/upstream.json). When nothing changed, the run ends and writes nothing.
+When a file changed, or the dataset became gated, it opens an issue in this repository. The
+rebuild joins 12 GB of tables and needs tens of GB of memory and temp space, more than a GitHub
+runner holds, so a maintainer runs it by hand as [AGENTS.md](AGENTS.md#rebuild-by-hand)
+describes; metadata then publishes on merge through the portolan-mirrors OIDC role.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `catalog/` | The published STAC tree: root, the `streetscapes` collection, subcatalogs by continent, country and admin area, one item per city |
+| `tools/` | Fetch, build, catalog generation, thumbnail, sync and publish scripts |
+| `tests/` | Gates: links, STAC schemas, rashid conformance, layout, documented queries, build and sync logic |
+
+See [AGENTS.md](AGENTS.md) for the rebuild, the publish path and the layout decisions.
