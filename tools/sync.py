@@ -21,7 +21,8 @@ uploads. tools/fetch.py fetches the revision in tools/upstream.json when no
 --revision is given.
 
 tools/upstream.json:
-  revision  the dataset revision the published files were built from
+  revision       the dataset revision the published files were built from
+  revision_date  the date of that revision's commit (YYYY-MM-DD)
   synced    when the published data last changed (UTC)
   files     path -> {size, sha256} for every file tools/fetch.py reads
 """

@@ -14,7 +14,7 @@ records, the revision the published files were built from):
 Each file is checked against the size and sha256 that the Hugging Face tree
 API lists for it at that revision; a file already present with the right
 hash is not downloaded again. Two downloads run at a time. Writes
-<src>/manifest.json (path, size, sha256, revision). No account or token is
+<src>/manifest.json (path, size, sha256, revision, revision_date). No account or token is
 used: the dataset is not gated.
 """
 from __future__ import annotations

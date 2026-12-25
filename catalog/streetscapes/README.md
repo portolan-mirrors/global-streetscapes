@@ -12,7 +12,7 @@ Global Streetscapes is "a comprehensive dataset of 10 million street-level image
 - **The images are not here.** The publisher's tables do not contain them, and this mirror does not copy them. Mapillary serves images through its API, which needs an access token; the [download guide](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images) says: "An access token is required to download data from Mapillary." See [AGENTS.md](AGENTS.md#finding-the-image).
 - **Model outputs are predictions.** `contextual`, `segmentation`, `instances`, `perception` and `places365` columns come from computer-vision models; info.csv says their "Accuracy depends on model performance".
 
-When: the images were captured between 1910 and 2024 (99% of them in 2015 or later), the paper was published in 2024, and this mirror is built from the Hugging Face revision of 2025-02-19 (`7bd2e76`).
+When: 99% of the images are dated 2015 to 2024; the recorded dates start in 1910 because some device clocks were wrong (see Known limitations). The paper was published in 2024, and this mirror is built from the Hugging Face revision of 2025-02-19 (`7bd2e76`).
 
 Rows by source: Mapillary (8,891,020); KartaView (1,113,531). Rows by continent: Europe (3,475,359); Asia (2,291,768); North America (2,105,003); South America (1,492,598); Africa (412,010); Oceania (227,813).
 

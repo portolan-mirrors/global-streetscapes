@@ -554,7 +554,7 @@ Global Streetscapes is "a comprehensive dataset of 10 million street-level image
 - **The images are not here.** The publisher's tables do not contain them, and this mirror does not copy them. Mapillary serves images through its API, which needs an access token; the [download guide]({gs.WIKI_IMAGES}) says: "An access token is required to download data from Mapillary." See [AGENTS.md](AGENTS.md#finding-the-image).
 - **Model outputs are predictions.** `contextual`, `segmentation`, `instances`, `perception` and `places365` columns come from computer-vision models; info.csv says their "Accuracy depends on model performance".
 
-When: the images were captured between {rep['start'][:4]} and {rep['end'][:4]} ({since2015:.0%} of them in 2015 or later), the paper was published in 2024, and this mirror is built from the Hugging Face revision of {up_date} (`{rep['revision'][:7]}`).
+When: {since2015:.0%} of the images are dated 2015 to {rep['end'][:4]}; the recorded dates start in {rep['start'][:4]} because some device clocks were wrong (see Known limitations). The paper was published in 2024, and this mirror is built from the Hugging Face revision of {up_date} (`{rep['revision'][:7]}`).
 
 Rows by source: {profile_line(prof['source'])}. Rows by continent: {profile_line(prof['continent'])}.
 
