@@ -1,0 +1,67 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-dominican-republic",
+ "title": "Dominican Republic: Global Streetscapes cities",
+ "description": "The 19,513 Global Streetscapes images in Dominican Republic, grouped by cities: 4 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/dominican-republic/catalog.json",
+   "type": "application/json",
+   "title": "Dominican Republic: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./dom-los-alcarrizos/dom-los-alcarrizos.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Los Alcarrizos, Ozama, Dominican Republic"
+  },
+  {
+   "rel": "item",
+   "href": "./dom-santo-domingo/dom-santo-domingo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santo Domingo, Ozama, Dominican Republic"
+  },
+  {
+   "rel": "item",
+   "href": "./dom-villa-altagracia/dom-villa-altagracia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Villa Altagracia, Valdesia, Dominican Republic"
+  },
+  {
+   "rel": "item",
+   "href": "./dom-yamasa/dom-yamasa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Yamasá, Higuamo, Dominican Republic"
+  }
+ ]
+}

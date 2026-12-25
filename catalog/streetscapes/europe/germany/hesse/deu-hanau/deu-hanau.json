@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "deu-hanau",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     8.898926,
+     50.120588
+    ],
+    [
+     8.920888,
+     50.120588
+    ],
+    [
+     8.920888,
+     50.134664
+    ],
+    [
+     8.898926,
+     50.134664
+    ],
+    [
+     8.898926,
+     50.120588
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  8.898926,
+  50.120588,
+  8.920888,
+  50.134664
+ ],
+ "properties": {
+  "title": "Street-level images in Hanau, Hesse, Germany",
+  "description": "The 8,541 Global Streetscapes images that the publisher assigned to Hanau (Germany, simplemaps city_id 1276550409): 8,541 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-05-08T13:29:14Z",
+  "end_datetime": "2022-12-02T13:32:07Z",
+  "table:row_count": 8541,
+  "streetscapes:city_id": 1276550409,
+  "streetscapes:city": "Hanau",
+  "streetscapes:country": "Germany",
+  "streetscapes:iso3": "DEU",
+  "streetscapes:admin_name": "Hesse",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/deu-hanau.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Hanau, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3935447,
+   "file:checksum": "12202623058edb547f66d7b2fa07f71a28def4a0cebe8f58d8fd63a0e72c72412b0b",
+   "table:row_count": 8541,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/hesse/deu-hanau/deu-hanau.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hanau, Hesse, Germany"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

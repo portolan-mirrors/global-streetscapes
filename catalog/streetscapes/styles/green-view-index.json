@@ -1,0 +1,65 @@
+{
+ "version": 8,
+ "name": "Global Streetscapes: Green view index",
+ "metadata": {
+  "portolan:collection": "streetscapes",
+  "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over."
+ },
+ "sources": {
+  "streetscapes": {
+   "type": "vector",
+   "url": "pmtiles://../streetscapes.pmtiles",
+   "attribution": "Global Streetscapes, Urban Analytics Lab, National University of Singapore (CC BY-SA 4.0); street-level imagery from Mapillary and KartaView"
+  }
+ },
+ "layers": [
+  {
+   "id": "green-view-index-points",
+   "type": "circle",
+   "source": "streetscapes",
+   "source-layer": "streetscapes",
+   "paint": {
+    "circle-color": [
+     "step",
+     [
+      "coalesce",
+      [
+       "get",
+       "gvi"
+      ],
+      0
+     ],
+     "#ffffcc",
+     0.05,
+     "#d9f0a3",
+     0.1,
+     "#addd8e",
+     0.2,
+     "#78c679",
+     0.3,
+     "#31a354",
+     0.4,
+     "#006837"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     0,
+     2,
+     6,
+     2.2,
+     10,
+     2.8,
+     14,
+     4.5
+    ],
+    "circle-opacity": 0.8
+   }
+  }
+ ]
+}

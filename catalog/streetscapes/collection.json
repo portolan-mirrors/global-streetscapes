@@ -1,0 +1,2049 @@
+{
+ "type": "Collection",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+ ],
+ "id": "streetscapes",
+ "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city",
+ "description": "Global Streetscapes, by the [Urban Analytics Lab](https://ual.sg/) of the National University of Singapore, describes 10,004,551 crowdsourced street-level images from Mapillary and KartaView in 688 cities of 210 countries, with 352 columns per image: capture metadata, the city and administrative area, climate zone, degree of urbanisation, the nearest OpenStreetMap street, speed along the capture sequence, and what computer-vision models see in the image (pixel shares of 65 classes, object counts, weather, lighting, scene type and perceived safety). Here the publisher's 21 tables are joined on `uuid` into one GeoParquet per city with a point geometry. The images are not copied: each row keeps its platform image id. Read the [agent guide](AGENTS.md) before you query.",
+ "license": "CC-BY-SA-4.0",
+ "keywords": [
+  "street view imagery",
+  "street-level imagery",
+  "urban analytics",
+  "GeoAI",
+  "Mapillary",
+  "KartaView",
+  "computer vision",
+  "green view index",
+  "volunteered geographic information",
+  "cities"
+ ],
+ "providers": [
+  {
+   "name": "Urban Analytics Lab, National University of Singapore",
+   "description": "Produced Global Streetscapes: collected the images' metadata from Mapillary and KartaView, and computed the attributes.",
+   "roles": [
+    "producer",
+    "licensor"
+   ],
+   "url": "https://ual.sg/"
+  },
+  {
+   "name": "Mapillary and KartaView contributors",
+   "description": "Captured and shared the street-level images the attributes describe. The images stay on the platforms and are not part of this mirror.",
+   "roles": [
+    "producer"
+   ],
+   "url": "https://www.mapillary.com/"
+  },
+  {
+   "name": "Portolan Mirrors",
+   "description": "Joins the publisher's 21 attribute tables on uuid into one GeoParquet per city with point geometry, builds the map tiles, styles and documentation, and hosts the mirror on Source Cooperative.",
+   "roles": [
+    "processor",
+    "host"
+   ],
+   "url": "https://github.com/portolan-mirrors/global-streetscapes",
+   "email": "nissim@radiant.earth"
+  }
+ ],
+ "attribution": "Global Streetscapes, Urban Analytics Lab, National University of Singapore (CC BY-SA 4.0); street-level imagery from Mapillary and KartaView",
+ "sci:citation": "Hou Y, Quintana M, Khomiakov M, Yap W, Ouyang J, Ito K, Wang Z, Zhao T, Biljecki F (2024): Global Streetscapes — A comprehensive dataset of 10 million street-level images across 688 cities for urban science and analytics. ISPRS Journal of Photogrammetry and Remote Sensing 215: 216-238. doi:10.1016/j.isprsjprs.2024.06.023",
+ "extent": {
+  "spatial": {
+   "bbox": [
+    [
+     -175.208926,
+     -54.283376,
+     178.439931,
+     78.220026
+    ]
+   ]
+  },
+  "temporal": {
+   "interval": [
+    [
+     "1910-07-01T12:00:00Z",
+     "2024-05-07T23:59:37Z"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-25T21:40:04Z",
+ "processing_notes": "tools/fetch.py downloads data/parquet/<table>.parquet for the 21 tables, info.csv, cities688.csv and data/metadata_common_attributes.csv from the Hugging Face dataset NUS-UAL/global-streetscapes at revision 7bd2e7697a3cb5f74ff05bd718babdb927f8b60d, checking each file's sha256 against the revision's LFS listing. tools/build_data.py joins the tables on uuid (left joins from metadata_common_attributes, one row per image; it stops on a repeated uuid, an orphan uuid, or a source or orig_id that differs from the base table), renames the columns two tables share (osm tunnel and bridge to tunnel_1 and bridge_1, as the publisher's combined streetscapes.parquet names them; gadm COUNTRY to gadm_COUNTRY; the 65 instances class columns get the prefix instances_), replaces lat and lon with a point geometry, and takes datetime_local from the CSV, because the Parquet copy keeps the UTC instant and drops the local offset. It writes one GeoParquet 1.1 (zstd, bbox covering) per simplemaps city, rows sorted along a Hilbert curve over the city's extent, and stops when a city's row count differs from img_count in cities688.csv. Tiles: tippecanoe, zoom 0 to 14, base zoom 10, drop rate 2. Last data change: 2026-12-25T21:40:04Z.",
+ "assets": {
+  "items": {
+   "href": "./items.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Item index (stac-geoparquet)",
+   "description": "One row per city item, with its data asset, bbox and time span: the stac-geoparquet mirror of the item JSON.",
+   "roles": [
+    "collection-mirror"
+   ],
+   "file:size": 187108,
+   "file:checksum": "1220e55e798f7655d7771b15614362566e52888288d192fae3c5fd22a8ed2f8fb4bd"
+  },
+  "pmtiles": {
+   "href": "./streetscapes.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "Image points, PMTiles (layer: streetscapes)",
+   "description": "Vector tiles of every image point, zoom 0 to 14; below zoom 10 tippecanoe keeps a thinned sample, so dense cities show fewer points than they hold. Carries only `uuid`, `source`, `year`, `city`, `country`, `platform`, `gvi` (`gvi` is `green_view_index` rounded to 3 decimals); query the GeoParquet for the rest.",
+   "roles": [
+    "visual",
+    "overview"
+   ],
+   "file:size": 222921216,
+   "file:checksum": "1220389eae97ff15383b9093c581561e5a5419cd0a03fd77dd1f3073fc3c47b1ef35",
+   "pmtiles:layers": [
+    "streetscapes"
+   ]
+  },
+  "style-image-source": {
+   "href": "./styles/image-source.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "Image source: Mapillary or KartaView",
+   "description": "Each image point coloured by the platform it comes from: Mapillary green, KartaView purple.",
+   "roles": [
+    "style",
+    "default"
+   ],
+   "file:size": 1065,
+   "file:checksum": "12204ad29830a6b3891fc284b9c792680456dbc5fb93f0fed127851f38931393a568"
+  },
+  "style-green-view-index": {
+   "href": "./styles/green-view-index.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "Green view index",
+   "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over.",
+   "roles": [
+    "style"
+   ],
+   "file:size": 1204,
+   "file:checksum": "1220a4e8e90403edc9288942e3aefb746118bcdb49889c34e152aa86bd3fb7de0cb7"
+  },
+  "style-capture-year": {
+   "href": "./styles/capture-year.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "Capture year",
+   "description": "Year in which each image was taken, in five bands: before 2015, 2015 to 2017, 2018 to 2019, 2020 to 2021, and 2022 or later.",
+   "roles": [
+    "style"
+   ],
+   "file:size": 1111,
+   "file:checksum": "122002e943a22dc7c5688bb2924719545df6eb47d2a6c641f6b50b77104e2c7cd530"
+  },
+  "thumbnail": {
+   "href": "./thumbnail.png",
+   "type": "image/png",
+   "title": "Image points by source, over a light basemap",
+   "description": "Render of the default style (image source) at the collection's extent.",
+   "roles": [
+    "thumbnail"
+   ],
+   "file:size": 174240,
+   "file:checksum": "122099ac993cb46fff7dd1c998d952cc849d082a853789b936161baa86a64047b118"
+  }
+ },
+ "item_assets": {
+  "data": {
+   "type": "application/vnd.apache.parquet",
+   "roles": [
+    "data"
+   ],
+   "title": "Images of one city, GeoParquet"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Collection README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Collection agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "via",
+   "href": "https://ual.sg/project/global-streetscapes/",
+   "type": "text/html",
+   "title": "Global Streetscapes project page, NUS UAL"
+  },
+  {
+   "rel": "cite-as",
+   "href": "https://doi.org/10.1016/j.isprsjprs.2024.06.023",
+   "type": "text/html",
+   "title": "Hou et al. 2024, ISPRS J. Photogramm. Remote Sens. 215: 216-238"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  },
+  {
+   "rel": "pmtiles",
+   "href": "./streetscapes.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "Image points, PMTiles (layer: streetscapes)",
+   "pmtiles:layers": [
+    "streetscapes"
+   ]
+  },
+  {
+   "rel": "child",
+   "href": "./africa/catalog.json",
+   "type": "application/json",
+   "title": "Africa: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./asia/catalog.json",
+   "type": "application/json",
+   "title": "Asia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./europe/catalog.json",
+   "type": "application/json",
+   "title": "Europe: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./north-america/catalog.json",
+   "type": "application/json",
+   "title": "North America: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./oceania/catalog.json",
+   "type": "application/json",
+   "title": "Oceania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-america/catalog.json",
+   "type": "application/json",
+   "title": "South America: Global Streetscapes cities"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/collection.json",
+   "type": "text/html",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ],
+ "table:columns": [
+  {
+   "name": "uuid",
+   "type": "string",
+   "description": "Universally Unique IDentifier, unique for every image"
+  },
+  {
+   "name": "source",
+   "type": "string",
+   "description": "Source of the image, either Mapillary or KartaView"
+  },
+  {
+   "name": "orig_id",
+   "type": "int64",
+   "description": "Original ID of the image as specified by Mapillary or KartaView"
+  },
+  {
+   "name": "datetime_local",
+   "type": "datetime",
+   "description": "Local date and time at which the image was captured, as the publisher's metadata_common_attributes.csv gives it (the CSV value without its UTC offset). The publisher's Parquet copy stores the same instant in UTC with the offset dropped; this column restores the local clock time, so it agrees with year, month, day and hour."
+  },
+  {
+   "name": "datetime_utc",
+   "type": "datetime",
+   "description": "The capture instant in UTC: datetime_local minus the UTC offset written in metadata_common_attributes.csv. Added by this mirror."
+  },
+  {
+   "name": "year",
+   "type": "int64",
+   "description": "The year in which the image was taken"
+  },
+  {
+   "name": "month",
+   "type": "int64",
+   "description": "The month in which the image was taken"
+  },
+  {
+   "name": "day",
+   "type": "int64",
+   "description": "The day in which the image was taken"
+  },
+  {
+   "name": "hour",
+   "type": "int64",
+   "description": "The hour in which the image was taken"
+  },
+  {
+   "name": "width",
+   "type": "float64",
+   "description": "Width of the image"
+  },
+  {
+   "name": "height",
+   "type": "float64",
+   "description": "Height of the image"
+  },
+  {
+   "name": "heading",
+   "type": "float64",
+   "description": "Heading direction of the image, based on compass direction, in degrees"
+  },
+  {
+   "name": "projection_type",
+   "type": "string",
+   "description": "Projection type of the image (i.e. perspective, spherical, fisheye, equirectangular, etc.)"
+  },
+  {
+   "name": "hFoV",
+   "type": "float64",
+   "description": "Horizontal field of view (for Mapillary images: calculated using focal ratio and image dimensions; for KartaView images: directly obtained from metadata)"
+  },
+  {
+   "name": "vFoV",
+   "type": "float64",
+   "description": "Vertical field of view (for Mapillary images: calculated using focal ratio and image dimensions; for KartaView images: directly obtained from metadata)"
+  },
+  {
+   "name": "sequence_index",
+   "type": "int64",
+   "description": "The order index of the image in its sequence"
+  },
+  {
+   "name": "sequence_id",
+   "type": "string",
+   "description": "Sequence ID of the image specified by Mapillary / KartaView"
+  },
+  {
+   "name": "sequence_img_count",
+   "type": "int64",
+   "description": "Number of images available in the sequence"
+  },
+  {
+   "name": "city",
+   "type": "string",
+   "description": "The name of the city/town as a Unicode string (e.g. Goiânia)"
+  },
+  {
+   "name": "city_ascii",
+   "type": "string",
+   "description": "The name of the city/town as an ASCII string (e.g. Goiania). Left blank if ASCII representation is not possible."
+  },
+  {
+   "name": "city_id",
+   "type": "int64",
+   "description": "A 10-digit unique id generated by SimpleMaps"
+  },
+  {
+   "name": "city_lat",
+   "type": "float64",
+   "description": "The latitude of the city/town"
+  },
+  {
+   "name": "city_lon",
+   "type": "float64",
+   "description": "The longitude of the city/town"
+  },
+  {
+   "name": "country",
+   "type": "string",
+   "description": "The name of the city/town's country"
+  },
+  {
+   "name": "iso2",
+   "type": "string",
+   "description": "The alpha-2 iso code of the country"
+  },
+  {
+   "name": "iso3",
+   "type": "string",
+   "description": "The alpha-3 iso code of the country"
+  },
+  {
+   "name": "admin_name",
+   "type": "string",
+   "description": "The name of the highest level administration region of the city town (e.g. a US state or Canadian province). Possibly blank."
+  },
+  {
+   "name": "capital",
+   "type": "string",
+   "description": "Blank string if not a capital, otherwise: primary - country's capital (e.g. Washington D.C.), admin - first-level admin capital (e.g. Little Rock, AR), minor - lower-level admin capital (e.g. Fayetteville, AR)"
+  },
+  {
+   "name": "population",
+   "type": "float64",
+   "description": "An estimate of the city's urban population. Only available for some (prominent) cities. If the urban population is not available, the municipal population is used."
+  },
+  {
+   "name": "continent",
+   "type": "string",
+   "description": "The continent the image is located at"
+  },
+  {
+   "name": "glare",
+   "type": "boolean",
+   "description": "Indicates the presence of glare in the image"
+  },
+  {
+   "name": "lighting_condition",
+   "type": "string",
+   "description": "Indicates the lighting condition in the image (e.g. day/night/dawn or dusk)"
+  },
+  {
+   "name": "pano_status",
+   "type": "boolean",
+   "description": "Indicates whether the image is panoramic"
+  },
+  {
+   "name": "platform",
+   "type": "string",
+   "description": "Indicates the type of platform/road the image was taken from (e.g. driving surface, walking surface, etc.)"
+  },
+  {
+   "name": "quality",
+   "type": "string",
+   "description": "Indicates the level of quality of the image as observed by the labeller (good/slightly poor/very poor)"
+  },
+  {
+   "name": "reflection",
+   "type": "boolean",
+   "description": "Indicates the presence of windshield reflection in the image"
+  },
+  {
+   "name": "view_direction",
+   "type": "string",
+   "description": "Indicates the viewing direction of the image (e.g. front/sideways), not applicable to panoramic images (pano_status==True)"
+  },
+  {
+   "name": "weather",
+   "type": "string",
+   "description": "Indicates the weather condition in the image"
+  },
+  {
+   "name": "koppen_geiger_zone",
+   "type": "string",
+   "description": "A zone code to identify the Koppen climate zone"
+  },
+  {
+   "name": "zone_description",
+   "type": "string",
+   "description": "Short description of the climate zone"
+  },
+  {
+   "name": "season",
+   "type": "string",
+   "description": "Denotes which season the image is taken in: tropical, spring, summer, autumn, or winter"
+  },
+  {
+   "name": "timezone",
+   "type": "string",
+   "description": "Timezone of the location where the image was captured"
+  },
+  {
+   "name": "utc_offset_s",
+   "type": "float64",
+   "description": "UTC offset in seconds at the location where the image was captured"
+  },
+  {
+   "name": "calculated_day_night",
+   "type": "string",
+   "description": "Indicates whether the image was taken in day time or night time, calculated using PyEphem. For the polar regions, 'polar day' or 'polar night' might apply depending on the season."
+  },
+  {
+   "name": "hrs_aft_sunrise",
+   "type": "float64",
+   "description": "The number of hours after sunrise when the image was captured: negative values indicate the number of hours before sunrise"
+  },
+  {
+   "name": "hrs_aft_sunset",
+   "type": "float64",
+   "description": "The number of hours after sunset when the image was captured: negative values indicate the number of hours before sunset"
+  },
+  {
+   "name": "urban_code",
+   "type": "int64",
+   "description": "A two-digit code that identifies the GHSL settlement typology: 30 - urban centre, 23 - dense urban cluster, 22 - semi-dense urban cluster, 21 - suburban or peri-urban, 13 - rural cluster, 12 - low density rural, 11 - very low density rural, 10 - water"
+  },
+  {
+   "name": "urban_term",
+   "type": "string",
+   "description": "The GHSL settlement typology term associated with the code"
+  },
+  {
+   "name": "GID_0",
+   "type": "string",
+   "description": "Unique ID at level 0 (country), using ISO 3166-1 alpha-3 country code when available"
+  },
+  {
+   "name": "gadm_COUNTRY",
+   "type": "string",
+   "description": "Country Name in English (upstream column gadm.COUNTRY, renamed to avoid a clash)"
+  },
+  {
+   "name": "CC_1",
+   "type": "string",
+   "description": "Uniqe ID of the level 1 state/province/equivalent within the country"
+  },
+  {
+   "name": "ENGTYPE_1",
+   "type": "string",
+   "description": "Administrative type in English (following commonly used translations), at level 1"
+  },
+  {
+   "name": "GID_1",
+   "type": "string",
+   "description": "Unique ID at level 1 (state/province/equivalent)"
+  },
+  {
+   "name": "HASC_1",
+   "type": "string",
+   "description": "HASC (a unique ID from Statoids) at level 1"
+  },
+  {
+   "name": "ISO_1",
+   "type": "string",
+   "description": "ISO 3166-2 code of the level 1 state/province/equivalent"
+  },
+  {
+   "name": "NAME_1",
+   "type": "string",
+   "description": "Official name in latin script, at level 1"
+  },
+  {
+   "name": "NL_NAME_1",
+   "type": "string",
+   "description": "Non-Latin name. Official name in a non-latin script (e.g. Arabic, Chinese, Russian, Korean), at level 1"
+  },
+  {
+   "name": "TYPE_1",
+   "type": "string",
+   "description": "Administrative type in local language, at level 1"
+  },
+  {
+   "name": "VARNAME_1",
+   "type": "string",
+   "description": "Variant name. Alternate names in usage for the place, separated by pipes |, at level 1"
+  },
+  {
+   "name": "CC_2",
+   "type": "string",
+   "description": "Uniqe ID of the level 2 county/district/equivalent within the country"
+  },
+  {
+   "name": "ENGTYPE_2",
+   "type": "string",
+   "description": "Administrative type in English (following commonly used translations), at level 2"
+  },
+  {
+   "name": "GID_2",
+   "type": "string",
+   "description": "Unique ID at level 2 (county/district/equivalent)"
+  },
+  {
+   "name": "HASC_2",
+   "type": "string",
+   "description": "HASC (a unique ID from Statoids) at level 2"
+  },
+  {
+   "name": "NAME_2",
+   "type": "string",
+   "description": "Official name in latin script, at level 2"
+  },
+  {
+   "name": "NL_NAME_2",
+   "type": "string",
+   "description": "Non-Latin name. Official name in a non-latin script (e.g. Arabic, Chinese, Russian, Korean), at level 2"
+  },
+  {
+   "name": "TYPE_2",
+   "type": "string",
+   "description": "Administrative type in local language, at level 2"
+  },
+  {
+   "name": "VARNAME_2",
+   "type": "string",
+   "description": "Variant name. Alternate names in usage for the place, separated by pipes |, at level 2"
+  },
+  {
+   "name": "CC_3",
+   "type": "string",
+   "description": "Uniqe ID of the level 3 commune/municipality/equivalent within the country"
+  },
+  {
+   "name": "ENGTYPE_3",
+   "type": "string",
+   "description": "Administrative type in English (following commonly used translations), at level 3"
+  },
+  {
+   "name": "GID_3",
+   "type": "string",
+   "description": "Unique ID at level 3 (commune/municipality/equivalent)"
+  },
+  {
+   "name": "HASC_3",
+   "type": "string",
+   "description": "HASC (a unique ID from Statoids) at level 3"
+  },
+  {
+   "name": "NAME_3",
+   "type": "string",
+   "description": "Official name in latin script, at level 3"
+  },
+  {
+   "name": "NL_NAME_3",
+   "type": "string",
+   "description": "Non-Latin name. Official name in a non-latin script (e.g. Arabic, Chinese, Russian, Korean), at level 3"
+  },
+  {
+   "name": "TYPE_3",
+   "type": "string",
+   "description": "Administrative type in local language, at level 3"
+  },
+  {
+   "name": "VARNAME_3",
+   "type": "string",
+   "description": "Variant name. Alternate names in usage for the place, separated by pipes |, at level 3"
+  },
+  {
+   "name": "CC_4",
+   "type": "float64",
+   "description": "Uniqe ID of the level 4 adminstrative areas within the country"
+  },
+  {
+   "name": "ENGTYPE_4",
+   "type": "string",
+   "description": "Administrative type in English (following commonly used translations), at level 4"
+  },
+  {
+   "name": "GID_4",
+   "type": "string",
+   "description": "Unique ID at level 4"
+  },
+  {
+   "name": "NAME_4",
+   "type": "string",
+   "description": "Official name in latin script, at level 4"
+  },
+  {
+   "name": "TYPE_4",
+   "type": "string",
+   "description": "Administrative type in local language, at level 4"
+  },
+  {
+   "name": "VARNAME_4",
+   "type": "string",
+   "description": "Variant name. Alternate names in usage for the place, separated by pipes |, at level 4"
+  },
+  {
+   "name": "CC_5",
+   "type": "string",
+   "description": "Uniqe ID of the level 5 adminstrative areas within the country"
+  },
+  {
+   "name": "ENGTYPE_5",
+   "type": "string",
+   "description": "Administrative type in English (following commonly used translations), at level 5"
+  },
+  {
+   "name": "GID_5",
+   "type": "string",
+   "description": "Unique ID at level 5"
+  },
+  {
+   "name": "NAME_5",
+   "type": "string",
+   "description": "Official name in latin script, at level 5"
+  },
+  {
+   "name": "TYPE_5",
+   "type": "string",
+   "description": "Administrative type in local language, at level 5"
+  },
+  {
+   "name": "h3_0",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 0 (average edge length = 1281.256011 km)"
+  },
+  {
+   "name": "h3_1",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 1 (average edge length = 483.0568391 km)"
+  },
+  {
+   "name": "h3_2",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 2 (average edge length = 182.5129565 km)"
+  },
+  {
+   "name": "h3_3",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 3 (average edge length = 68.97922179 km)"
+  },
+  {
+   "name": "h3_4",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 4 (average edge length = 26.07175968 km)"
+  },
+  {
+   "name": "h3_5",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 5 (average edge length = 9.854090990 km)"
+  },
+  {
+   "name": "h3_6",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 6 (average edge length = 3.724532667 km)"
+  },
+  {
+   "name": "h3_7",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 7 (average edge length = 1.406475763 km)"
+  },
+  {
+   "name": "h3_8",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 8 (average edge length = 0.531414010 km)"
+  },
+  {
+   "name": "h3_9",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 9 (average edge length = 0.200786148 km)"
+  },
+  {
+   "name": "h3_10",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 10 (average edge length = 0.075863783 km)"
+  },
+  {
+   "name": "h3_11",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 11 (average edge length = 0.028663897 km)"
+  },
+  {
+   "name": "h3_12",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 12 (average edge length = 0.010830188 km)"
+  },
+  {
+   "name": "h3_13",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 13 (average edge length = 0.004092010 km)"
+  },
+  {
+   "name": "h3_14",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 14 (average edge length = 0.001546100 km)"
+  },
+  {
+   "name": "h3_15",
+   "type": "string",
+   "description": "Unique index of the hexagonal cell containing the location of the image, at level 15 (average edge length = 0.000584169 km)"
+  },
+  {
+   "name": "snap_dist",
+   "type": "float64",
+   "description": "The distance between the location of the image and the nearest road to it"
+  },
+  {
+   "name": "u",
+   "type": "float64",
+   "description": "Unique identifier of the end node associated with the edge"
+  },
+  {
+   "name": "v",
+   "type": "float64",
+   "description": "Unique identifier of the other end node associated with the edge"
+  },
+  {
+   "name": "key",
+   "type": "float64",
+   "description": "A value that differentiates between parallel edges using the same u,v pair"
+  },
+  {
+   "name": "osmid",
+   "type": "string",
+   "description": "ID(s) of the OSM streets associated with the edge"
+  },
+  {
+   "name": "oneway",
+   "type": "boolean",
+   "description": "A flag that indicates whether the edge is one-way"
+  },
+  {
+   "name": "lanes",
+   "type": "string",
+   "description": "Number of lanes associated with the edge"
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "description": "Street names associated with the edge"
+  },
+  {
+   "name": "highway",
+   "type": "string",
+   "description": "Type of road associated with the edge (e.g. primary, secondary, residential, footway, cycleway, etc.)"
+  },
+  {
+   "name": "type_highway",
+   "type": "string",
+   "description": "Type of road associated with the edge in terms of whether it's for driving, cycling, walking, or others"
+  },
+  {
+   "name": "maxspeed",
+   "type": "string",
+   "description": "Maximum speed limit associated with the edge"
+  },
+  {
+   "name": "junction",
+   "type": "string",
+   "description": "Indicates the type of junction associated with the edge"
+  },
+  {
+   "name": "length",
+   "type": "float64",
+   "description": "length of the edge"
+  },
+  {
+   "name": "from",
+   "type": "float64",
+   "description": "Unique identifier of the 'from' node associated with the edge (either u or v)"
+  },
+  {
+   "name": "to",
+   "type": "float64",
+   "description": "Unique identifier of the 'to' node associated with the edge (either u or v)"
+  },
+  {
+   "name": "ref",
+   "type": "string",
+   "description": "Reference number or code for roads, highway exits, routes, entrances to big buildings etc"
+  },
+  {
+   "name": "tunnel_1",
+   "type": "string",
+   "description": "Indicates whether the road is passing a tunnel and/or the type of tunnel (upstream column osm.tunnel, renamed to avoid a clash)"
+  },
+  {
+   "name": "bridge_1",
+   "type": "string",
+   "description": "Indicates whether the road is on a bridge and/or the type of bridge (upstream column osm.bridge, renamed to avoid a clash)"
+  },
+  {
+   "name": "service",
+   "type": "string",
+   "description": "Indicates whether the road is a service road and/or the type of service road"
+  },
+  {
+   "name": "access",
+   "type": "string",
+   "description": "Indicates legal permissions/restrictions of the accessibility of the road"
+  },
+  {
+   "name": "road_width",
+   "type": "string",
+   "description": "Width of the road from kerb to kerb"
+  },
+  {
+   "name": "area",
+   "type": "boolean",
+   "description": "Indicates whether the way is closed and used to define an area"
+  },
+  {
+   "name": "est_width",
+   "type": "string",
+   "description": "Estimated width of the road from kerb to kerb"
+  },
+  {
+   "name": "reversed",
+   "type": "string",
+   "description": "Indicates roads that alternate between different directions regularly but infrequently, typically only a few times a day"
+  },
+  {
+   "name": "seq_dist_m",
+   "type": "float64",
+   "description": "Distance of the image's sequence in metres"
+  },
+  {
+   "name": "seq_dist_km",
+   "type": "float64",
+   "description": "Distance of the image's sequence in kilometres"
+  },
+  {
+   "name": "seq_time_hr",
+   "type": "float64",
+   "description": "Time duration of the image's sequence in hours"
+  },
+  {
+   "name": "seq_speed_kph",
+   "type": "float64",
+   "description": "Average speed of the image's sequence in km/h, calculated as the ratio of seq_dist_km to seq_time_hr"
+  },
+  {
+   "name": "seq_img_count",
+   "type": "int64",
+   "description": "The count of images in the image's sequence"
+  },
+  {
+   "name": "segmt_speed_mean_kph",
+   "type": "float64",
+   "description": "The mean of all segment speeds in the image's sequence (segment is the interval between each pair of consecutive points in a sequence)"
+  },
+  {
+   "name": "segmt_speed_var_kph2",
+   "type": "float64",
+   "description": "The variance of all segment speeds in the image's sequence"
+  },
+  {
+   "name": "segmt_speed_max_kph",
+   "type": "float64",
+   "description": "The maximum of all segment speeds in the image's sequence"
+  },
+  {
+   "name": "segmt_speed_max5_mean_kph",
+   "type": "float64",
+   "description": "The mean of the top five segment speeds in the image's sequence"
+  },
+  {
+   "name": "distance_from_prev_m",
+   "type": "float64",
+   "description": "Distance between the image and the previous image in metres"
+  },
+  {
+   "name": "distance_from_prev_km",
+   "type": "float64",
+   "description": "Distance between the image and the previous image in kilometres"
+  },
+  {
+   "name": "time_from_prev_s",
+   "type": "float64",
+   "description": "Time duration between the image and the prvious image in seconds"
+  },
+  {
+   "name": "time_from_prev_hr",
+   "type": "float64",
+   "description": "Time duration between the image and the prvious image in hours"
+  },
+  {
+   "name": "avg_speed_from_prev_kph",
+   "type": "float64",
+   "description": "Average speed between the image and the previous image in km/h, calculated as the ratio of distance_from_prev_km to time_from_prev_hr"
+  },
+  {
+   "name": "Beautiful",
+   "type": "float64",
+   "description": "Score for 'beautiful' (in scale of 0-10)"
+  },
+  {
+   "name": "Boring",
+   "type": "float64",
+   "description": "Score for 'Boring' (in scale of 0-10)"
+  },
+  {
+   "name": "Depressing",
+   "type": "float64",
+   "description": "Score for 'Depressing' (in scale of 0-10)"
+  },
+  {
+   "name": "Lively",
+   "type": "float64",
+   "description": "Score for 'lively' (in scale of 0-10)"
+  },
+  {
+   "name": "Safe",
+   "type": "float64",
+   "description": "Score for 'safe' (in scale of 0-10)"
+  },
+  {
+   "name": "Wealthy",
+   "type": "float64",
+   "description": "Score for 'Wealthy' (in scale of 0-10)"
+  },
+  {
+   "name": "place",
+   "type": "string",
+   "description": "The type of place or scene classified for the image (info.csv lists this field as 'Safe')"
+  },
+  {
+   "name": "Bird",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bird"
+  },
+  {
+   "name": "Ground-Animal",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Ground-Animal"
+  },
+  {
+   "name": "Curb",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Curb"
+  },
+  {
+   "name": "Fence",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Fence"
+  },
+  {
+   "name": "Guard-Rail",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Guard-Rail"
+  },
+  {
+   "name": "Barrier",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Barrier"
+  },
+  {
+   "name": "Wall",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Wall"
+  },
+  {
+   "name": "Bike-Lane",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bike-Lane"
+  },
+  {
+   "name": "Crosswalk---Plain",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Crosswalk---Plain"
+  },
+  {
+   "name": "Curb-Cut",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Curb-Cut"
+  },
+  {
+   "name": "Parking",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Parking"
+  },
+  {
+   "name": "Pedestrian-Area",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Pedestrian-Area"
+  },
+  {
+   "name": "Rail-Track",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Rail-Track"
+  },
+  {
+   "name": "Road",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Road"
+  },
+  {
+   "name": "Service-Lane",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Service-Lane"
+  },
+  {
+   "name": "Sidewalk",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Sidewalk"
+  },
+  {
+   "name": "Bridge",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bridge"
+  },
+  {
+   "name": "Building",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Building"
+  },
+  {
+   "name": "Tunnel",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Tunnel"
+  },
+  {
+   "name": "Person",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Person"
+  },
+  {
+   "name": "Bicyclist",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bicyclist"
+  },
+  {
+   "name": "Motorcyclist",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Motorcyclist"
+  },
+  {
+   "name": "Other-Rider",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Other-Rider"
+  },
+  {
+   "name": "Lane-Marking---Crosswalk",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Lane-Marking---Crosswalk"
+  },
+  {
+   "name": "Lane-Marking---General",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Lane-Marking---General"
+  },
+  {
+   "name": "Mountain",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Mountain"
+  },
+  {
+   "name": "Sand",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Sand"
+  },
+  {
+   "name": "Sky",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Sky"
+  },
+  {
+   "name": "Snow",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Snow"
+  },
+  {
+   "name": "Terrain",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Terrain"
+  },
+  {
+   "name": "Vegetation",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Vegetation"
+  },
+  {
+   "name": "Water",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Water"
+  },
+  {
+   "name": "Banner",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Banner"
+  },
+  {
+   "name": "Bench",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bench"
+  },
+  {
+   "name": "Bike-Rack",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bike-Rack"
+  },
+  {
+   "name": "Billboard",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Billboard"
+  },
+  {
+   "name": "Catch-Basin",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Catch-Basin"
+  },
+  {
+   "name": "CCTV-Camera",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class CCTV-Camera"
+  },
+  {
+   "name": "Fire-Hydrant",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Fire-Hydrant"
+  },
+  {
+   "name": "Junction-Box",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Junction-Box"
+  },
+  {
+   "name": "Mailbox",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Mailbox"
+  },
+  {
+   "name": "Manhole",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Manhole"
+  },
+  {
+   "name": "Phone-Booth",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Phone-Booth"
+  },
+  {
+   "name": "Pothole",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Pothole"
+  },
+  {
+   "name": "Street-Light",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Street-Light"
+  },
+  {
+   "name": "Pole",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Pole"
+  },
+  {
+   "name": "Traffic-Sign-Frame",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Traffic-Sign-Frame"
+  },
+  {
+   "name": "Utility-Pole",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Utility-Pole"
+  },
+  {
+   "name": "Traffic-Light",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Traffic-Light"
+  },
+  {
+   "name": "Traffic-Sign-(Back)",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Traffic-Sign-(Back)"
+  },
+  {
+   "name": "Traffic-Sign-(Front)",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Traffic-Sign-(Front)"
+  },
+  {
+   "name": "Trash-Can",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Trash-Can"
+  },
+  {
+   "name": "Bicycle",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bicycle"
+  },
+  {
+   "name": "Boat",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Boat"
+  },
+  {
+   "name": "Bus",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Bus"
+  },
+  {
+   "name": "Car",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Car"
+  },
+  {
+   "name": "Caravan",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Caravan"
+  },
+  {
+   "name": "Motorcycle",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Motorcycle"
+  },
+  {
+   "name": "On-Rails",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class On-Rails"
+  },
+  {
+   "name": "Other-Vehicle",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Other-Vehicle"
+  },
+  {
+   "name": "Trailer",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Trailer"
+  },
+  {
+   "name": "Truck",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Truck"
+  },
+  {
+   "name": "Wheeled-Slow",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Wheeled-Slow"
+  },
+  {
+   "name": "Car-Mount",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Car-Mount"
+  },
+  {
+   "name": "Ego-Vehicle",
+   "type": "float64",
+   "description": "Number of pixels of target semantic class Ego-Vehicle"
+  },
+  {
+   "name": "Total",
+   "type": "float64",
+   "description": "Total number of pixels in image"
+  },
+  {
+   "name": "green_view_index",
+   "type": "float64",
+   "description": "Calculated by dividing 'Vegetation' column by 'Total' column"
+  },
+  {
+   "name": "sky_view_index",
+   "type": "float64",
+   "description": "Calculated by dividing 'Sky' column by 'Total' column"
+  },
+  {
+   "name": "instances_Bird",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bird (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Ground-Animal",
+   "type": "float64",
+   "description": "Number of segmented instance of class Ground-Animal (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Curb",
+   "type": "float64",
+   "description": "Number of segmented instance of class Curb (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Fence",
+   "type": "float64",
+   "description": "Number of segmented instance of class Fence (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Guard-Rail",
+   "type": "float64",
+   "description": "Number of segmented instance of class Guard-Rail (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Barrier",
+   "type": "float64",
+   "description": "Number of segmented instance of class Barrier (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Wall",
+   "type": "float64",
+   "description": "Number of segmented instance of class Wall (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bike-Lane",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bike-Lane (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Crosswalk---Plain",
+   "type": "float64",
+   "description": "Number of segmented instance of class Crosswalk---Plain (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Curb-Cut",
+   "type": "float64",
+   "description": "Number of segmented instance of class Curb-Cut (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Parking",
+   "type": "float64",
+   "description": "Number of segmented instance of class Parking (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Pedestrian-Area",
+   "type": "float64",
+   "description": "Number of segmented instance of class Pedestrian-Area (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Rail-Track",
+   "type": "float64",
+   "description": "Number of segmented instance of class Rail-Track (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Road",
+   "type": "float64",
+   "description": "Number of segmented instance of class Road (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Service-Lane",
+   "type": "float64",
+   "description": "Number of segmented instance of class Service-Lane (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Sidewalk",
+   "type": "float64",
+   "description": "Number of segmented instance of class Sidewalk (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bridge",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bridge (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Building",
+   "type": "float64",
+   "description": "Number of segmented instance of class Building (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Tunnel",
+   "type": "float64",
+   "description": "Number of segmented instance of class Tunnel (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Person",
+   "type": "float64",
+   "description": "Number of segmented instance of class Person (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bicyclist",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bicyclist (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Motorcyclist",
+   "type": "float64",
+   "description": "Number of segmented instance of class Motorcyclist (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Other-Rider",
+   "type": "float64",
+   "description": "Number of segmented instance of class Other-Rider (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Lane-Marking---Crosswalk",
+   "type": "float64",
+   "description": "Number of segmented instance of class Lane-Marking---Crosswalk (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Lane-Marking---General",
+   "type": "float64",
+   "description": "Number of segmented instance of class Lane-Marking---General (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Mountain",
+   "type": "float64",
+   "description": "Number of segmented instance of class Mountain (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Sand",
+   "type": "float64",
+   "description": "Number of segmented instance of class Sand (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Sky",
+   "type": "float64",
+   "description": "Number of segmented instance of class Sky (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Snow",
+   "type": "float64",
+   "description": "Number of segmented instance of class Snow (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Terrain",
+   "type": "float64",
+   "description": "Number of segmented instance of class Terrain (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Vegetation",
+   "type": "float64",
+   "description": "Number of segmented instance of class Vegetation (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Water",
+   "type": "float64",
+   "description": "Number of segmented instance of class Water (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Banner",
+   "type": "float64",
+   "description": "Number of segmented instance of class Banner (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bench",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bench (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bike-Rack",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bike-Rack (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Billboard",
+   "type": "float64",
+   "description": "Number of segmented instance of class Billboard (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Catch-Basin",
+   "type": "float64",
+   "description": "Number of segmented instance of class Catch-Basin (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_CCTV-Camera",
+   "type": "float64",
+   "description": "Number of segmented instance of class CCTV-Camera (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Fire-Hydrant",
+   "type": "float64",
+   "description": "Number of segmented instance of class Fire-Hydrant (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Junction-Box",
+   "type": "float64",
+   "description": "Number of segmented instance of class Junction-Box (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Mailbox",
+   "type": "float64",
+   "description": "Number of segmented instance of class Mailbox (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Manhole",
+   "type": "float64",
+   "description": "Number of segmented instance of class Manhole (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Phone-Booth",
+   "type": "float64",
+   "description": "Number of segmented instance of class Phone-Booth (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Pothole",
+   "type": "float64",
+   "description": "Number of segmented instance of class Pothole (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Street-Light",
+   "type": "float64",
+   "description": "Number of segmented instance of class Street-Light (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Pole",
+   "type": "float64",
+   "description": "Number of segmented instance of class Pole (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Traffic-Sign-Frame",
+   "type": "float64",
+   "description": "Number of segmented instance of class Traffic-Sign-Frame (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Utility-Pole",
+   "type": "float64",
+   "description": "Number of segmented instance of class Utility-Pole (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Traffic-Light",
+   "type": "float64",
+   "description": "Number of segmented instance of class Traffic-Light (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Traffic-Sign-(Back)",
+   "type": "float64",
+   "description": "Number of segmented instance of class Traffic-Sign-(Back) (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Traffic-Sign-(Front)",
+   "type": "float64",
+   "description": "Number of segmented instance of class Traffic-Sign-(Front) (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Trash-Can",
+   "type": "float64",
+   "description": "Number of segmented instance of class Trash-Can (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bicycle",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bicycle (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Boat",
+   "type": "float64",
+   "description": "Number of segmented instance of class Boat (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Bus",
+   "type": "float64",
+   "description": "Number of segmented instance of class Bus (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Car",
+   "type": "float64",
+   "description": "Number of segmented instance of class Car (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Caravan",
+   "type": "float64",
+   "description": "Number of segmented instance of class Caravan (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Motorcycle",
+   "type": "float64",
+   "description": "Number of segmented instance of class Motorcycle (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_On-Rails",
+   "type": "float64",
+   "description": "Number of segmented instance of class On-Rails (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Other-Vehicle",
+   "type": "float64",
+   "description": "Number of segmented instance of class Other-Vehicle (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Trailer",
+   "type": "float64",
+   "description": "Number of segmented instance of class Trailer (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Truck",
+   "type": "float64",
+   "description": "Number of segmented instance of class Truck (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Wheeled-Slow",
+   "type": "float64",
+   "description": "Number of segmented instance of class Wheeled-Slow (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Car-Mount",
+   "type": "float64",
+   "description": "Number of segmented instance of class Car-Mount (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "instances_Ego-Vehicle",
+   "type": "float64",
+   "description": "Number of segmented instance of class Ego-Vehicle (instances table; prefixed instances_ here)"
+  },
+  {
+   "name": "mly_captured_at",
+   "type": "float64",
+   "description": "UNIX timestamp at which the image was captured"
+  },
+  {
+   "name": "mly_camera_parameters",
+   "type": "string",
+   "description": "A string representation of an array of float: focal length, k1, k2"
+  },
+  {
+   "name": "mly_quality_score",
+   "type": "float64",
+   "description": "Score that indicates how good the image is (in experimental stage) [insufficient documentation]"
+  },
+  {
+   "name": "mly_altitude",
+   "type": "float64",
+   "description": "Original altitude from camera Exif calculated from sea level"
+  },
+  {
+   "name": "mly_atomic_scale",
+   "type": "float64",
+   "description": "Scale of the SfM reconstruction around the image"
+  },
+  {
+   "name": "mly_exif_orientation",
+   "type": "float64",
+   "description": "Orientation of the camera as given by the Exif tag"
+  },
+  {
+   "name": "mly_is_pano",
+   "type": "boolean",
+   "description": "Indicates whether an image is panoramic"
+  },
+  {
+   "name": "mly_organization_id",
+   "type": "float64",
+   "description": "ID of the organisation under which the image was collected"
+  },
+  {
+   "name": "mly_computed_altitude",
+   "type": "float64",
+   "description": "Altitude after running image processing, from sea level"
+  },
+  {
+   "name": "mly_computed_compass_angle",
+   "type": "float64",
+   "description": "Compass angle (or heading) after running image processing"
+  },
+  {
+   "name": "mly_computed_rotation",
+   "type": "string",
+   "description": "A string representation of an array of corrected orientation of the image"
+  },
+  {
+   "name": "mly_computed_geometry.type",
+   "type": "string",
+   "description": "Location after running image processing (info.csv lists this field as 'mly_computed_geometry')"
+  },
+  {
+   "name": "mly_computed_geometry.coordinates",
+   "type": "string",
+   "description": "Location after running image processing (info.csv lists this field as 'mly_computed_geometry')"
+  },
+  {
+   "name": "mly_make",
+   "type": "string",
+   "description": "The manufacturer name of the camera device"
+  },
+  {
+   "name": "mly_model",
+   "type": "string",
+   "description": "The model or product series name of the camera device"
+  },
+  {
+   "name": "mly_creator.username",
+   "type": "string",
+   "description": "The username who owns and uploaded the image"
+  },
+  {
+   "name": "mly_creator.id",
+   "type": "float64",
+   "description": "The user ID who owns and uploaded the image"
+  },
+  {
+   "name": "mly_merge_cc",
+   "type": "float64",
+   "description": "ID of the connected component of images that were aligned together"
+  },
+  {
+   "name": "mly_mesh.id",
+   "type": "float64",
+   "description": "Contains the ID of the mesh"
+  },
+  {
+   "name": "mly_mesh.url",
+   "type": "string",
+   "description": "Contains the URL to the mesh"
+  },
+  {
+   "name": "mly_sfm_cluster.id",
+   "type": "float64",
+   "description": "Contains the ID of the point cloud in .ply format"
+  },
+  {
+   "name": "mly_sfm_cluster.url",
+   "type": "string",
+   "description": "Contains the URL to the point cloud in .ply format"
+  },
+  {
+   "name": "kv_shotDate",
+   "type": "datetime",
+   "description": "Datetime string at which the image was captured, in GMT"
+  },
+  {
+   "name": "kv_cameraParameters",
+   "type": "string",
+   "description": "A json of floats: fNumber, fLen, vFOV, vZF, aperture"
+  },
+  {
+   "name": "kv_qualityDetails",
+   "type": "string",
+   "description": "[insufficient documentation]"
+  },
+  {
+   "name": "kv_qualityLevel",
+   "type": "float64",
+   "description": "Seems to be a level that indicates the quality of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_qualityStatus",
+   "type": "string",
+   "description": "Seems to indicate the status of the quality calculation [insufficient documentation]"
+  },
+  {
+   "name": "kv_autoImgProcessingResult",
+   "type": "string",
+   "description": "Indicates how an image has been processed (e.g. blurred, original) [insufficient documentation]"
+  },
+  {
+   "name": "kv_autoImgProcessingStatus",
+   "type": "string",
+   "description": "Indicates whether an image has been processed (e.g. finished) [insufficient documentation]"
+  },
+  {
+   "name": "kv_dateAdded",
+   "type": "string",
+   "description": "Datetime string at which the image was uploaded [insufficient documentation]"
+  },
+  {
+   "name": "kv_dateProcessed",
+   "type": "datetime",
+   "description": "Datetime string at which the image was processed [insufficient documentation]"
+  },
+  {
+   "name": "kv_distance",
+   "type": "float64",
+   "description": "Distance between the current image and its previous image, in metres"
+  },
+  {
+   "name": "kv_fieldOfView",
+   "type": "float64",
+   "description": "Field of View of the image"
+  },
+  {
+   "name": "kv_filepath",
+   "type": "string",
+   "description": "File path of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_filepathLTh",
+   "type": "string",
+   "description": "File path of a large thumbnail of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_filepathProc",
+   "type": "string",
+   "description": "File path of the processed image [insufficient documentation]"
+  },
+  {
+   "name": "kv_filepathTh",
+   "type": "string",
+   "description": "File path of a small thumbnail of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_fileurl",
+   "type": "string",
+   "description": "URL to the image file [insufficient documentation]"
+  },
+  {
+   "name": "kv_fileurlLTh",
+   "type": "string",
+   "description": "URL to a large thumbnail of the image file [insufficient documentation]"
+  },
+  {
+   "name": "kv_fileurlProc",
+   "type": "string",
+   "description": "URL to the processed image [insufficient documentation]"
+  },
+  {
+   "name": "kv_fileurlTh",
+   "type": "string",
+   "description": "URL to a small thumbnail of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_from",
+   "type": "float64",
+   "description": "Likely the 'from' node of the OSM Way found nearest to the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_gpsAccuracy",
+   "type": "float64",
+   "description": "Horizontal accuracy of the GPS-tracked photo, in metres"
+  },
+  {
+   "name": "kv_hasObd",
+   "type": "float64",
+   "description": "A flag that confirms the presence of an OBD connection at the time the sequence was captured, in 1 or 0"
+  },
+  {
+   "name": "kv_headers",
+   "type": "float64",
+   "description": "Seems to be some sort of angle, in degrees [insufficient documentation]"
+  },
+  {
+   "name": "kv_imagePartProjection",
+   "type": "string",
+   "description": "Seems to indicate something about the projection of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_isUnwrapped",
+   "type": "float64",
+   "description": "Seems to be a flag for something, in 1 or 0 [insufficient documentation]"
+  },
+  {
+   "name": "kv_isWrapped",
+   "type": "float64",
+   "description": "Seems to be a flag for something, in 1 or 0 [insufficient documentation]"
+  },
+  {
+   "name": "kv_matchLat",
+   "type": "float64",
+   "description": "Seems to be the latitude of some sort of matched location of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_matchLng",
+   "type": "float64",
+   "description": "Seems to be the longitude of some sort of matched location of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_matchSegmentId",
+   "type": "float64",
+   "description": "[insufficient documentation]"
+  },
+  {
+   "name": "kv_name",
+   "type": "string",
+   "description": "Name of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_orgCode",
+   "type": "string",
+   "description": "[insufficient documentation]"
+  },
+  {
+   "name": "kv_projectionYaw",
+   "type": "float64",
+   "description": "The projection on yaw axis, horizontal rotation in degrees, min -180, max 180"
+  },
+  {
+   "name": "kv_rawDataId",
+   "type": "float64",
+   "description": "Some sort of ID for the raw data [insufficient documentation]"
+  },
+  {
+   "name": "kv_status",
+   "type": "string",
+   "description": "Status of the photo: \"public\", \"uploading\", \"processing\", \"failed\", \"deleted\""
+  },
+  {
+   "name": "kv_storage",
+   "type": "string",
+   "description": "Storage of the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_to",
+   "type": "float64",
+   "description": "Likely the 'to' node of the OSM Way found nearest to the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_unwrapVersion",
+   "type": "float64",
+   "description": "[insufficient documentation]"
+  },
+  {
+   "name": "kv_videoId",
+   "type": "float64",
+   "description": "ID of the video [insufficient documentation]"
+  },
+  {
+   "name": "kv_videoIndex",
+   "type": "float64",
+   "description": "Identifier representing a specific video index [insufficient documentation]"
+  },
+  {
+   "name": "kv_visibility",
+   "type": "string",
+   "description": "Indicates the visibility of the image: \"public\", \"private\", etc. [insufficient documentation]"
+  },
+  {
+   "name": "kv_wayId",
+   "type": "float64",
+   "description": "Likely the ID of the OSM Way found nearest to the image [insufficient documentation]"
+  },
+  {
+   "name": "kv_wrapVersion",
+   "type": "float64",
+   "description": "[insufficient documentation]"
+  },
+  {
+   "name": "kv_address",
+   "type": "string",
+   "description": "Address of the image's location [insufficient documentation]"
+  },
+  {
+   "name": "kv_countryCode",
+   "type": "string",
+   "description": "Country code of the country where the image is located [insufficient documentation]"
+  },
+  {
+   "name": "kv_deviceName",
+   "type": "string",
+   "description": "Name of the image capturing device [insufficient documentation]"
+  },
+  {
+   "name": "kv_distanceSeq",
+   "type": "float64",
+   "description": "Distance of the sequence recorded in kilometres [insufficient documentation]"
+  },
+  {
+   "name": "kv_sequenceType",
+   "type": "string",
+   "description": "Type of the sequence, e.g. video [insufficient documentation]"
+  },
+  {
+   "name": "kv_user",
+   "type": "string",
+   "description": "Identifier and username of the contributor [insufficient documentation]"
+  },
+  {
+   "name": "geometry",
+   "type": "binary",
+   "description": "Image location as a point (lon, lat from metadata_common_attributes), WKB, OGC:CRS84. Replaces the upstream lat and lon columns."
+  },
+  {
+   "name": "bbox",
+   "type": "struct",
+   "description": "Bounding box of the point (GeoParquet 1.1 covering), for bbox-filtered reads."
+  }
+ ],
+ "table:row_count": 10004551
+}

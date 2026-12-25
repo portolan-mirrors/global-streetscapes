@@ -1,0 +1,73 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-germany-north-rhine-westphalia",
+ "title": "North Rhine-Westphalia, Germany: Global Streetscapes cities",
+ "description": "The 25,306 Global Streetscapes images in North Rhine-Westphalia, Germany, grouped by cities: 5 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/north-rhine-westphalia/catalog.json",
+   "type": "application/json",
+   "title": "North Rhine-Westphalia, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-bad-salzuflen/deu-bad-salzuflen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bad Salzuflen, North Rhine-Westphalia, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-dusseldorf/deu-dusseldorf.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Düsseldorf, North Rhine-Westphalia, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-lunen/deu-lunen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lünen, North Rhine-Westphalia, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-overath/deu-overath.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Overath, North Rhine-Westphalia, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-remscheid/deu-remscheid.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Remscheid, North Rhine-Westphalia, Germany"
+  }
+ ]
+}

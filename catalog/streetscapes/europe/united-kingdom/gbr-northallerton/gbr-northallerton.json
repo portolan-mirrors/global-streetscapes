@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gbr-northallerton",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -1.450163,
+     54.329344
+    ],
+    [
+     -1.428233,
+     54.329344
+    ],
+    [
+     -1.428233,
+     54.342146
+    ],
+    [
+     -1.450163,
+     54.342146
+    ],
+    [
+     -1.450163,
+     54.329344
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -1.450163,
+  54.329344,
+  -1.428233,
+  54.342146
+ ],
+ "properties": {
+  "title": "Street-level images in Northallerton, North Yorkshire, United Kingdom",
+  "description": "The 4,375 Global Streetscapes images that the publisher assigned to Northallerton (United Kingdom, simplemaps city_id 1826697671): 4,150 from Mapillary and 225 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-10-08T17:32:12Z",
+  "end_datetime": "2023-12-20T16:58:13Z",
+  "table:row_count": 4375,
+  "streetscapes:city_id": 1826697671,
+  "streetscapes:city": "Northallerton",
+  "streetscapes:country": "United Kingdom",
+  "streetscapes:iso3": "GBR",
+  "streetscapes:admin_name": "North Yorkshire",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gbr-northallerton.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Northallerton, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2025350,
+   "file:checksum": "122011b598034b058406e879ecd97ed11552dd40baf5ac3672ec17c2ee4c2b853a56",
+   "table:row_count": 4375,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/gbr-northallerton/gbr-northallerton.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Northallerton, North Yorkshire, United Kingdom"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

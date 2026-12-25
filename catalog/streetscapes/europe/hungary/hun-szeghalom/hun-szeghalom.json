@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hun-szeghalom",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     21.159738,
+     47.010244
+    ],
+    [
+     21.181614,
+     47.010244
+    ],
+    [
+     21.181614,
+     47.025162
+    ],
+    [
+     21.159738,
+     47.025162
+    ],
+    [
+     21.159738,
+     47.010244
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  21.159738,
+  47.010244,
+  21.181614,
+  47.025162
+ ],
+ "properties": {
+  "title": "Street-level images in Szeghalom, Békés, Hungary",
+  "description": "The 391 Global Streetscapes images that the publisher assigned to Szeghalom (Hungary, simplemaps city_id 1348071592): 391 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-04-18T13:16:59Z",
+  "end_datetime": "2020-05-19T08:15:55Z",
+  "table:row_count": 391,
+  "streetscapes:city_id": 1348071592,
+  "streetscapes:city": "Szeghalom",
+  "streetscapes:country": "Hungary",
+  "streetscapes:iso3": "HUN",
+  "streetscapes:admin_name": "Békés",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hun-szeghalom.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Szeghalom, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 254633,
+   "file:checksum": "1220a0d9df8f787b073fa4a07ac8523f8a82c7a2e5df358c4761d1e0dbbac5f53d0e",
+   "table:row_count": 391,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/hungary/hun-szeghalom/hun-szeghalom.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Szeghalom, Békés, Hungary"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

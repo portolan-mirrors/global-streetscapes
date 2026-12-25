@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "irq-halabjah",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     45.970026,
+     35.182407
+    ],
+    [
+     45.973502,
+     35.182407
+    ],
+    [
+     45.973502,
+     35.187348
+    ],
+    [
+     45.970026,
+     35.187348
+    ],
+    [
+     45.970026,
+     35.182407
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  45.970026,
+  35.182407,
+  45.973502,
+  35.187348
+ ],
+ "properties": {
+  "title": "Street-level images in Ḩalabjah, As Sulaymānīyah, Iraq",
+  "description": "The 142 Global Streetscapes images that the publisher assigned to Ḩalabjah (Iraq, simplemaps city_id 1368595428): 142 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-10-01T10:46:27Z",
+  "end_datetime": "2020-10-01T10:49:00Z",
+  "table:row_count": 142,
+  "streetscapes:city_id": 1368595428,
+  "streetscapes:city": "Ḩalabjah",
+  "streetscapes:country": "Iraq",
+  "streetscapes:iso3": "IRQ",
+  "streetscapes:admin_name": "As Sulaymānīyah",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/irq-halabjah.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ḩalabjah, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 137464,
+   "file:checksum": "122079bc41da18bd4eb6ef4167d87454038aa8ece5c94aebe7c6af72f769569d2030",
+   "table:row_count": 142,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/iraq/irq-halabjah/irq-halabjah.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ḩalabjah, As Sulaymānīyah, Iraq"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

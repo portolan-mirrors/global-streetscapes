@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-itauna",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -44.582498,
+     -20.064598
+    ],
+    [
+     -44.560649,
+     -20.064598
+    ],
+    [
+     -44.560649,
+     -20.059292
+    ],
+    [
+     -44.582498,
+     -20.059292
+    ],
+    [
+     -44.582498,
+     -20.064598
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -44.582498,
+  -20.064598,
+  -44.560649,
+  -20.059292
+ ],
+ "properties": {
+  "title": "Street-level images in Itaúna, Minas Gerais, Brazil",
+  "description": "The 125 Global Streetscapes images that the publisher assigned to Itaúna (Brazil, simplemaps city_id 1076321811): 125 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-10-17T10:19:44Z",
+  "end_datetime": "2016-10-12T16:35:17Z",
+  "table:row_count": 125,
+  "streetscapes:city_id": 1076321811,
+  "streetscapes:city": "Itaúna",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Minas Gerais",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-itauna.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Itaúna, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 139342,
+   "file:checksum": "122092b070a9b6a7b71dcf9704aa45041e34b5670e92e1eefc4ce6e436cc8c510daa",
+   "table:row_count": 125,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/minas-gerais/bra-itauna/bra-itauna.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Itaúna, Minas Gerais, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

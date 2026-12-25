@@ -1,0 +1,349 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-africa",
+ "title": "Africa: Global Streetscapes cities",
+ "description": "The 412,010 Global Streetscapes images in Africa, grouped by countries: 79 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/catalog.json",
+   "type": "application/json",
+   "title": "Africa: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./algeria/catalog.json",
+   "type": "application/json",
+   "title": "Algeria: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./angola/catalog.json",
+   "type": "application/json",
+   "title": "Angola: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./benin/catalog.json",
+   "type": "application/json",
+   "title": "Benin: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./botswana/catalog.json",
+   "type": "application/json",
+   "title": "Botswana: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./burkina-faso/catalog.json",
+   "type": "application/json",
+   "title": "Burkina Faso: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./burundi/catalog.json",
+   "type": "application/json",
+   "title": "Burundi: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./cabo-verde/catalog.json",
+   "type": "application/json",
+   "title": "Cabo Verde: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./cameroon/catalog.json",
+   "type": "application/json",
+   "title": "Cameroon: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./central-african-republic/catalog.json",
+   "type": "application/json",
+   "title": "Central African Republic: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./chad/catalog.json",
+   "type": "application/json",
+   "title": "Chad: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./comoros/catalog.json",
+   "type": "application/json",
+   "title": "Comoros: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./congo-brazzaville/catalog.json",
+   "type": "application/json",
+   "title": "Congo (Brazzaville): Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./congo-kinshasa/catalog.json",
+   "type": "application/json",
+   "title": "Congo (Kinshasa): Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./cote-d-ivoire/catalog.json",
+   "type": "application/json",
+   "title": "Côte d'Ivoire: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./djibouti/catalog.json",
+   "type": "application/json",
+   "title": "Djibouti: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./egypt/catalog.json",
+   "type": "application/json",
+   "title": "Egypt: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ethiopia/catalog.json",
+   "type": "application/json",
+   "title": "Ethiopia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ghana/catalog.json",
+   "type": "application/json",
+   "title": "Ghana: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./guinea/catalog.json",
+   "type": "application/json",
+   "title": "Guinea: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./guinea-bissau/catalog.json",
+   "type": "application/json",
+   "title": "Guinea-Bissau: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kenya/catalog.json",
+   "type": "application/json",
+   "title": "Kenya: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./lesotho/catalog.json",
+   "type": "application/json",
+   "title": "Lesotho: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./liberia/catalog.json",
+   "type": "application/json",
+   "title": "Liberia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./libya/catalog.json",
+   "type": "application/json",
+   "title": "Libya: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./malawi/catalog.json",
+   "type": "application/json",
+   "title": "Malawi: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mali/catalog.json",
+   "type": "application/json",
+   "title": "Mali: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mauritania/catalog.json",
+   "type": "application/json",
+   "title": "Mauritania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mauritius/catalog.json",
+   "type": "application/json",
+   "title": "Mauritius: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mayotte/catalog.json",
+   "type": "application/json",
+   "title": "Mayotte: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./morocco/catalog.json",
+   "type": "application/json",
+   "title": "Morocco: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mozambique/catalog.json",
+   "type": "application/json",
+   "title": "Mozambique: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./namibia/catalog.json",
+   "type": "application/json",
+   "title": "Namibia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./niger/catalog.json",
+   "type": "application/json",
+   "title": "Niger: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./nigeria/catalog.json",
+   "type": "application/json",
+   "title": "Nigeria: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./rwanda/catalog.json",
+   "type": "application/json",
+   "title": "Rwanda: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sao-tome-and-principe/catalog.json",
+   "type": "application/json",
+   "title": "Sao Tome And Principe: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./senegal/catalog.json",
+   "type": "application/json",
+   "title": "Senegal: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./seychelles/catalog.json",
+   "type": "application/json",
+   "title": "Seychelles: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sierra-leone/catalog.json",
+   "type": "application/json",
+   "title": "Sierra Leone: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./somalia/catalog.json",
+   "type": "application/json",
+   "title": "Somalia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-africa/catalog.json",
+   "type": "application/json",
+   "title": "South Africa: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-sudan/catalog.json",
+   "type": "application/json",
+   "title": "South Sudan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sudan/catalog.json",
+   "type": "application/json",
+   "title": "Sudan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./swaziland/catalog.json",
+   "type": "application/json",
+   "title": "Swaziland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tanzania/catalog.json",
+   "type": "application/json",
+   "title": "Tanzania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./the-gambia/catalog.json",
+   "type": "application/json",
+   "title": "The Gambia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./togo/catalog.json",
+   "type": "application/json",
+   "title": "Togo: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tunisia/catalog.json",
+   "type": "application/json",
+   "title": "Tunisia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./uganda/catalog.json",
+   "type": "application/json",
+   "title": "Uganda: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./zambia/catalog.json",
+   "type": "application/json",
+   "title": "Zambia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./zimbabwe/catalog.json",
+   "type": "application/json",
+   "title": "Zimbabwe: Global Streetscapes cities"
+  }
+ ]
+}

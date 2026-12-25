@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-kawamata",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     140.581055,
+     37.649047
+    ],
+    [
+     140.603022,
+     37.649047
+    ],
+    [
+     140.603022,
+     37.666429
+    ],
+    [
+     140.581055,
+     37.666429
+    ],
+    [
+     140.581055,
+     37.649047
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  140.581055,
+  37.649047,
+  140.603022,
+  37.666429
+ ],
+ "properties": {
+  "title": "Street-level images in Kawamata, Fukushima, Japan",
+  "description": "The 11,924 Global Streetscapes images that the publisher assigned to Kawamata (Japan, simplemaps city_id 1392002612): 11,924 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2009-11-26T12:34:33Z",
+  "end_datetime": "2023-04-13T06:07:37Z",
+  "table:row_count": 11924,
+  "streetscapes:city_id": 1392002612,
+  "streetscapes:city": "Kawamata",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Fukushima",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-kawamata.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kawamata, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 5175892,
+   "file:checksum": "12200cd5d6f24b3ce82381c91f290db2cd6be365acd757a10ed71e0a914ce391e8e6",
+   "table:row_count": 11924,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/fukushima/jpn-kawamata/jpn-kawamata.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kawamata, Fukushima, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

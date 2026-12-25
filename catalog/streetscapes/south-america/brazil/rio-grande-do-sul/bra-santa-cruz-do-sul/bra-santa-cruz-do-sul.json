@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-santa-cruz-do-sul",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -52.426699,
+     -29.725151
+    ],
+    [
+     -52.424467,
+     -29.725151
+    ],
+    [
+     -52.424467,
+     -29.72202
+    ],
+    [
+     -52.426699,
+     -29.72202
+    ],
+    [
+     -52.426699,
+     -29.725151
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -52.426699,
+  -29.725151,
+  -52.424467,
+  -29.72202
+ ],
+ "properties": {
+  "title": "Street-level images in Santa Cruz do Sul, Rio Grande do Sul, Brazil",
+  "description": "The 67 Global Streetscapes images that the publisher assigned to Santa Cruz do Sul (Brazil, simplemaps city_id 1076862896): 67 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-08-26T16:21:29Z",
+  "end_datetime": "2018-08-26T16:22:50Z",
+  "table:row_count": 67,
+  "streetscapes:city_id": 1076862896,
+  "streetscapes:city": "Santa Cruz do Sul",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Rio Grande do Sul",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-santa-cruz-do-sul.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Santa Cruz do Sul, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 105834,
+   "file:checksum": "12200dae7981464ca08122437132241d14e1afc72310a3fc365c68d2cee2b7edf998",
+   "table:row_count": 67,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/rio-grande-do-sul/bra-santa-cruz-do-sul/bra-santa-cruz-do-sul.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santa Cruz do Sul, Rio Grande do Sul, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

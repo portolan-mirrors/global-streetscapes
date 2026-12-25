@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "deu-dusseldorf",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     6.767578,
+     51.220651
+    ],
+    [
+     6.789547,
+     51.220651
+    ],
+    [
+     6.789547,
+     51.234404
+    ],
+    [
+     6.767578,
+     51.234404
+    ],
+    [
+     6.767578,
+     51.220651
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  6.767578,
+  51.220651,
+  6.789547,
+  51.234404
+ ],
+ "properties": {
+  "title": "Street-level images in Düsseldorf, North Rhine-Westphalia, Germany",
+  "description": "The 20,514 Global Streetscapes images that the publisher assigned to Düsseldorf (Germany, simplemaps city_id 1276615258): 18,496 from Mapillary and 2,018 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2010-04-09T11:12:02Z",
+  "end_datetime": "2024-02-28T12:25:23Z",
+  "table:row_count": 20514,
+  "streetscapes:city_id": 1276615258,
+  "streetscapes:city": "Düsseldorf",
+  "streetscapes:country": "Germany",
+  "streetscapes:iso3": "DEU",
+  "streetscapes:admin_name": "North Rhine-Westphalia",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/deu-dusseldorf.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Düsseldorf, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 8984656,
+   "file:checksum": "12206782f4cf521149ad54bae8e14af391880a8f740c790cc64b5e420aa93518121f",
+   "table:row_count": 20514,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/north-rhine-westphalia/deu-dusseldorf/deu-dusseldorf.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Düsseldorf, North Rhine-Westphalia, Germany"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

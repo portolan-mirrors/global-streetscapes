@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "pol-inowroclaw",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     18.259288,
+     52.789479
+    ],
+    [
+     18.268483,
+     52.789479
+    ],
+    [
+     18.268483,
+     52.802722
+    ],
+    [
+     18.259288,
+     52.802722
+    ],
+    [
+     18.259288,
+     52.789479
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  18.259288,
+  52.789479,
+  18.268483,
+  52.802722
+ ],
+ "properties": {
+  "title": "Street-level images in Inowrocław, Kujawsko-Pomorskie, Poland",
+  "description": "The 416 Global Streetscapes images that the publisher assigned to Inowrocław (Poland, simplemaps city_id 1616606592): 416 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2010-12-24T10:42:23Z",
+  "end_datetime": "2018-12-22T08:49:31Z",
+  "table:row_count": 416,
+  "streetscapes:city_id": 1616606592,
+  "streetscapes:city": "Inowrocław",
+  "streetscapes:country": "Poland",
+  "streetscapes:iso3": "POL",
+  "streetscapes:admin_name": "Kujawsko-Pomorskie",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/pol-inowroclaw.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Inowrocław, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 285838,
+   "file:checksum": "122071df50584f67c37f07234bc4a2af622b12b3513168d451d3cb0c668b7f05f9da",
+   "table:row_count": 416,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/poland/pol-inowroclaw/pol-inowroclaw.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Inowrocław, Kujawsko-Pomorskie, Poland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

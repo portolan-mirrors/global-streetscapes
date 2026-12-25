@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-chuo-ku",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     139.746094,
+     35.657301
+    ],
+    [
+     139.768061,
+     35.657301
+    ],
+    [
+     139.768061,
+     35.675147
+    ],
+    [
+     139.746094,
+     35.675147
+    ],
+    [
+     139.746094,
+     35.657301
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  139.746094,
+  35.657301,
+  139.768061,
+  35.675147
+ ],
+ "properties": {
+  "title": "Street-level images in Chūō-ku, Tōkyō, Japan",
+  "description": "The 82,777 Global Streetscapes images that the publisher assigned to Chūō-ku (Japan, simplemaps city_id 1392003401): 81,990 from Mapillary and 787 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2004-03-15T15:07:44Z",
+  "end_datetime": "2022-12-07T04:35:39Z",
+  "table:row_count": 82777,
+  "streetscapes:city_id": 1392003401,
+  "streetscapes:city": "Chūō-ku",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Tōkyō",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-chuo-ku.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Chūō-ku, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 35418946,
+   "file:checksum": "1220d3871852910265d50208e2ba286949bbab24424ed1369a75a9c871a6cf85c2cf",
+   "table:row_count": 82777,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/tokyo/jpn-chuo-ku/jpn-chuo-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chūō-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

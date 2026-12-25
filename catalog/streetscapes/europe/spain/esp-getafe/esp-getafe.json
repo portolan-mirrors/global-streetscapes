@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "esp-getafe",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -3.735116,
+     40.296631
+    ],
+    [
+     -3.713387,
+     40.296631
+    ],
+    [
+     -3.713387,
+     40.312741
+    ],
+    [
+     -3.735116,
+     40.312741
+    ],
+    [
+     -3.735116,
+     40.296631
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -3.735116,
+  40.296631,
+  -3.713387,
+  40.312741
+ ],
+ "properties": {
+  "title": "Street-level images in Getafe, Madrid, Spain",
+  "description": "The 905 Global Streetscapes images that the publisher assigned to Getafe (Spain, simplemaps city_id 1724750196): 431 from Mapillary and 474 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-08-31T17:08:17Z",
+  "end_datetime": "2021-04-05T10:45:49Z",
+  "table:row_count": 905,
+  "streetscapes:city_id": 1724750196,
+  "streetscapes:city": "Getafe",
+  "streetscapes:country": "Spain",
+  "streetscapes:iso3": "ESP",
+  "streetscapes:admin_name": "Madrid",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/esp-getafe.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Getafe, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 452055,
+   "file:checksum": "12205e8d8824f4201b8273d8d29f2a1a9ebd1dbfcc4aae406a4f597c0811625be7b9",
+   "table:row_count": 905,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/spain/esp-getafe/esp-getafe.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Getafe, Madrid, Spain"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

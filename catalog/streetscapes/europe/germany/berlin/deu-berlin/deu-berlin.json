@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "deu-berlin",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     13.381348,
+     52.509536
+    ],
+    [
+     13.40332,
+     52.509536
+    ],
+    [
+     13.40332,
+     52.522906
+    ],
+    [
+     13.381348,
+     52.522906
+    ],
+    [
+     13.381348,
+     52.509536
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  13.381348,
+  52.509536,
+  13.40332,
+  52.522906
+ ],
+ "properties": {
+  "title": "Street-level images in Berlin, Berlin, Germany",
+  "description": "The 281,033 Global Streetscapes images that the publisher assigned to Berlin (Germany, simplemaps city_id 1276451290): 198,184 from Mapillary and 82,849 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-06-02T17:34:55Z",
+  "end_datetime": "2022-12-16T13:41:08Z",
+  "table:row_count": 281033,
+  "streetscapes:city_id": 1276451290,
+  "streetscapes:city": "Berlin",
+  "streetscapes:country": "Germany",
+  "streetscapes:iso3": "DEU",
+  "streetscapes:admin_name": "Berlin",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/deu-berlin.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Berlin, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 109099824,
+   "file:checksum": "12201f15a1ff223c0399cac7feb0d522bd6a27d6686688042e187a4f5028c02bf563",
+   "table:row_count": 281033,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/berlin/deu-berlin/deu-berlin.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Berlin, Berlin, Germany"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

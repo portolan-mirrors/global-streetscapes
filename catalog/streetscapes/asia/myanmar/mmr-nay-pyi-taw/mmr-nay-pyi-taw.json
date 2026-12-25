@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mmr-nay-pyi-taw",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     96.108409,
+     19.74611
+    ],
+    [
+     96.130355,
+     19.74611
+    ],
+    [
+     96.130355,
+     19.766633
+    ],
+    [
+     96.108409,
+     19.766633
+    ],
+    [
+     96.108409,
+     19.74611
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  96.108409,
+  19.74611,
+  96.130355,
+  19.766633
+ ],
+ "properties": {
+  "title": "Street-level images in Nay Pyi Taw, Nay Pyi Taw, Myanmar",
+  "description": "The 429 Global Streetscapes images that the publisher assigned to Nay Pyi Taw (Myanmar, simplemaps city_id 1104838105): 422 from Mapillary and 7 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2013-02-19T14:08:15Z",
+  "end_datetime": "2019-02-11T15:46:00Z",
+  "table:row_count": 429,
+  "streetscapes:city_id": 1104838105,
+  "streetscapes:city": "Nay Pyi Taw",
+  "streetscapes:country": "Myanmar",
+  "streetscapes:iso3": "MMR",
+  "streetscapes:admin_name": "Nay Pyi Taw",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mmr-nay-pyi-taw.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nay Pyi Taw, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 283301,
+   "file:checksum": "122047a2b8664b1800f193dd2f728210b6e273c987dce881e3b1c662b99fb01c9f1d",
+   "table:row_count": 429,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/myanmar/mmr-nay-pyi-taw/mmr-nay-pyi-taw.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nay Pyi Taw, Nay Pyi Taw, Myanmar"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

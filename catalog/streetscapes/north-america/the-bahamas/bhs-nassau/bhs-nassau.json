@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bhs-nassau",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -77.343707,
+     25.065717
+    ],
+    [
+     -77.321783,
+     25.065717
+    ],
+    [
+     -77.321783,
+     25.085346
+    ],
+    [
+     -77.343707,
+     25.085346
+    ],
+    [
+     -77.343707,
+     25.065717
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -77.343707,
+  25.065717,
+  -77.321783,
+  25.085346
+ ],
+ "properties": {
+  "title": "Street-level images in Nassau, The Bahamas",
+  "description": "The 2,382 Global Streetscapes images that the publisher assigned to Nassau (The Bahamas, simplemaps city_id 1044318561): 1,827 from Mapillary and 555 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-10-31T12:38:22Z",
+  "end_datetime": "2018-10-29T17:44:06Z",
+  "table:row_count": 2382,
+  "streetscapes:city_id": 1044318561,
+  "streetscapes:city": "Nassau",
+  "streetscapes:country": "The Bahamas",
+  "streetscapes:iso3": "BHS",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bhs-nassau.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nassau, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1110707,
+   "file:checksum": "1220811a5b5e3108155cf06cb5a98cf1ff6147d549094e3a39a94a6e13258ceb6d13",
+   "table:row_count": 2382,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/the-bahamas/bhs-nassau/bhs-nassau.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nassau, The Bahamas"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

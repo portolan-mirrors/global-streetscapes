@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "esp-granollers",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     2.285221,
+     41.607276
+    ],
+    [
+     2.303315,
+     41.607276
+    ],
+    [
+     2.303315,
+     41.623579
+    ],
+    [
+     2.285221,
+     41.623579
+    ],
+    [
+     2.285221,
+     41.607276
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  2.285221,
+  41.607276,
+  2.303315,
+  41.623579
+ ],
+ "properties": {
+  "title": "Street-level images in Granollers, Catalonia, Spain",
+  "description": "The 691 Global Streetscapes images that the publisher assigned to Granollers (Spain, simplemaps city_id 1724011647): 691 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-01-28T17:16:36Z",
+  "end_datetime": "2019-09-09T11:13:27Z",
+  "table:row_count": 691,
+  "streetscapes:city_id": 1724011647,
+  "streetscapes:city": "Granollers",
+  "streetscapes:country": "Spain",
+  "streetscapes:iso3": "ESP",
+  "streetscapes:admin_name": "Catalonia",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/esp-granollers.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Granollers, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 405263,
+   "file:checksum": "1220adf3977a2c9f36cdf87bccf6e119b5a02a6b923a7bc3bf5f68262ddeb3fdc7a5",
+   "table:row_count": 691,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/spain/esp-granollers/esp-granollers.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Granollers, Catalonia, Spain"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

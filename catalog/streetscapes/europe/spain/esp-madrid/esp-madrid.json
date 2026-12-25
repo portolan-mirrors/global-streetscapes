@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "esp-madrid",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -3.735352,
+     40.4135
+    ],
+    [
+     -3.71338,
+     40.4135
+    ],
+    [
+     -3.71338,
+     40.430224
+    ],
+    [
+     -3.735352,
+     40.430224
+    ],
+    [
+     -3.735352,
+     40.4135
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -3.735352,
+  40.4135,
+  -3.71338,
+  40.430224
+ ],
+ "properties": {
+  "title": "Street-level images in Madrid, Madrid, Spain",
+  "description": "The 16,124 Global Streetscapes images that the publisher assigned to Madrid (Spain, simplemaps city_id 1724616994): 13,813 from Mapillary and 2,311 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1994-11-04T00:00:00Z",
+  "end_datetime": "2023-02-19T15:37:56Z",
+  "table:row_count": 16124,
+  "streetscapes:city_id": 1724616994,
+  "streetscapes:city": "Madrid",
+  "streetscapes:country": "Spain",
+  "streetscapes:iso3": "ESP",
+  "streetscapes:admin_name": "Madrid",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/esp-madrid.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Madrid, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 6992385,
+   "file:checksum": "1220bd1251679faf1963473c22ae96d16c8d138556fbdae250ef06e0c7f3346fdd6e",
+   "table:row_count": 16124,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/spain/esp-madrid/esp-madrid.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Madrid, Madrid, Spain"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

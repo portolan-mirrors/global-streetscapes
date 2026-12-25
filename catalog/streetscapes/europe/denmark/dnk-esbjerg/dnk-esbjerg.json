@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "dnk-esbjerg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     8.4375,
+     55.466402
+    ],
+    [
+     8.459467,
+     55.466402
+    ],
+    [
+     8.459467,
+     55.478853
+    ],
+    [
+     8.4375,
+     55.478853
+    ],
+    [
+     8.4375,
+     55.466402
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  8.4375,
+  55.466402,
+  8.459467,
+  55.478853
+ ],
+ "properties": {
+  "title": "Street-level images in Esbjerg, Syddanmark, Denmark",
+  "description": "The 20,965 Global Streetscapes images that the publisher assigned to Esbjerg (Denmark, simplemaps city_id 1208757169): 20,820 from Mapillary and 145 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1970-05-21T21:13:56Z",
+  "end_datetime": "2023-05-07T15:39:42Z",
+  "table:row_count": 20965,
+  "streetscapes:city_id": 1208757169,
+  "streetscapes:city": "Esbjerg",
+  "streetscapes:country": "Denmark",
+  "streetscapes:iso3": "DNK",
+  "streetscapes:admin_name": "Syddanmark",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/dnk-esbjerg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Esbjerg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 9146142,
+   "file:checksum": "12208bb3b49acaf04d496c769cc9c7c549de7280887d58e32231d0547d709403cd45",
+   "table:row_count": 20965,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/denmark/dnk-esbjerg/dnk-esbjerg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Esbjerg, Syddanmark, Denmark"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

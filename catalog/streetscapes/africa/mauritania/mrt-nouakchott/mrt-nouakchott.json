@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mrt-nouakchott",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -15.996088,
+     18.083206
+    ],
+    [
+     -15.974137,
+     18.083206
+    ],
+    [
+     -15.974137,
+     18.104087
+    ],
+    [
+     -15.996088,
+     18.104087
+    ],
+    [
+     -15.996088,
+     18.083206
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -15.996088,
+  18.083206,
+  -15.974137,
+  18.104087
+ ],
+ "properties": {
+  "title": "Street-level images in Nouakchott, Mauritania",
+  "description": "The 2,371 Global Streetscapes images that the publisher assigned to Nouakchott (Mauritania, simplemaps city_id 1478414984): 2,332 from Mapillary and 39 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-06-14T14:25:25Z",
+  "end_datetime": "2022-12-06T09:19:06Z",
+  "table:row_count": 2371,
+  "streetscapes:city_id": 1478414984,
+  "streetscapes:city": "Nouakchott",
+  "streetscapes:country": "Mauritania",
+  "streetscapes:iso3": "MRT",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mrt-nouakchott.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nouakchott, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1115285,
+   "file:checksum": "12205e45b6f1b41c0c07eedf9a41c36b2789e0262c7814434792450c0e825367b357",
+   "table:row_count": 2371,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/mauritania/mrt-nouakchott/mrt-nouakchott.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nouakchott, Mauritania"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

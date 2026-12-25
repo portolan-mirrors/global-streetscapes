@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-shinagawa-ku",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     139.724121,
+     35.585856
+    ],
+    [
+     139.746088,
+     35.585856
+    ],
+    [
+     139.746088,
+     35.603719
+    ],
+    [
+     139.724121,
+     35.603719
+    ],
+    [
+     139.724121,
+     35.585856
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  139.724121,
+  35.585856,
+  139.746088,
+  35.603719
+ ],
+ "properties": {
+  "title": "Street-level images in Shinagawa-ku, Tōkyō, Japan",
+  "description": "The 45,784 Global Streetscapes images that the publisher assigned to Shinagawa-ku (Japan, simplemaps city_id 1392003304): 45,496 from Mapillary and 288 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-05-18T06:40:42Z",
+  "end_datetime": "2024-01-17T03:00:07Z",
+  "table:row_count": 45784,
+  "streetscapes:city_id": 1392003304,
+  "streetscapes:city": "Shinagawa-ku",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Tōkyō",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-shinagawa-ku.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Shinagawa-ku, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 19715674,
+   "file:checksum": "12200c13c201f04df7ea6fe2556d3b42fcb38a8b38fcb9afb96bb3a9104b10b0291c",
+   "table:row_count": 45784,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/tokyo/jpn-shinagawa-ku/jpn-shinagawa-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Shinagawa-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

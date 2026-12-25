@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-washington",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -77.036133,
+     38.891037
+    ],
+    [
+     -77.014161,
+     38.891037
+    ],
+    [
+     -77.014161,
+     38.908133
+    ],
+    [
+     -77.036133,
+     38.908133
+    ],
+    [
+     -77.036133,
+     38.891037
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -77.036133,
+  38.891037,
+  -77.014161,
+  38.908133
+ ],
+ "properties": {
+  "title": "Street-level images in Washington, District of Columbia, United States",
+  "description": "The 207,103 Global Streetscapes images that the publisher assigned to Washington (United States, simplemaps city_id 1840006060): 197,080 from Mapillary and 10,023 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-05-02T09:37:50Z",
+  "end_datetime": "2022-12-16T14:20:31Z",
+  "table:row_count": 207103,
+  "streetscapes:city_id": 1840006060,
+  "streetscapes:city": "Washington",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "District of Columbia",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-washington.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Washington, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 79712773,
+   "file:checksum": "1220f385dee458f9d7ea6e34a7d0731a81d8cc3bf860937b8648cea0484d1116fb53",
+   "table:row_count": 207103,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/district-of-columbia/usa-washington/usa-washington.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Washington, District of Columbia, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

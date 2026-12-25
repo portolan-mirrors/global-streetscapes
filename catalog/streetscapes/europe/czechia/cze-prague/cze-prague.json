@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "cze-prague",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     14.414062,
+     50.078296
+    ],
+    [
+     14.43603,
+     50.078296
+    ],
+    [
+     14.43603,
+     50.092393
+    ],
+    [
+     14.414062,
+     50.092393
+    ],
+    [
+     14.414062,
+     50.078296
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  14.414062,
+  50.078296,
+  14.43603,
+  50.092393
+ ],
+ "properties": {
+  "title": "Street-level images in Prague, Praha, Hlavní Město, Czechia",
+  "description": "The 55,689 Global Streetscapes images that the publisher assigned to Prague (Czechia, simplemaps city_id 1203744823): 53,794 from Mapillary and 1,895 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1994-08-02T00:00:00Z",
+  "end_datetime": "2022-10-19T18:53:42Z",
+  "table:row_count": 55689,
+  "streetscapes:city_id": 1203744823,
+  "streetscapes:city": "Prague",
+  "streetscapes:country": "Czechia",
+  "streetscapes:iso3": "CZE",
+  "streetscapes:admin_name": "Praha, Hlavní Město",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/cze-prague.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Prague, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 23446848,
+   "file:checksum": "1220d72676bf43657b86986e29132709a129f1eb4dd30fd41936139afe62e93ccb83",
+   "table:row_count": 55689,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/czechia/cze-prague/cze-prague.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Prague, Praha, Hlavní Město, Czechia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

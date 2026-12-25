@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mli-bamako",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -7.998047,
+     12.640354
+    ],
+    [
+     -7.976085,
+     12.640354
+    ],
+    [
+     -7.976085,
+     12.661778
+    ],
+    [
+     -7.998047,
+     12.661778
+    ],
+    [
+     -7.998047,
+     12.640354
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -7.998047,
+  12.640354,
+  -7.976085,
+  12.661778
+ ],
+ "properties": {
+  "title": "Street-level images in Bamako, Bamako, Mali",
+  "description": "The 4,835 Global Streetscapes images that the publisher assigned to Bamako (Mali, simplemaps city_id 1466965925): 4,829 from Mapillary and 6 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-09-01T11:46:43Z",
+  "end_datetime": "2022-12-19T09:15:14Z",
+  "table:row_count": 4835,
+  "streetscapes:city_id": 1466965925,
+  "streetscapes:city": "Bamako",
+  "streetscapes:country": "Mali",
+  "streetscapes:iso3": "MLI",
+  "streetscapes:admin_name": "Bamako",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mli-bamako.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bamako, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2163551,
+   "file:checksum": "1220a4c0683af9995b9752ca2c8c8f80590571db0d4d8d43bfd2e862a7592c12dd4f",
+   "table:row_count": 4835,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/mali/mli-bamako/mli-bamako.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bamako, Bamako, Mali"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

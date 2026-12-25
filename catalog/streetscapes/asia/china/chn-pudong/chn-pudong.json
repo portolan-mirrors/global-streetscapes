@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "chn-pudong",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     121.530778,
+     31.222202
+    ],
+    [
+     121.552733,
+     31.222202
+    ],
+    [
+     121.552733,
+     31.240985
+    ],
+    [
+     121.530778,
+     31.240985
+    ],
+    [
+     121.530778,
+     31.222202
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  121.530778,
+  31.222202,
+  121.552733,
+  31.240985
+ ],
+ "properties": {
+  "title": "Street-level images in Pudong, Shanghai, China",
+  "description": "The 8,459 Global Streetscapes images that the publisher assigned to Pudong (China, simplemaps city_id 1156644508): 4,111 from Mapillary and 4,348 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-10-16T16:43:58Z",
+  "end_datetime": "2022-01-08T09:02:23Z",
+  "table:row_count": 8459,
+  "streetscapes:city_id": 1156644508,
+  "streetscapes:city": "Pudong",
+  "streetscapes:country": "China",
+  "streetscapes:iso3": "CHN",
+  "streetscapes:admin_name": "Shanghai",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/chn-pudong.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Pudong, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3189063,
+   "file:checksum": "1220583451b6a6bb4d96958bb99f52bc86d32133704cdd4d1b2e0fe4707a51908df8",
+   "table:row_count": 8459,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/china/chn-pudong/chn-pudong.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pudong, Shanghai, China"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gbr-burnley",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.263046,
+     53.787691
+    ],
+    [
+     -2.241232,
+     53.787691
+    ],
+    [
+     -2.241232,
+     53.800608
+    ],
+    [
+     -2.263046,
+     53.800608
+    ],
+    [
+     -2.263046,
+     53.787691
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -2.263046,
+  53.787691,
+  -2.241232,
+  53.800608
+ ],
+ "properties": {
+  "title": "Street-level images in Burnley, Lancashire, United Kingdom",
+  "description": "The 332 Global Streetscapes images that the publisher assigned to Burnley (United Kingdom, simplemaps city_id 1826565522): 173 from Mapillary and 159 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-05-06T17:15:35Z",
+  "end_datetime": "2019-11-22T17:09:38Z",
+  "table:row_count": 332,
+  "streetscapes:city_id": 1826565522,
+  "streetscapes:city": "Burnley",
+  "streetscapes:country": "United Kingdom",
+  "streetscapes:iso3": "GBR",
+  "streetscapes:admin_name": "Lancashire",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gbr-burnley.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Burnley, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 214432,
+   "file:checksum": "12201aa774adbccb0242c608db0e1e92ec4cb34379ee7891763f2d803cf8b0b034b7",
+   "table:row_count": 332,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/gbr-burnley/gbr-burnley.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Burnley, Lancashire, United Kingdom"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

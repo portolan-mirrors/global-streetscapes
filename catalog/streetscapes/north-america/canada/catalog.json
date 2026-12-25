@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-canada",
+ "title": "Canada: Global Streetscapes cities",
+ "description": "The 132,969 Global Streetscapes images in Canada, grouped by cities: 9 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/canada/catalog.json",
+   "type": "application/json",
+   "title": "Canada: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./can-abbotsford/can-abbotsford.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Abbotsford, British Columbia, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-airdrie/can-airdrie.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Airdrie, Alberta, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-aurora/can-aurora.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Aurora, Ontario, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-dieppe/can-dieppe.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dieppe, New Brunswick, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-kitchener/can-kitchener.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kitchener, Ontario, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-mississippi-mills/can-mississippi-mills.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mississippi Mills, Ontario, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-ottawa/can-ottawa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ottawa, Ontario, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-toronto/can-toronto.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Toronto, Ontario, Canada"
+  },
+  {
+   "rel": "item",
+   "href": "./can-vancouver/can-vancouver.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vancouver, British Columbia, Canada"
+  }
+ ]
+}

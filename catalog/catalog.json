@@ -1,39 +1,91 @@
 {
-  "type": "Catalog",
-  "stac_version": "1.1.0",
-  "stac_extensions": [
-    "https://schemas.portolan-sdi.org/portolan/v0.2.0/schema.json"
-  ],
-  "id": "example-catalog",
-  "title": "Example Catalog",
-  "description": "TODO(setup): one or two sentences saying what this catalog holds, who produced the data, and who it is for. A person and an agent both read this first.",
-  "links": [
-    {
-      "rel": "root",
-      "href": "./catalog.json",
-      "type": "application/json"
-    },
-    {
-      "rel": "describedby",
-      "href": "./README.md",
-      "type": "text/markdown",
-      "title": "Catalog README"
-    },
-    {
-      "rel": "agents",
-      "href": "./AGENTS.md",
-      "type": "text/markdown",
-      "title": "Catalog agent guide"
-    },
-    {
-      "rel": "vcs",
-      "href": "https://github.com/TODO(setup)",
-      "title": "Source repository"
-    },
-    {
-      "rel": "issues",
-      "href": "https://github.com/TODO(setup)/issues",
-      "title": "Issue tracker"
-    }
-  ]
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "global-streetscapes",
+ "title": "Global Streetscapes (NUS Urban Analytics Lab)",
+ "description": "Mirror of [Global Streetscapes](https://ual.sg/project/global-streetscapes/) by the NUS Urban Analytics Lab: the attributes of 10,004,551 street-level images from Mapillary and KartaView in 688 cities, joined into one GeoParquet per city with point geometry and map tiles. The images stay on their platforms. CC BY-SA 4.0. Start with the [agent guide](AGENTS.md).",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "./catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "icon",
+   "href": "./_assets/icon.png",
+   "type": "image/png",
+   "title": "Street-view pin (drawn for this mirror, not a NUS or UAL logo)"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "via",
+   "href": "https://ual.sg/project/global-streetscapes/",
+   "type": "text/html",
+   "title": "Global Streetscapes project page, NUS UAL"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  },
+  {
+   "rel": "child",
+   "href": "./streetscapes/collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/catalog.json",
+   "type": "text/html",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab) in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
 }

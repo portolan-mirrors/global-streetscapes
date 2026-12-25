@@ -1,0 +1,55 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-united-states-new-york",
+ "title": "New York, United States: Global Streetscapes cities",
+ "description": "The 24,983 Global Streetscapes images in New York, United States, grouped by cities: 2 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/new-york/catalog.json",
+   "type": "application/json",
+   "title": "New York, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-ithaca/usa-ithaca.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ithaca, New York, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-new-york/usa-new-york.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in New York, New York, United States"
+  }
+ ]
+}

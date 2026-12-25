@@ -1,0 +1,85 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-thailand",
+ "title": "Thailand: Global Streetscapes cities",
+ "description": "The 138,739 Global Streetscapes images in Thailand, grouped by cities: 7 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/thailand/catalog.json",
+   "type": "application/json",
+   "title": "Thailand: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-ban-bang-krang/tha-ban-bang-krang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ban Bang Krang, Nonthaburi, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-ban-buak-khang/tha-ban-buak-khang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ban Buak Khang, Chiang Mai, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-bangkok/tha-bangkok.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bangkok, Krung Thep Maha Nakhon, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-chiang-mai/tha-chiang-mai.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chiang Mai, Chiang Mai, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-mae-sot/tha-mae-sot.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mae Sot, Tak, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-phra-nakhon-si-ayutthaya/tha-phra-nakhon-si-ayutthaya.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Phra Nakhon Si Ayutthaya, Phra Nakhon Si Ayutthaya, Thailand"
+  },
+  {
+   "rel": "item",
+   "href": "./tha-udon-thani/tha-udon-thani.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Udon Thani, Udon Thani, Thailand"
+  }
+ ]
+}

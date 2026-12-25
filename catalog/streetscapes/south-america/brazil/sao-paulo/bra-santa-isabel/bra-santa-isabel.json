@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-santa-isabel",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -46.230458,
+     -23.322075
+    ],
+    [
+     -46.218855,
+     -23.322075
+    ],
+    [
+     -46.218855,
+     -23.304517
+    ],
+    [
+     -46.230458,
+     -23.304517
+    ],
+    [
+     -46.230458,
+     -23.322075
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -46.230458,
+  -23.322075,
+  -46.218855,
+  -23.304517
+ ],
+ "properties": {
+  "title": "Street-level images in Santa Isabel, São Paulo, Brazil",
+  "description": "The 3,937 Global Streetscapes images that the publisher assigned to Santa Isabel (Brazil, simplemaps city_id 1076338328): 3,937 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-12-29T18:37:43Z",
+  "end_datetime": "2021-01-24T14:18:35Z",
+  "table:row_count": 3937,
+  "streetscapes:city_id": 1076338328,
+  "streetscapes:city": "Santa Isabel",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "São Paulo",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-santa-isabel.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Santa Isabel, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1694676,
+   "file:checksum": "122022e723b6e4531146037d983a32e274d58155e7022e78a70e4f79b3f2ba467cf0",
+   "table:row_count": 3937,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/sao-paulo/bra-santa-isabel/bra-santa-isabel.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santa Isabel, São Paulo, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "est-tallinn",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     24.741211,
+     59.433906
+    ],
+    [
+     24.763178,
+     59.433906
+    ],
+    [
+     24.763178,
+     59.445075
+    ],
+    [
+     24.741211,
+     59.445075
+    ],
+    [
+     24.741211,
+     59.433906
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  24.741211,
+  59.433906,
+  24.763178,
+  59.445075
+ ],
+ "properties": {
+  "title": "Street-level images in Tallinn, Harjumaa, Estonia",
+  "description": "The 91,444 Global Streetscapes images that the publisher assigned to Tallinn (Estonia, simplemaps city_id 1233260021): 88,720 from Mapillary and 2,724 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2011-08-14T13:29:44Z",
+  "end_datetime": "2022-11-26T10:46:17Z",
+  "table:row_count": 91444,
+  "streetscapes:city_id": 1233260021,
+  "streetscapes:city": "Tallinn",
+  "streetscapes:country": "Estonia",
+  "streetscapes:iso3": "EST",
+  "streetscapes:admin_name": "Harjumaa",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/est-tallinn.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tallinn, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 39577247,
+   "file:checksum": "122087eb4e98bca09f9a0e78eed7ebab2cf58846345cc7368e3e10d7bff40b3acfdd",
+   "table:row_count": 91444,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/estonia/est-tallinn/est-tallinn.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tallinn, Harjumaa, Estonia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

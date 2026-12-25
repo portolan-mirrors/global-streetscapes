@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-philippines",
+ "title": "Philippines: Global Streetscapes cities",
+ "description": "The 141,697 Global Streetscapes images in Philippines, grouped by cities: 9 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/philippines/catalog.json",
+   "type": "application/json",
+   "title": "Philippines: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-cainta/phl-cainta.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cainta, Rizal, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-dumaguete-city/phl-dumaguete-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dumaguete City, Negros Oriental, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-manila/phl-manila.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Manila, Manila, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-rodriguez/phl-rodriguez.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rodriguez, Rizal, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-roxas/phl-roxas.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Roxas, Isabela, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-san-jose-del-monte/phl-san-jose-del-monte.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Jose del Monte, Bulacan, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-sariaya/phl-sariaya.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sariaya, Quezon, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-tagaytay/phl-tagaytay.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tagaytay, Cavite, Philippines"
+  },
+  {
+   "rel": "item",
+   "href": "./phl-tarlac-city/phl-tarlac-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tarlac City, Tarlac, Philippines"
+  }
+ ]
+}

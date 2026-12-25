@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-campina-grande-do-sul",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -49.064925,
+     -25.31023
+    ],
+    [
+     -49.042979,
+     -25.31023
+    ],
+    [
+     -49.042979,
+     -25.304318
+    ],
+    [
+     -49.064925,
+     -25.304318
+    ],
+    [
+     -49.064925,
+     -25.31023
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -49.064925,
+  -25.31023,
+  -49.042979,
+  -25.304318
+ ],
+ "properties": {
+  "title": "Street-level images in Campina Grande do Sul, Paraná, Brazil",
+  "description": "The 1,679 Global Streetscapes images that the publisher assigned to Campina Grande do Sul (Brazil, simplemaps city_id 1076807751): 1,679 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-01-21T13:20:38Z",
+  "end_datetime": "2021-04-22T10:17:14Z",
+  "table:row_count": 1679,
+  "streetscapes:city_id": 1076807751,
+  "streetscapes:city": "Campina Grande do Sul",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Paraná",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-campina-grande-do-sul.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Campina Grande do Sul, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 750130,
+   "file:checksum": "1220d43f4835f2e7f46ab15305f79ab1776cb3f38f9ce5a5fd55afc30aa1d7188a47",
+   "table:row_count": 1679,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/parana/bra-campina-grande-do-sul/bra-campina-grande-do-sul.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Campina Grande do Sul, Paraná, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

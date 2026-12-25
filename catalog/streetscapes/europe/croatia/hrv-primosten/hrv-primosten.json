@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hrv-primosten",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     15.91736,
+     43.583088
+    ],
+    [
+     15.93017,
+     43.583088
+    ],
+    [
+     15.93017,
+     43.596306
+    ],
+    [
+     15.91736,
+     43.596306
+    ],
+    [
+     15.91736,
+     43.583088
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  15.91736,
+  43.583088,
+  15.93017,
+  43.596306
+ ],
+ "properties": {
+  "title": "Street-level images in Primošten, Croatia",
+  "description": "The 11,005 Global Streetscapes images that the publisher assigned to Primošten (Croatia, simplemaps city_id 1): 11,005 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2011-08-25T19:44:10Z",
+  "end_datetime": "2022-06-17T17:58:04Z",
+  "table:row_count": 11005,
+  "streetscapes:city_id": 1,
+  "streetscapes:city": "Primošten",
+  "streetscapes:country": "Croatia",
+  "streetscapes:iso3": "HRV",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hrv-primosten.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Primošten, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 4377482,
+   "file:checksum": "1220572d5c74f53ea4fc3490fad88f71ac69c66d0d078ec8df6cbd945e58bd5ded12",
+   "table:row_count": 11005,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/croatia/hrv-primosten/hrv-primosten.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Primošten, Croatia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-volta-redonda",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -44.117039,
+     -22.532833
+    ],
+    [
+     -44.099153,
+     -22.532833
+    ],
+    [
+     -44.099153,
+     -22.513448
+    ],
+    [
+     -44.117039,
+     -22.513448
+    ],
+    [
+     -44.117039,
+     -22.532833
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -44.117039,
+  -22.532833,
+  -44.099153,
+  -22.513448
+ ],
+ "properties": {
+  "title": "Street-level images in Volta Redonda, Rio de Janeiro, Brazil",
+  "description": "The 458 Global Streetscapes images that the publisher assigned to Volta Redonda (Brazil, simplemaps city_id 1076343513): 140 from Mapillary and 318 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-05-30T23:01:23Z",
+  "end_datetime": "2019-02-01T13:01:25Z",
+  "table:row_count": 458,
+  "streetscapes:city_id": 1076343513,
+  "streetscapes:city": "Volta Redonda",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Rio de Janeiro",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-volta-redonda.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Volta Redonda, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 236749,
+   "file:checksum": "12209685223ccfea35bbe3fe13ef09ea16e67ccbfad5f9033a99440cfcd47b4f5a87",
+   "table:row_count": 458,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/rio-de-janeiro/bra-volta-redonda/bra-volta-redonda.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Volta Redonda, Rio de Janeiro, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

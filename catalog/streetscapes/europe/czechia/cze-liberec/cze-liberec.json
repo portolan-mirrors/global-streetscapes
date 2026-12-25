@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "cze-liberec",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     15.051323,
+     50.76431
+    ],
+    [
+     15.072953,
+     50.76431
+    ],
+    [
+     15.072953,
+     50.77557
+    ],
+    [
+     15.051323,
+     50.77557
+    ],
+    [
+     15.051323,
+     50.76431
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  15.051323,
+  50.76431,
+  15.072953,
+  50.77557
+ ],
+ "properties": {
+  "title": "Street-level images in Liberec, Liberecký Kraj, Czechia",
+  "description": "The 777 Global Streetscapes images that the publisher assigned to Liberec (Czechia, simplemaps city_id 1203577727): 744 from Mapillary and 33 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2010-09-27T10:57:43Z",
+  "end_datetime": "2018-08-17T10:27:29Z",
+  "table:row_count": 777,
+  "streetscapes:city_id": 1203577727,
+  "streetscapes:city": "Liberec",
+  "streetscapes:country": "Czechia",
+  "streetscapes:iso3": "CZE",
+  "streetscapes:admin_name": "Liberecký Kraj",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/cze-liberec.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Liberec, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 458961,
+   "file:checksum": "1220a83ab5452cc6cee72ae05ed4c5912e96662365112b3be6bb93c4c702f5aad7df",
+   "table:row_count": 777,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/czechia/cze-liberec/cze-liberec.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Liberec, Liberecký Kraj, Czechia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-aizuwakamatsu",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     139.921875,
+     37.492298
+    ],
+    [
+     139.943842,
+     37.492298
+    ],
+    [
+     139.943842,
+     37.509726
+    ],
+    [
+     139.921875,
+     37.509726
+    ],
+    [
+     139.921875,
+     37.492298
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  139.921875,
+  37.492298,
+  139.943842,
+  37.509726
+ ],
+ "properties": {
+  "title": "Street-level images in Aizuwakamatsu, Fukushima, Japan",
+  "description": "The 127,985 Global Streetscapes images that the publisher assigned to Aizuwakamatsu (Japan, simplemaps city_id 1392003083): 127,503 from Mapillary and 482 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2012-09-21T19:26:19Z",
+  "end_datetime": "2023-08-07T22:02:12Z",
+  "table:row_count": 127985,
+  "streetscapes:city_id": 1392003083,
+  "streetscapes:city": "Aizuwakamatsu",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Fukushima",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-aizuwakamatsu.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Aizuwakamatsu, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 57223596,
+   "file:checksum": "1220af4ccb5ffd9c11342e67ca203b86b1a552bcc107c8b55a88ab4808db9e5669bb",
+   "table:row_count": 127985,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/fukushima/jpn-aizuwakamatsu/jpn-aizuwakamatsu.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Aizuwakamatsu, Fukushima, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

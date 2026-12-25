@@ -1,0 +1,73 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-croatia",
+ "title": "Croatia: Global Streetscapes cities",
+ "description": "The 66,167 Global Streetscapes images in Croatia, grouped by cities: 5 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/croatia/catalog.json",
+   "type": "application/json",
+   "title": "Croatia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./hrv-osijek/hrv-osijek.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Osijek, Osječko-Baranjska Županija, Croatia"
+  },
+  {
+   "rel": "item",
+   "href": "./hrv-primosten/hrv-primosten.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Primošten, Croatia"
+  },
+  {
+   "rel": "item",
+   "href": "./hrv-slavonski-brod/hrv-slavonski-brod.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Slavonski Brod, Brodsko-Posavska Županija, Croatia"
+  },
+  {
+   "rel": "item",
+   "href": "./hrv-split/hrv-split.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Split, Splitsko-Dalmatinska Županija, Croatia"
+  },
+  {
+   "rel": "item",
+   "href": "./hrv-zagreb/hrv-zagreb.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Zagreb, Zagreb, Grad, Croatia"
+  }
+ ]
+}

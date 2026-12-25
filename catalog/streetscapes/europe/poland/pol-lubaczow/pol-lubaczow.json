@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "pol-lubaczow",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     23.115252,
+     50.14952
+    ],
+    [
+     23.135345,
+     50.14952
+    ],
+    [
+     23.135345,
+     50.162802
+    ],
+    [
+     23.115252,
+     50.162802
+    ],
+    [
+     23.115252,
+     50.14952
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  23.115252,
+  50.14952,
+  23.135345,
+  50.162802
+ ],
+ "properties": {
+  "title": "Street-level images in Lubaczów, Podkarpackie, Poland",
+  "description": "The 846 Global Streetscapes images that the publisher assigned to Lubaczów (Poland, simplemaps city_id 1616650009): 0 from Mapillary and 846 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-08-15T11:53:05Z",
+  "end_datetime": "2019-05-04T08:16:20Z",
+  "table:row_count": 846,
+  "streetscapes:city_id": 1616650009,
+  "streetscapes:city": "Lubaczów",
+  "streetscapes:country": "Poland",
+  "streetscapes:iso3": "POL",
+  "streetscapes:admin_name": "Podkarpackie",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/pol-lubaczow.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Lubaczów, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 355566,
+   "file:checksum": "12209765cc61b5e0eaccdfe5819bfec5e13bf072ce10fed8efc9e086399553c2c8b9",
+   "table:row_count": 846,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/poland/pol-lubaczow/pol-lubaczow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lubaczów, Podkarpackie, Poland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

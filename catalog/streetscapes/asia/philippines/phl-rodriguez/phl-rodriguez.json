@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "phl-rodriguez",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     121.113292,
+     14.71114
+    ],
+    [
+     121.135243,
+     14.71114
+    ],
+    [
+     121.135243,
+     14.732381
+    ],
+    [
+     121.113292,
+     14.732381
+    ],
+    [
+     121.113292,
+     14.71114
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  121.113292,
+  14.71114,
+  121.135243,
+  14.732381
+ ],
+ "properties": {
+  "title": "Street-level images in Rodriguez, Rizal, Philippines",
+  "description": "The 3,424 Global Streetscapes images that the publisher assigned to Rodriguez (Philippines, simplemaps city_id 1608543530): 3,305 from Mapillary and 119 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-03-29T22:32:58Z",
+  "end_datetime": "2022-11-23T05:47:55Z",
+  "table:row_count": 3424,
+  "streetscapes:city_id": 1608543530,
+  "streetscapes:city": "Rodriguez",
+  "streetscapes:country": "Philippines",
+  "streetscapes:iso3": "PHL",
+  "streetscapes:admin_name": "Rizal",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/phl-rodriguez.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Rodriguez, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1512922,
+   "file:checksum": "122003141c32e99dfe1efde332dd35232ffe929c7175c3b36dc1d24408c5ec646ad3",
+   "table:row_count": 3424,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/philippines/phl-rodriguez/phl-rodriguez.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rodriguez, Rizal, Philippines"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia",
+ "title": "Asia: Global Streetscapes cities",
+ "description": "The 2,291,768 Global Streetscapes images in Asia, grouped by countries: 162 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/catalog.json",
+   "type": "application/json",
+   "title": "Asia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./afghanistan/catalog.json",
+   "type": "application/json",
+   "title": "Afghanistan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./armenia/catalog.json",
+   "type": "application/json",
+   "title": "Armenia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./azerbaijan/catalog.json",
+   "type": "application/json",
+   "title": "Azerbaijan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bahrain/catalog.json",
+   "type": "application/json",
+   "title": "Bahrain: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bangladesh/catalog.json",
+   "type": "application/json",
+   "title": "Bangladesh: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bhutan/catalog.json",
+   "type": "application/json",
+   "title": "Bhutan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./brunei/catalog.json",
+   "type": "application/json",
+   "title": "Brunei: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./cambodia/catalog.json",
+   "type": "application/json",
+   "title": "Cambodia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./china/catalog.json",
+   "type": "application/json",
+   "title": "China: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./cyprus/catalog.json",
+   "type": "application/json",
+   "title": "Cyprus: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./georgia/catalog.json",
+   "type": "application/json",
+   "title": "Georgia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./hong-kong/catalog.json",
+   "type": "application/json",
+   "title": "Hong Kong: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./india/catalog.json",
+   "type": "application/json",
+   "title": "India: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./indonesia/catalog.json",
+   "type": "application/json",
+   "title": "Indonesia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./iran/catalog.json",
+   "type": "application/json",
+   "title": "Iran: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./iraq/catalog.json",
+   "type": "application/json",
+   "title": "Iraq: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./israel/catalog.json",
+   "type": "application/json",
+   "title": "Israel: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./japan/catalog.json",
+   "type": "application/json",
+   "title": "Japan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./jordan/catalog.json",
+   "type": "application/json",
+   "title": "Jordan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kazakhstan/catalog.json",
+   "type": "application/json",
+   "title": "Kazakhstan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kuwait/catalog.json",
+   "type": "application/json",
+   "title": "Kuwait: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kyrgyzstan/catalog.json",
+   "type": "application/json",
+   "title": "Kyrgyzstan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./laos/catalog.json",
+   "type": "application/json",
+   "title": "Laos: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./lebanon/catalog.json",
+   "type": "application/json",
+   "title": "Lebanon: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./malaysia/catalog.json",
+   "type": "application/json",
+   "title": "Malaysia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./maldives/catalog.json",
+   "type": "application/json",
+   "title": "Maldives: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mongolia/catalog.json",
+   "type": "application/json",
+   "title": "Mongolia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./myanmar/catalog.json",
+   "type": "application/json",
+   "title": "Myanmar: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./nepal/catalog.json",
+   "type": "application/json",
+   "title": "Nepal: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./oman/catalog.json",
+   "type": "application/json",
+   "title": "Oman: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./pakistan/catalog.json",
+   "type": "application/json",
+   "title": "Pakistan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./philippines/catalog.json",
+   "type": "application/json",
+   "title": "Philippines: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./qatar/catalog.json",
+   "type": "application/json",
+   "title": "Qatar: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./saudi-arabia/catalog.json",
+   "type": "application/json",
+   "title": "Saudi Arabia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./singapore/catalog.json",
+   "type": "application/json",
+   "title": "Singapore: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-korea/catalog.json",
+   "type": "application/json",
+   "title": "South Korea: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sri-lanka/catalog.json",
+   "type": "application/json",
+   "title": "Sri Lanka: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./taiwan/catalog.json",
+   "type": "application/json",
+   "title": "Taiwan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tajikistan/catalog.json",
+   "type": "application/json",
+   "title": "Tajikistan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./thailand/catalog.json",
+   "type": "application/json",
+   "title": "Thailand: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./timor-leste/catalog.json",
+   "type": "application/json",
+   "title": "Timor-Leste: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./turkey/catalog.json",
+   "type": "application/json",
+   "title": "Turkey: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./turkmenistan/catalog.json",
+   "type": "application/json",
+   "title": "Turkmenistan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./united-arab-emirates/catalog.json",
+   "type": "application/json",
+   "title": "United Arab Emirates: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./uzbekistan/catalog.json",
+   "type": "application/json",
+   "title": "Uzbekistan: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./vietnam/catalog.json",
+   "type": "application/json",
+   "title": "Vietnam: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./west-bank/catalog.json",
+   "type": "application/json",
+   "title": "West Bank: Global Streetscapes cities"
+  }
+ ]
+}

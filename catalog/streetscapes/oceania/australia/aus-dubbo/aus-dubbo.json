@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "aus-dubbo",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     148.60108,
+     -32.265775
+    ],
+    [
+     148.623025,
+     -32.265775
+    ],
+    [
+     148.623025,
+     -32.249977
+    ],
+    [
+     148.60108,
+     -32.249977
+    ],
+    [
+     148.60108,
+     -32.265775
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  148.60108,
+  -32.265775,
+  148.623025,
+  -32.249977
+ ],
+ "properties": {
+  "title": "Street-level images in Dubbo, New South Wales, Australia",
+  "description": "The 1,349 Global Streetscapes images that the publisher assigned to Dubbo (Australia, simplemaps city_id 1036855042): 1,279 from Mapillary and 70 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-09-21T10:30:23Z",
+  "end_datetime": "2021-04-29T00:29:48Z",
+  "table:row_count": 1349,
+  "streetscapes:city_id": 1036855042,
+  "streetscapes:city": "Dubbo",
+  "streetscapes:country": "Australia",
+  "streetscapes:iso3": "AUS",
+  "streetscapes:admin_name": "New South Wales",
+  "streetscapes:continent": "Oceania",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/aus-dubbo.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Dubbo, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 672497,
+   "file:checksum": "1220d7a03dea50f5ae3dd75c9716f2e4f5dc52670c6b2852025151fab02456bcfc39",
+   "table:row_count": 1349,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/australia/aus-dubbo/aus-dubbo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dubbo, New South Wales, Australia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

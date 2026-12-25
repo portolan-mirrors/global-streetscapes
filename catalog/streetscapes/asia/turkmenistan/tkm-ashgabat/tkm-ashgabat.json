@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "tkm-ashgabat",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     58.381353,
+     37.94421
+    ],
+    [
+     58.403293,
+     37.94421
+    ],
+    [
+     58.403293,
+     37.961511
+    ],
+    [
+     58.381353,
+     37.961511
+    ],
+    [
+     58.381353,
+     37.94421
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  58.381353,
+  37.94421,
+  58.403293,
+  37.961511
+ ],
+ "properties": {
+  "title": "Street-level images in Ashgabat, Ahal, Turkmenistan",
+  "description": "The 1,154 Global Streetscapes images that the publisher assigned to Ashgabat (Turkmenistan, simplemaps city_id 1795049992): 1,113 from Mapillary and 41 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-10-12T10:01:16Z",
+  "end_datetime": "2019-06-10T19:34:28Z",
+  "table:row_count": 1154,
+  "streetscapes:city_id": 1795049992,
+  "streetscapes:city": "Ashgabat",
+  "streetscapes:country": "Turkmenistan",
+  "streetscapes:iso3": "TKM",
+  "streetscapes:admin_name": "Ahal",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/tkm-ashgabat.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ashgabat, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 632038,
+   "file:checksum": "12208ce8bbcbb8257bb1a5771310f75c589d0b34902af36dc4728f0392e62c88a128",
+   "table:row_count": 1154,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/turkmenistan/tkm-ashgabat/tkm-ashgabat.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ashgabat, Ahal, Turkmenistan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

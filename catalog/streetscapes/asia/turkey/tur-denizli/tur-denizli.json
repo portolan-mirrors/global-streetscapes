@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "tur-denizli",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     29.080381,
+     37.772614
+    ],
+    [
+     29.091792,
+     37.772614
+    ],
+    [
+     29.091792,
+     37.788081
+    ],
+    [
+     29.080381,
+     37.788081
+    ],
+    [
+     29.080381,
+     37.772614
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  29.080381,
+  37.772614,
+  29.091792,
+  37.788081
+ ],
+ "properties": {
+  "title": "Street-level images in Denizli, Denizli, Turkey",
+  "description": "The 918 Global Streetscapes images that the publisher assigned to Denizli (Turkey, simplemaps city_id 1792161179): 918 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-06-06T07:02:37Z",
+  "end_datetime": "2023-04-24T12:32:07Z",
+  "table:row_count": 918,
+  "streetscapes:city_id": 1792161179,
+  "streetscapes:city": "Denizli",
+  "streetscapes:country": "Turkey",
+  "streetscapes:iso3": "TUR",
+  "streetscapes:admin_name": "Denizli",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/tur-denizli.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Denizli, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 480657,
+   "file:checksum": "12209d77bfd6d6ddbc6fa95f050d717f7b7dba3546e61b2b7519b0db2dd9e75ad646",
+   "table:row_count": 918,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/turkey/tur-denizli/tur-denizli.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Denizli, Denizli, Turkey"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

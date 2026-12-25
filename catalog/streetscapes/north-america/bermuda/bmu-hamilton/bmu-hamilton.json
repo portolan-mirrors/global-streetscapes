@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bmu-hamilton",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -64.797363,
+     32.291096
+    ],
+    [
+     -64.775401,
+     32.291096
+    ],
+    [
+     -64.775401,
+     32.301127
+    ],
+    [
+     -64.797363,
+     32.301127
+    ],
+    [
+     -64.797363,
+     32.291096
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -64.797363,
+  32.291096,
+  -64.775401,
+  32.301127
+ ],
+ "properties": {
+  "title": "Street-level images in Hamilton, Hamilton, Bermuda",
+  "description": "The 4,325 Global Streetscapes images that the publisher assigned to Hamilton (Bermuda, simplemaps city_id 1060000000): 4,325 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-06-07T15:14:14Z",
+  "end_datetime": "2016-06-07T16:18:12Z",
+  "table:row_count": 4325,
+  "streetscapes:city_id": 1060000000,
+  "streetscapes:city": "Hamilton",
+  "streetscapes:country": "Bermuda",
+  "streetscapes:iso3": "BMU",
+  "streetscapes:admin_name": "Hamilton",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bmu-hamilton.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Hamilton, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2053933,
+   "file:checksum": "1220e9cd68b477b6ce7969b515153224cb0557c9391cdcbedc3b9b3b6e9485e50a2b",
+   "table:row_count": 4325,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/bermuda/bmu-hamilton/bmu-hamilton.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hamilton, Hamilton, Bermuda"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

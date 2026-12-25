@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "geo-tbilisi",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     44.780284,
+     41.722155
+    ],
+    [
+     44.802219,
+     41.722155
+    ],
+    [
+     44.802219,
+     41.726583
+    ],
+    [
+     44.780284,
+     41.726583
+    ],
+    [
+     44.780284,
+     41.722155
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  44.780284,
+  41.722155,
+  44.802219,
+  41.726583
+ ],
+ "properties": {
+  "title": "Street-level images in Tbilisi, Tbilisi, Georgia",
+  "description": "The 340 Global Streetscapes images that the publisher assigned to Tbilisi (Georgia, simplemaps city_id 1268203191): 340 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-07-01T11:05:40Z",
+  "end_datetime": "2019-02-13T10:01:50Z",
+  "table:row_count": 340,
+  "streetscapes:city_id": 1268203191,
+  "streetscapes:city": "Tbilisi",
+  "streetscapes:country": "Georgia",
+  "streetscapes:iso3": "GEO",
+  "streetscapes:admin_name": "Tbilisi",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/geo-tbilisi.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tbilisi, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 225336,
+   "file:checksum": "1220f7bdd941dcd3c7a5c5ed1a5ffe82b65a78be20d1086187df7a9608ae18bfaa9c",
+   "table:row_count": 340,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/georgia/geo-tbilisi/geo-tbilisi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tbilisi, Tbilisi, Georgia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

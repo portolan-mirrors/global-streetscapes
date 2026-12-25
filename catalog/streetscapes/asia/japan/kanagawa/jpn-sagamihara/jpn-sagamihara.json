@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-sagamihara",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     139.350586,
+     35.55011
+    ],
+    [
+     139.372548,
+     35.55011
+    ],
+    [
+     139.372548,
+     35.56798
+    ],
+    [
+     139.350586,
+     35.56798
+    ],
+    [
+     139.350586,
+     35.55011
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  139.350586,
+  35.55011,
+  139.372548,
+  35.56798
+ ],
+ "properties": {
+  "title": "Street-level images in Sagamihara, Kanagawa, Japan",
+  "description": "The 14,026 Global Streetscapes images that the publisher assigned to Sagamihara (Japan, simplemaps city_id 1392967248): 13,992 from Mapillary and 34 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-09-18T01:54:17Z",
+  "end_datetime": "2023-03-12T10:49:59Z",
+  "table:row_count": 14026,
+  "streetscapes:city_id": 1392967248,
+  "streetscapes:city": "Sagamihara",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Kanagawa",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-sagamihara.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Sagamihara, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 6205785,
+   "file:checksum": "12200d75c2a2072d122066b3369855d0507867fececfd3e5b74b0f11b129eb0be436",
+   "table:row_count": 14026,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/kanagawa/jpn-sagamihara/jpn-sagamihara.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sagamihara, Kanagawa, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

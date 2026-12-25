@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bdi-bujumbura",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     29.360458,
+     -3.403629
+    ],
+    [
+     29.366578,
+     -3.403629
+    ],
+    [
+     29.366578,
+     -3.38184
+    ],
+    [
+     29.360458,
+     -3.38184
+    ],
+    [
+     29.360458,
+     -3.403629
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  29.360458,
+  -3.403629,
+  29.366578,
+  -3.38184
+ ],
+ "properties": {
+  "title": "Street-level images in Bujumbura, Bujumbura Mairie, Burundi",
+  "description": "The 272 Global Streetscapes images that the publisher assigned to Bujumbura (Burundi, simplemaps city_id 1108101689): 272 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-07-04T08:58:47Z",
+  "end_datetime": "2022-03-12T08:43:52Z",
+  "table:row_count": 272,
+  "streetscapes:city_id": 1108101689,
+  "streetscapes:city": "Bujumbura",
+  "streetscapes:country": "Burundi",
+  "streetscapes:iso3": "BDI",
+  "streetscapes:admin_name": "Bujumbura Mairie",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bdi-bujumbura.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bujumbura, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 198208,
+   "file:checksum": "12209e2e982e33613c7be9948d137881bd7d15fb2027dcf7226c4e8e62934667c010",
+   "table:row_count": 272,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/burundi/bdi-bujumbura/bdi-bujumbura.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bujumbura, Bujumbura Mairie, Burundi"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

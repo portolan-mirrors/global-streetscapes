@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "che-bern",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     7.426758,
+     46.935262
+    ],
+    [
+     7.448729,
+     46.935262
+    ],
+    [
+     7.448729,
+     46.950262
+    ],
+    [
+     7.426758,
+     46.950262
+    ],
+    [
+     7.426758,
+     46.935262
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  7.426758,
+  46.935262,
+  7.448729,
+  46.950262
+ ],
+ "properties": {
+  "title": "Street-level images in Bern, Bern, Switzerland",
+  "description": "The 25,000 Global Streetscapes images that the publisher assigned to Bern (Switzerland, simplemaps city_id 1756374318): 14,872 from Mapillary and 10,128 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2013-03-03T16:23:26Z",
+  "end_datetime": "2023-03-31T10:33:48Z",
+  "table:row_count": 25000,
+  "streetscapes:city_id": 1756374318,
+  "streetscapes:city": "Bern",
+  "streetscapes:country": "Switzerland",
+  "streetscapes:iso3": "CHE",
+  "streetscapes:admin_name": "Bern",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/che-bern.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bern, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 10461575,
+   "file:checksum": "1220eca68239060e730ea9f13f56acaeca91eed2fe54795b991792fde4d5d775d742",
+   "table:row_count": 25000,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/switzerland/che-bern/che-bern.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bern, Bern, Switzerland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

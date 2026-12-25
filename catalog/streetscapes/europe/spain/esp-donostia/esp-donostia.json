@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "esp-donostia",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -1.999512,
+     43.309195
+    ],
+    [
+     -1.977544,
+     43.309195
+    ],
+    [
+     -1.977544,
+     43.325178
+    ],
+    [
+     -1.999512,
+     43.325178
+    ],
+    [
+     -1.999512,
+     43.309195
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -1.999512,
+  43.309195,
+  -1.977544,
+  43.325178
+ ],
+ "properties": {
+  "title": "Street-level images in Donostia, Basque Country, Spain",
+  "description": "The 12,235 Global Streetscapes images that the publisher assigned to Donostia (Spain, simplemaps city_id 1724910555): 8,586 from Mapillary and 3,649 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2007-12-26T10:42:20Z",
+  "end_datetime": "2023-01-19T15:58:00Z",
+  "table:row_count": 12235,
+  "streetscapes:city_id": 1724910555,
+  "streetscapes:city": "Donostia",
+  "streetscapes:country": "Spain",
+  "streetscapes:iso3": "ESP",
+  "streetscapes:admin_name": "Basque Country",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/esp-donostia.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Donostia, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 5133820,
+   "file:checksum": "12207fbc9cf168f9184986eb2098f270f06e16ccf338718e991abbbe24f7ab4b23be",
+   "table:row_count": 12235,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/spain/esp-donostia/esp-donostia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Donostia, Basque Country, Spain"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

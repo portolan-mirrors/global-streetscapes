@@ -1,0 +1,67 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-malaysia",
+ "title": "Malaysia: Global Streetscapes cities",
+ "description": "The 329,772 Global Streetscapes images in Malaysia, grouped by cities: 4 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/malaysia/catalog.json",
+   "type": "application/json",
+   "title": "Malaysia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./mys-bukit-mertajam/mys-bukit-mertajam.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bukit Mertajam, Pulau Pinang, Malaysia"
+  },
+  {
+   "rel": "item",
+   "href": "./mys-kluang/mys-kluang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kluang, Johor, Malaysia"
+  },
+  {
+   "rel": "item",
+   "href": "./mys-kuala-lumpur/mys-kuala-lumpur.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kuala Lumpur, Kuala Lumpur, Malaysia"
+  },
+  {
+   "rel": "item",
+   "href": "./mys-kuantan/mys-kuantan.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kuantan, Pahang, Malaysia"
+  }
+ ]
+}

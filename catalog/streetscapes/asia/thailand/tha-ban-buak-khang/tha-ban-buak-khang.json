@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "tha-ban-buak-khang",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     99.096696,
+     18.687904
+    ],
+    [
+     99.118599,
+     18.687904
+    ],
+    [
+     99.118599,
+     18.708692
+    ],
+    [
+     99.096696,
+     18.708692
+    ],
+    [
+     99.096696,
+     18.687904
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  99.096696,
+  18.687904,
+  99.118599,
+  18.708692
+ ],
+ "properties": {
+  "title": "Street-level images in Ban Buak Khang, Chiang Mai, Thailand",
+  "description": "The 2,755 Global Streetscapes images that the publisher assigned to Ban Buak Khang (Thailand, simplemaps city_id 1764229036): 2,755 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-12-20T09:22:48Z",
+  "end_datetime": "2022-02-01T02:28:44Z",
+  "table:row_count": 2755,
+  "streetscapes:city_id": 1764229036,
+  "streetscapes:city": "Ban Buak Khang",
+  "streetscapes:country": "Thailand",
+  "streetscapes:iso3": "THA",
+  "streetscapes:admin_name": "Chiang Mai",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/tha-ban-buak-khang.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ban Buak Khang, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1260969,
+   "file:checksum": "1220699fad4c19154cedabce28f8d283833364828b8639394e5a65cd507146f18349",
+   "table:row_count": 2755,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/thailand/tha-ban-buak-khang/tha-ban-buak-khang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ban Buak Khang, Chiang Mai, Thailand"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

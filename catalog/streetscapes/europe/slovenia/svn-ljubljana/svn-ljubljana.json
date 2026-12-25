@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "svn-ljubljana",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     14.501953,
+     46.042739
+    ],
+    [
+     14.52392,
+     46.042739
+    ],
+    [
+     14.52392,
+     46.057985
+    ],
+    [
+     14.501953,
+     46.057985
+    ],
+    [
+     14.501953,
+     46.042739
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  14.501953,
+  46.042739,
+  14.52392,
+  46.057985
+ ],
+ "properties": {
+  "title": "Street-level images in Ljubljana, Ljubljana, Slovenia",
+  "description": "The 26,207 Global Streetscapes images that the publisher assigned to Ljubljana (Slovenia, simplemaps city_id 1705917455): 24,390 from Mapillary and 1,817 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-05-25T15:06:49Z",
+  "end_datetime": "2023-01-13T07:50:49Z",
+  "table:row_count": 26207,
+  "streetscapes:city_id": 1705917455,
+  "streetscapes:city": "Ljubljana",
+  "streetscapes:country": "Slovenia",
+  "streetscapes:iso3": "SVN",
+  "streetscapes:admin_name": "Ljubljana",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/svn-ljubljana.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ljubljana, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 10922997,
+   "file:checksum": "1220b305614f2bd11b4fc13c46efc192d856d4a1eb0d641c9a555c976b540f8685dd",
+   "table:row_count": 26207,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/slovenia/svn-ljubljana/svn-ljubljana.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ljubljana, Ljubljana, Slovenia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

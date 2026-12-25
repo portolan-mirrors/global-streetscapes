@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "twn-bade",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     121.289084,
+     24.946477
+    ],
+    [
+     121.310939,
+     24.946477
+    ],
+    [
+     121.310939,
+     24.966135
+    ],
+    [
+     121.289084,
+     24.966135
+    ],
+    [
+     121.289084,
+     24.946477
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  121.289084,
+  24.946477,
+  121.310939,
+  24.966135
+ ],
+ "properties": {
+  "title": "Street-level images in Bade, Taoyuan, Taiwan",
+  "description": "The 1,843 Global Streetscapes images that the publisher assigned to Bade (Taiwan, simplemaps city_id 1158126203): 1,843 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-06-14T03:40:23Z",
+  "end_datetime": "2020-04-02T05:05:29Z",
+  "table:row_count": 1843,
+  "streetscapes:city_id": 1158126203,
+  "streetscapes:city": "Bade",
+  "streetscapes:country": "Taiwan",
+  "streetscapes:iso3": "TWN",
+  "streetscapes:admin_name": "Taoyuan",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/twn-bade.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bade, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 898036,
+   "file:checksum": "12204ac413873c9a9c8d3cc04c2c70e463110058bceec84e9cc12ef5cc72b5c96eec",
+   "table:row_count": 1843,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/taiwan/twn-bade/twn-bade.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bade, Taoyuan, Taiwan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

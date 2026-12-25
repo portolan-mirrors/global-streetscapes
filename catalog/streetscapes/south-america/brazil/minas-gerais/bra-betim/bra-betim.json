@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-betim",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -44.208979,
+     -19.973334
+    ],
+    [
+     -44.187017,
+     -19.973334
+    ],
+    [
+     -44.187017,
+     -19.958278
+    ],
+    [
+     -44.208979,
+     -19.958278
+    ],
+    [
+     -44.208979,
+     -19.973334
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -44.208979,
+  -19.973334,
+  -44.187017,
+  -19.958278
+ ],
+ "properties": {
+  "title": "Street-level images in Betim, Minas Gerais, Brazil",
+  "description": "The 3,301 Global Streetscapes images that the publisher assigned to Betim (Brazil, simplemaps city_id 1076953384): 3,301 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-05-22T19:18:58Z",
+  "end_datetime": "2021-05-22T19:33:54Z",
+  "table:row_count": 3301,
+  "streetscapes:city_id": 1076953384,
+  "streetscapes:city": "Betim",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Minas Gerais",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-betim.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Betim, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1430612,
+   "file:checksum": "122061f3dc724f68c5d8c71a959a94bb8f8f70375fae79ba9e39ee73089320fb0b23",
+   "table:row_count": 3301,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/minas-gerais/bra-betim/bra-betim.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Betim, Minas Gerais, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bfa-ouagadougou",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -1.538059,
+     12.362294
+    ],
+    [
+     -1.516124,
+     12.362294
+    ],
+    [
+     -1.516124,
+     12.382876
+    ],
+    [
+     -1.538059,
+     12.382876
+    ],
+    [
+     -1.538059,
+     12.362294
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -1.538059,
+  12.362294,
+  -1.516124,
+  12.382876
+ ],
+ "properties": {
+  "title": "Street-level images in Ouagadougou, Centre, Burkina Faso",
+  "description": "The 1,138 Global Streetscapes images that the publisher assigned to Ouagadougou (Burkina Faso, simplemaps city_id 1854029208): 1,138 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-08-06T17:06:07Z",
+  "end_datetime": "2022-11-23T10:49:31Z",
+  "table:row_count": 1138,
+  "streetscapes:city_id": 1854029208,
+  "streetscapes:city": "Ouagadougou",
+  "streetscapes:country": "Burkina Faso",
+  "streetscapes:iso3": "BFA",
+  "streetscapes:admin_name": "Centre",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bfa-ouagadougou.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ouagadougou, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 507280,
+   "file:checksum": "12206b3337948c4292ed64cb5ecb1fb5c6d1fef832fc869fd9259896bf8f076bffc6",
+   "table:row_count": 1138,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/burkina-faso/bfa-ouagadougou/bfa-ouagadougou.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ouagadougou, Centre, Burkina Faso"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

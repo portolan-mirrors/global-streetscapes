@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "chl-caldera",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -70.817785,
+     -27.078505
+    ],
+    [
+     -70.804412,
+     -27.078505
+    ],
+    [
+     -70.804412,
+     -27.059193
+    ],
+    [
+     -70.817785,
+     -27.059193
+    ],
+    [
+     -70.817785,
+     -27.078505
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -70.817785,
+  -27.078505,
+  -70.804412,
+  -27.059193
+ ],
+ "properties": {
+  "title": "Street-level images in Caldera, Atacama, Chile",
+  "description": "The 265 Global Streetscapes images that the publisher assigned to Caldera (Chile, simplemaps city_id 1152916235): 265 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-03-09T19:49:51Z",
+  "end_datetime": "2023-03-03T12:40:28Z",
+  "table:row_count": 265,
+  "streetscapes:city_id": 1152916235,
+  "streetscapes:city": "Caldera",
+  "streetscapes:country": "Chile",
+  "streetscapes:iso3": "CHL",
+  "streetscapes:admin_name": "Atacama",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/chl-caldera.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Caldera, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 201820,
+   "file:checksum": "1220f69f9a3d684ba01e495934a79b57b5e1351f5a5b42813c228b5679dd3eebf4f5",
+   "table:row_count": 265,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/chile/chl-caldera/chl-caldera.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Caldera, Atacama, Chile"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

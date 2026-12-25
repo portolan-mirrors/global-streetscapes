@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-west-warwick",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -71.520996,
+     41.689334
+    ],
+    [
+     -71.499029,
+     41.689334
+    ],
+    [
+     -71.499029,
+     41.705708
+    ],
+    [
+     -71.520996,
+     41.705708
+    ],
+    [
+     -71.520996,
+     41.689334
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -71.520996,
+  41.689334,
+  -71.499029,
+  41.705708
+ ],
+ "properties": {
+  "title": "Street-level images in West Warwick, Rhode Island, United States",
+  "description": "The 1,939 Global Streetscapes images that the publisher assigned to West Warwick (United States, simplemaps city_id 1840106223): 1,939 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-09-06T22:59:39Z",
+  "end_datetime": "2021-04-20T20:57:50Z",
+  "table:row_count": 1939,
+  "streetscapes:city_id": 1840106223,
+  "streetscapes:city": "West Warwick",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Rhode Island",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-west-warwick.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in West Warwick, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 942162,
+   "file:checksum": "12204c586517f0f4bd41b6075e0d18b89b24e5747f55d68d6386c6cc676597cd8455",
+   "table:row_count": 1939,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/rhode-island/usa-west-warwick/usa-west-warwick.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in West Warwick, Rhode Island, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

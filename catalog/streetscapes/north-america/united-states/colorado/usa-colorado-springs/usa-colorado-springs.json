@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-colorado-springs",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -104.765625,
+     38.856824
+    ],
+    [
+     -104.743658,
+     38.856824
+    ],
+    [
+     -104.743658,
+     38.873929
+    ],
+    [
+     -104.765625,
+     38.873929
+    ],
+    [
+     -104.765625,
+     38.856824
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -104.765625,
+  38.856824,
+  -104.743658,
+  38.873929
+ ],
+ "properties": {
+  "title": "Street-level images in Colorado Springs, Colorado, United States",
+  "description": "The 30,263 Global Streetscapes images that the publisher assigned to Colorado Springs (United States, simplemaps city_id 1840018825): 30,263 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-08-04T01:49:41Z",
+  "end_datetime": "2020-09-23T14:17:40Z",
+  "table:row_count": 30263,
+  "streetscapes:city_id": 1840018825,
+  "streetscapes:city": "Colorado Springs",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Colorado",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-colorado-springs.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Colorado Springs, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 11357212,
+   "file:checksum": "122088f86b463f86b6f0c32a0e1c546fe0512d497cec90d2dfdcda608cc7c0a2f526",
+   "table:row_count": 30263,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/colorado/usa-colorado-springs/usa-colorado-springs.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Colorado Springs, Colorado, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

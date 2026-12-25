@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mys-kuantan",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     103.315435,
+     3.79854
+    ],
+    [
+     103.337225,
+     3.79854
+    ],
+    [
+     103.337225,
+     3.817491
+    ],
+    [
+     103.315435,
+     3.817491
+    ],
+    [
+     103.315435,
+     3.79854
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  103.315435,
+  3.79854,
+  103.337225,
+  3.817491
+ ],
+ "properties": {
+  "title": "Street-level images in Kuantan, Pahang, Malaysia",
+  "description": "The 2,249 Global Streetscapes images that the publisher assigned to Kuantan (Malaysia, simplemaps city_id 1458763489): 2,039 from Mapillary and 210 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-05-23T12:56:14Z",
+  "end_datetime": "2021-09-08T05:30:33Z",
+  "table:row_count": 2249,
+  "streetscapes:city_id": 1458763489,
+  "streetscapes:city": "Kuantan",
+  "streetscapes:country": "Malaysia",
+  "streetscapes:iso3": "MYS",
+  "streetscapes:admin_name": "Pahang",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mys-kuantan.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kuantan, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1060201,
+   "file:checksum": "1220bb35351387c43b30f51a0a74f76254d7461c965caf740173c862976abfa3cd16",
+   "table:row_count": 2249,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/malaysia/mys-kuantan/mys-kuantan.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kuantan, Pahang, Malaysia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

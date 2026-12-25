@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "idn-sumenep",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     113.840349,
+     -7.013651
+    ],
+    [
+     113.862304,
+     -7.013651
+    ],
+    [
+     113.862304,
+     -6.99198
+    ],
+    [
+     113.840349,
+     -6.99198
+    ],
+    [
+     113.840349,
+     -7.013651
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  113.840349,
+  -7.013651,
+  113.862304,
+  -6.99198
+ ],
+ "properties": {
+  "title": "Street-level images in Sumenep, Jawa Timur, Indonesia",
+  "description": "The 3,363 Global Streetscapes images that the publisher assigned to Sumenep (Indonesia, simplemaps city_id 1360439354): 100 from Mapillary and 3,263 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-11-18T08:39:42Z",
+  "end_datetime": "2020-06-14T04:22:08Z",
+  "table:row_count": 3363,
+  "streetscapes:city_id": 1360439354,
+  "streetscapes:city": "Sumenep",
+  "streetscapes:country": "Indonesia",
+  "streetscapes:iso3": "IDN",
+  "streetscapes:admin_name": "Jawa Timur",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/idn-sumenep.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Sumenep, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1204658,
+   "file:checksum": "12208adc609fbf39419e3a1a44305d6de521e2a2d2e2f77ef674f08005fa5116f3ae",
+   "table:row_count": 3363,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/indonesia/idn-sumenep/idn-sumenep.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sumenep, Jawa Timur, Indonesia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

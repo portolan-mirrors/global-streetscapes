@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-provo",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -111.665039,
+     40.229222
+    ],
+    [
+     -111.643072,
+     40.229222
+    ],
+    [
+     -111.643072,
+     40.245992
+    ],
+    [
+     -111.665039,
+     40.245992
+    ],
+    [
+     -111.665039,
+     40.229222
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -111.665039,
+  40.229222,
+  -111.643072,
+  40.245992
+ ],
+ "properties": {
+  "title": "Street-level images in Provo, Utah, United States",
+  "description": "The 5,871 Global Streetscapes images that the publisher assigned to Provo (United States, simplemaps city_id 1840020174): 5,871 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-05-21T02:42:18Z",
+  "end_datetime": "2020-09-12T12:50:46Z",
+  "table:row_count": 5871,
+  "streetscapes:city_id": 1840020174,
+  "streetscapes:city": "Provo",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Utah",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-provo.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Provo, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2590840,
+   "file:checksum": "12207e549387d7fbc9a47dc3be13c5803e1aeb9740125b0fd847d581d27868d576ab",
+   "table:row_count": 5871,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/utah/usa-provo/usa-provo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Provo, Utah, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

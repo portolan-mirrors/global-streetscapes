@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gbr-loanhead",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -3.164057,
+     55.875326
+    ],
+    [
+     -3.142122,
+     55.875326
+    ],
+    [
+     -3.142122,
+     55.887626
+    ],
+    [
+     -3.164057,
+     55.887626
+    ],
+    [
+     -3.164057,
+     55.875326
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -3.164057,
+  55.875326,
+  -3.142122,
+  55.887626
+ ],
+ "properties": {
+  "title": "Street-level images in Loanhead, Midlothian, United Kingdom",
+  "description": "The 1,767 Global Streetscapes images that the publisher assigned to Loanhead (United Kingdom, simplemaps city_id 1826339213): 1,767 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-02-07T13:15:30Z",
+  "end_datetime": "2023-01-15T16:08:41Z",
+  "table:row_count": 1767,
+  "streetscapes:city_id": 1826339213,
+  "streetscapes:city": "Loanhead",
+  "streetscapes:country": "United Kingdom",
+  "streetscapes:iso3": "GBR",
+  "streetscapes:admin_name": "Midlothian",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gbr-loanhead.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Loanhead, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 927959,
+   "file:checksum": "1220c06aafd80c894277646a8484427fc5ec73ce0f1b58d65e1cb98c049170904eca",
+   "table:row_count": 1767,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/gbr-loanhead/gbr-loanhead.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Loanhead, Midlothian, United Kingdom"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ury-las-piedras",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -56.210437,
+     -34.721514
+    ],
+    [
+     -56.206065,
+     -34.721514
+    ],
+    [
+     -56.206065,
+     -34.707804
+    ],
+    [
+     -56.210437,
+     -34.707804
+    ],
+    [
+     -56.210437,
+     -34.721514
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -56.210437,
+  -34.721514,
+  -56.206065,
+  -34.707804
+ ],
+ "properties": {
+  "title": "Street-level images in Las Piedras, Canelones, Uruguay",
+  "description": "The 291 Global Streetscapes images that the publisher assigned to Las Piedras (Uruguay, simplemaps city_id 1858563314): 291 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-11-20T16:06:52Z",
+  "end_datetime": "2016-11-20T16:20:31Z",
+  "table:row_count": 291,
+  "streetscapes:city_id": 1858563314,
+  "streetscapes:city": "Las Piedras",
+  "streetscapes:country": "Uruguay",
+  "streetscapes:iso3": "URY",
+  "streetscapes:admin_name": "Canelones",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ury-las-piedras.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Las Piedras, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 202834,
+   "file:checksum": "12208899f1f67f70e44ee9f2ab34163c87bc90447871e720fd6f9a8cc46137796c92",
+   "table:row_count": 291,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/uruguay/ury-las-piedras/ury-las-piedras.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Las Piedras, Canelones, Uruguay"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

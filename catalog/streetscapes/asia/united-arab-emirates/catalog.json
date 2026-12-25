@@ -1,0 +1,61 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-united-arab-emirates",
+ "title": "United Arab Emirates: Global Streetscapes cities",
+ "description": "The 45,686 Global Streetscapes images in United Arab Emirates, grouped by cities: 3 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/united-arab-emirates/catalog.json",
+   "type": "application/json",
+   "title": "United Arab Emirates: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./are-abu-dhabi/are-abu-dhabi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Abu Dhabi, Abū Z̧aby, United Arab Emirates"
+  },
+  {
+   "rel": "item",
+   "href": "./are-al-ayn/are-al-ayn.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Al ‘Ayn, Abū Z̧aby, United Arab Emirates"
+  },
+  {
+   "rel": "item",
+   "href": "./are-dubai/are-dubai.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dubai, Dubayy, United Arab Emirates"
+  }
+ ]
+}

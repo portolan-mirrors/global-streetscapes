@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ecu-santo-domingo-de-los-colorados",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -79.189453,
+     -0.26366
+    ],
+    [
+     -79.167486,
+     -0.26366
+    ],
+    [
+     -79.167486,
+     -0.241699
+    ],
+    [
+     -79.189453,
+     -0.241699
+    ],
+    [
+     -79.189453,
+     -0.26366
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -79.189453,
+  -0.26366,
+  -79.167486,
+  -0.241699
+ ],
+ "properties": {
+  "title": "Street-level images in Santo Domingo de los Colorados, Santo Domingo de los Tsáchilas, Ecuador",
+  "description": "The 7,029 Global Streetscapes images that the publisher assigned to Santo Domingo de los Colorados (Ecuador, simplemaps city_id 1218148017): 7,029 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-10-30T13:04:02Z",
+  "end_datetime": "2020-08-10T14:36:52Z",
+  "table:row_count": 7029,
+  "streetscapes:city_id": 1218148017,
+  "streetscapes:city": "Santo Domingo de los Colorados",
+  "streetscapes:country": "Ecuador",
+  "streetscapes:iso3": "ECU",
+  "streetscapes:admin_name": "Santo Domingo de los Tsáchilas",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ecu-santo-domingo-de-los-colorados.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Santo Domingo de los Colorados, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2971689,
+   "file:checksum": "12201861440eec0f6939e96035cd2c2448516bb4e94111b145a85466a4cf6c5ffdbe",
+   "table:row_count": 7029,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/ecuador/ecu-santo-domingo-de-los-colorados/ecu-santo-domingo-de-los-colorados.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santo Domingo de los Colorados, Santo Domingo de los Tsáchilas, Ecuador"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

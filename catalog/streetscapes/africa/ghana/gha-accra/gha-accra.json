@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gha-accra",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -0.197749,
+     5.594124
+    ],
+    [
+     -0.175787,
+     5.594124
+    ],
+    [
+     -0.175787,
+     5.61598
+    ],
+    [
+     -0.197749,
+     5.61598
+    ],
+    [
+     -0.197749,
+     5.594124
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -0.197749,
+  5.594124,
+  -0.175787,
+  5.61598
+ ],
+ "properties": {
+  "title": "Street-level images in Accra, Greater Accra, Ghana",
+  "description": "The 7,149 Global Streetscapes images that the publisher assigned to Accra (Ghana, simplemaps city_id 1288299415): 7,149 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-02-03T10:25:23Z",
+  "end_datetime": "2020-05-15T14:14:24Z",
+  "table:row_count": 7149,
+  "streetscapes:city_id": 1288299415,
+  "streetscapes:city": "Accra",
+  "streetscapes:country": "Ghana",
+  "streetscapes:iso3": "GHA",
+  "streetscapes:admin_name": "Greater Accra",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gha-accra.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Accra, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3196752,
+   "file:checksum": "1220fbbb22aef2b279facbef1a355cbe858b784c387b8a8216cfb1aa2b763634e158",
+   "table:row_count": 7149,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/ghana/gha-accra/gha-accra.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Accra, Greater Accra, Ghana"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

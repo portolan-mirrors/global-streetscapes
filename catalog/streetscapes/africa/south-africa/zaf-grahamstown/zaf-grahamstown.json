@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "zaf-grahamstown",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     26.499528,
+     -33.30295
+    ],
+    [
+     26.504876,
+     -33.30295
+    ],
+    [
+     26.504876,
+     -33.298785
+    ],
+    [
+     26.499528,
+     -33.298785
+    ],
+    [
+     26.499528,
+     -33.30295
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  26.499528,
+  -33.30295,
+  26.504876,
+  -33.298785
+ ],
+ "properties": {
+  "title": "Street-level images in Grahamstown, Eastern Cape, South Africa",
+  "description": "The 67 Global Streetscapes images that the publisher assigned to Grahamstown (South Africa, simplemaps city_id 1710671857): 67 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-06-24T10:48:15Z",
+  "end_datetime": "2019-06-24T11:05:57Z",
+  "table:row_count": 67,
+  "streetscapes:city_id": 1710671857,
+  "streetscapes:city": "Grahamstown",
+  "streetscapes:country": "South Africa",
+  "streetscapes:iso3": "ZAF",
+  "streetscapes:admin_name": "Eastern Cape",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/zaf-grahamstown.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Grahamstown, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 110109,
+   "file:checksum": "1220bda7e15ab362c3ef60f0ebb6e221207594ab9f3e1bac865925f00ff1403f7aa7",
+   "table:row_count": 67,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/south-africa/zaf-grahamstown/zaf-grahamstown.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Grahamstown, Eastern Cape, South Africa"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

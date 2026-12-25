@@ -1,0 +1,133 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-spain",
+ "title": "Spain: Global Streetscapes cities",
+ "description": "The 75,740 Global Streetscapes images in Spain, grouped by cities: 15 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/spain/catalog.json",
+   "type": "application/json",
+   "title": "Spain: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-a-coruna/esp-a-coruna.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in A Coruña, Galicia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-barcelona/esp-barcelona.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Barcelona, Catalonia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-ciudad-de-melilla/esp-ciudad-de-melilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ciudad de Melilla, Melilla, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-cuenca/esp-cuenca.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cuenca, Castille-La Mancha, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-donostia/esp-donostia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Donostia, Basque Country, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-elche/esp-elche.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Elche, Valencia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-getafe/esp-getafe.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Getafe, Madrid, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-granollers/esp-granollers.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Granollers, Catalonia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-madrid/esp-madrid.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Madrid, Madrid, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-parla/esp-parla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Parla, Madrid, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-sabinanigo/esp-sabinanigo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sabiñánigo, Aragon, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-san-bartolome/esp-san-bartolome.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Bartolomé, Canary Islands, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-san-juan-de-aznalfarache/esp-san-juan-de-aznalfarache.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Juan de Aznalfarache, Andalusia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-sevilla/esp-sevilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sevilla, Andalusia, Spain"
+  },
+  {
+   "rel": "item",
+   "href": "./esp-tarazona-de-aragon/esp-tarazona-de-aragon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tarazona de Aragón, Aragon, Spain"
+  }
+ ]
+}

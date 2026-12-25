@@ -1,0 +1,157 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-united-kingdom",
+ "title": "United Kingdom: Global Streetscapes cities",
+ "description": "The 110,293 Global Streetscapes images in United Kingdom, grouped by cities: 19 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/catalog.json",
+   "type": "application/json",
+   "title": "United Kingdom: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-barnsley/gbr-barnsley.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Barnsley, Barnsley, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-brentwood/gbr-brentwood.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Brentwood, Essex, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-bristol/gbr-bristol.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bristol, Bristol, City of, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-burnley/gbr-burnley.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Burnley, Lancashire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-cheltenham/gbr-cheltenham.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cheltenham, Gloucestershire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-edinburgh/gbr-edinburgh.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Edinburgh, Edinburgh, City of, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-harlow/gbr-harlow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Harlow, Essex, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-high-wycombe/gbr-high-wycombe.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in High Wycombe, Buckinghamshire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-liverpool/gbr-liverpool.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Liverpool, Liverpool, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-loanhead/gbr-loanhead.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Loanhead, Midlothian, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-london/gbr-london.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in London, London, City of, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-manchester/gbr-manchester.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Manchester, Manchester, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-newcastle-under-lyme/gbr-newcastle-under-lyme.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Newcastle under Lyme, Staffordshire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-northallerton/gbr-northallerton.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Northallerton, North Yorkshire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-northampton/gbr-northampton.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Northampton, Northamptonshire, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-omagh/gbr-omagh.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Omagh, Fermanagh and Omagh, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-peterborough/gbr-peterborough.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Peterborough, Peterborough, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-richmond/gbr-richmond.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Richmond, Richmond upon Thames, United Kingdom"
+  },
+  {
+   "rel": "item",
+   "href": "./gbr-telford/gbr-telford.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Telford, Telford and Wrekin, United Kingdom"
+  }
+ ]
+}

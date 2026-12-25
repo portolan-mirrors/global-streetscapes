@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "civ-yamoussoukro",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -5.295399,
+     6.79569
+    ],
+    [
+     -5.274189,
+     6.79569
+    ],
+    [
+     -5.274189,
+     6.817347
+    ],
+    [
+     -5.295399,
+     6.817347
+    ],
+    [
+     -5.295399,
+     6.79569
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -5.295399,
+  6.79569,
+  -5.274189,
+  6.817347
+ ],
+ "properties": {
+  "title": "Street-level images in Yamoussoukro, Yamoussoukro, Côte d'Ivoire",
+  "description": "The 369 Global Streetscapes images that the publisher assigned to Yamoussoukro (Côte d'Ivoire, simplemaps city_id 1384683557): 134 from Mapillary and 235 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-06-24T10:48:22Z",
+  "end_datetime": "2020-07-15T12:53:21Z",
+  "table:row_count": 369,
+  "streetscapes:city_id": 1384683557,
+  "streetscapes:city": "Yamoussoukro",
+  "streetscapes:country": "Côte d'Ivoire",
+  "streetscapes:iso3": "CIV",
+  "streetscapes:admin_name": "Yamoussoukro",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/civ-yamoussoukro.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Yamoussoukro, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 244758,
+   "file:checksum": "1220ade97721d0ac683e58033b1f808ea36d178457fc4e9dc323cc3a28ec1be34f85",
+   "table:row_count": 369,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/cote-d-ivoire/civ-yamoussoukro/civ-yamoussoukro.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Yamoussoukro, Yamoussoukro, Côte d'Ivoire"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

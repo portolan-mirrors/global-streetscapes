@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-hays",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -99.337483,
+     38.87397
+    ],
+    [
+     -99.317774,
+     38.87397
+    ],
+    [
+     -99.317774,
+     38.890966
+    ],
+    [
+     -99.337483,
+     38.890966
+    ],
+    [
+     -99.337483,
+     38.87397
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -99.337483,
+  38.87397,
+  -99.317774,
+  38.890966
+ ],
+ "properties": {
+  "title": "Street-level images in Hays, Kansas, United States",
+  "description": "The 153 Global Streetscapes images that the publisher assigned to Hays (United States, simplemaps city_id 1840001628): 153 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-02-13T23:02:05Z",
+  "end_datetime": "2021-03-15T14:01:30Z",
+  "table:row_count": 153,
+  "streetscapes:city_id": 1840001628,
+  "streetscapes:city": "Hays",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Kansas",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-hays.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Hays, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 147709,
+   "file:checksum": "1220ef98c8f177704635870293c6a57b8437791f45e6d02b6f6d67621c7df11572e1",
+   "table:row_count": 153,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/kansas/usa-hays/usa-hays.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hays, Kansas, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

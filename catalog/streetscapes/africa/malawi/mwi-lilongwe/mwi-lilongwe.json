@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mwi-lilongwe",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     33.77201,
+     -13.975992
+    ],
+    [
+     33.793881,
+     -13.975992
+    ],
+    [
+     33.793881,
+     -13.966106
+    ],
+    [
+     33.77201,
+     -13.966106
+    ],
+    [
+     33.77201,
+     -13.975992
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  33.77201,
+  -13.975992,
+  33.793881,
+  -13.966106
+ ],
+ "properties": {
+  "title": "Street-level images in Lilongwe, Lilongwe, Malawi",
+  "description": "The 510 Global Streetscapes images that the publisher assigned to Lilongwe (Malawi, simplemaps city_id 1454688499): 510 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-10-08T09:14:36Z",
+  "end_datetime": "2020-11-27T06:59:38Z",
+  "table:row_count": 510,
+  "streetscapes:city_id": 1454688499,
+  "streetscapes:city": "Lilongwe",
+  "streetscapes:country": "Malawi",
+  "streetscapes:iso3": "MWI",
+  "streetscapes:admin_name": "Lilongwe",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mwi-lilongwe.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Lilongwe, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 321685,
+   "file:checksum": "12206cd2bd2acdb2ff8855a1c66001b5c9f991a1b4d562ba3c458b3f83f57cdbefe3",
+   "table:row_count": 510,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/malawi/mwi-lilongwe/mwi-lilongwe.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lilongwe, Lilongwe, Malawi"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

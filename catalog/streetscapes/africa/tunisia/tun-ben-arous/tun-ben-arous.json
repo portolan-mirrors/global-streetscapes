@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "tun-ben-arous",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     10.219275,
+     36.738919
+    ],
+    [
+     10.239247,
+     36.738919
+    ],
+    [
+     10.239247,
+     36.75649
+    ],
+    [
+     10.219275,
+     36.75649
+    ],
+    [
+     10.219275,
+     36.738919
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  10.219275,
+  36.738919,
+  10.239247,
+  36.75649
+ ],
+ "properties": {
+  "title": "Street-level images in Ben Arous, Ben Arous, Tunisia",
+  "description": "The 1,257 Global Streetscapes images that the publisher assigned to Ben Arous (Tunisia, simplemaps city_id 1788439087): 1,257 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-08-25T16:50:09Z",
+  "end_datetime": "2021-08-13T10:18:41Z",
+  "table:row_count": 1257,
+  "streetscapes:city_id": 1788439087,
+  "streetscapes:city": "Ben Arous",
+  "streetscapes:country": "Tunisia",
+  "streetscapes:iso3": "TUN",
+  "streetscapes:admin_name": "Ben Arous",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/tun-ben-arous.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Ben Arous, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 637936,
+   "file:checksum": "1220328e5f8038e73b35e921409d71eb06d9f98c6aead556b19a4e9246032f9bfde6",
+   "table:row_count": 1257,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/tunisia/tun-ben-arous/tun-ben-arous.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ben Arous, Ben Arous, Tunisia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "twn-taipei",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     121.530762,
+     25.045797
+    ],
+    [
+     121.552729,
+     25.045797
+    ],
+    [
+     121.552729,
+     25.065697
+    ],
+    [
+     121.530762,
+     25.065697
+    ],
+    [
+     121.530762,
+     25.045797
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  121.530762,
+  25.045797,
+  121.552729,
+  25.065697
+ ],
+ "properties": {
+  "title": "Street-level images in Taipei, Taipei, Taiwan",
+  "description": "The 198,550 Global Streetscapes images that the publisher assigned to Taipei (Taiwan, simplemaps city_id 1158881289): 198,538 from Mapillary and 12 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-01-09T06:22:22Z",
+  "end_datetime": "2022-10-02T03:27:25Z",
+  "table:row_count": 198550,
+  "streetscapes:city_id": 1158881289,
+  "streetscapes:city": "Taipei",
+  "streetscapes:country": "Taiwan",
+  "streetscapes:iso3": "TWN",
+  "streetscapes:admin_name": "Taipei",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/twn-taipei.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Taipei, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 80541245,
+   "file:checksum": "12200304ac0c4c1b4da336f8865a3e8f89c4fa7ab08dea40a6e50329ec6f8fe0be7a",
+   "table:row_count": 198550,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/taiwan/twn-taipei/twn-taipei.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Taipei, Taipei, Taiwan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "pol-gorzow-wielkopolski",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     15.24919,
+     52.723044
+    ],
+    [
+     15.270835,
+     52.723044
+    ],
+    [
+     15.270835,
+     52.736184
+    ],
+    [
+     15.24919,
+     52.736184
+    ],
+    [
+     15.24919,
+     52.723044
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  15.24919,
+  52.723044,
+  15.270835,
+  52.736184
+ ],
+ "properties": {
+  "title": "Street-level images in Gorzów Wielkopolski, Lubuskie, Poland",
+  "description": "The 668 Global Streetscapes images that the publisher assigned to Gorzów Wielkopolski (Poland, simplemaps city_id 1616788025): 668 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-07-28T10:17:13Z",
+  "end_datetime": "2021-06-11T20:46:14Z",
+  "table:row_count": 668,
+  "streetscapes:city_id": 1616788025,
+  "streetscapes:city": "Gorzów Wielkopolski",
+  "streetscapes:country": "Poland",
+  "streetscapes:iso3": "POL",
+  "streetscapes:admin_name": "Lubuskie",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/pol-gorzow-wielkopolski.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Gorzów Wielkopolski, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 369042,
+   "file:checksum": "1220f2a3aff77c46fbd398c0e917f958393ea3a4cc0fb2a9f14828b1ac7e6a3f53f2",
+   "table:row_count": 668,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/poland/pol-gorzow-wielkopolski/pol-gorzow-wielkopolski.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Gorzów Wielkopolski, Lubuskie, Poland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

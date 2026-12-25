@@ -1,0 +1,151 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-united-states-california",
+ "title": "California, United States: Global Streetscapes cities",
+ "description": "The 419,629 Global Streetscapes images in California, United States, grouped by cities: 18 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/california/catalog.json",
+   "type": "application/json",
+   "title": "California, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-bakersfield/usa-bakersfield.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bakersfield, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-bostonia/usa-bostonia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bostonia, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-costa-mesa/usa-costa-mesa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Costa Mesa, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-downey/usa-downey.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Downey, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-el-cajon/usa-el-cajon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in El Cajon, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-hawthorne/usa-hawthorne.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hawthorne, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-livermore/usa-livermore.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Livermore, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-long-beach/usa-long-beach.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Long Beach, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-modesto/usa-modesto.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Modesto, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-redwood-city/usa-redwood-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Redwood City, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-richmond/usa-richmond.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Richmond, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-rowland-heights/usa-rowland-heights.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rowland Heights, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-sacramento/usa-sacramento.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sacramento, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-san-francisco/usa-san-francisco.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Francisco, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-santa-maria/usa-santa-maria.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santa Maria, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-view-park-windsor-hills/usa-view-park-windsor-hills.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in View Park-Windsor Hills, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-west-hollywood/usa-west-hollywood.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in West Hollywood, California, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-willows/usa-willows.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Willows, California, United States"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jey-saint-helier",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.13124,
+     49.181714
+    ],
+    [
+     -2.109413,
+     49.181714
+    ],
+    [
+     -2.109413,
+     49.195051
+    ],
+    [
+     -2.13124,
+     49.195051
+    ],
+    [
+     -2.13124,
+     49.181714
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -2.13124,
+  49.181714,
+  -2.109413,
+  49.195051
+ ],
+ "properties": {
+  "title": "Street-level images in Saint Helier, Jersey",
+  "description": "The 945 Global Streetscapes images that the publisher assigned to Saint Helier (Jersey, simplemaps city_id 1832490253): 945 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-03-19T16:59:31Z",
+  "end_datetime": "2018-04-06T17:25:19Z",
+  "table:row_count": 945,
+  "streetscapes:city_id": 1832490253,
+  "streetscapes:city": "Saint Helier",
+  "streetscapes:country": "Jersey",
+  "streetscapes:iso3": "JEY",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/jey-saint-helier.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Saint Helier, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 522716,
+   "file:checksum": "12204c0d861d44902594e2707f1d027c1dba4c022ab8edfb74b0cbde4ff3761703d3",
+   "table:row_count": 945,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/jersey/jey-saint-helier/jey-saint-helier.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Saint Helier, Jersey"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

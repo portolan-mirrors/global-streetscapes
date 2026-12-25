@@ -1,0 +1,85 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-hungary",
+ "title": "Hungary: Global Streetscapes cities",
+ "description": "The 219,506 Global Streetscapes images in Hungary, grouped by cities: 7 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/hungary/catalog.json",
+   "type": "application/json",
+   "title": "Hungary: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-budakeszi/hun-budakeszi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Budakeszi, Pest, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-budapest/hun-budapest.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Budapest, Budapest, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-debrecen/hun-debrecen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Debrecen, Hajdú-Bihar, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-devavanya/hun-devavanya.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dévaványa, Békés, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-koszeg/hun-koszeg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kőszeg, Vas, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-paszto/hun-paszto.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pásztó, Nógrád, Hungary"
+  },
+  {
+   "rel": "item",
+   "href": "./hun-szeghalom/hun-szeghalom.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Szeghalom, Békés, Hungary"
+  }
+ ]
+}

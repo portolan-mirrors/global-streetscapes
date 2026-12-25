@@ -1,0 +1,103 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america-colombia",
+ "title": "Colombia: Global Streetscapes cities",
+ "description": "The 429,807 Global Streetscapes images in Colombia, grouped by cities: 10 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/colombia/catalog.json",
+   "type": "application/json",
+   "title": "Colombia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./col-baranoa/col-baranoa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Baranoa, Atlántico, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-bogota/col-bogota.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bogotá, Bogotá, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-bucaramanga/col-bucaramanga.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bucaramanga, Santander, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-la-dorada/col-la-dorada.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in La Dorada, Caldas, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-madrid/col-madrid.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Madrid, Cundinamarca, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-marinilla/col-marinilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marinilla, Antioquia, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-pereira/col-pereira.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pereira, Risaralda, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-soacha/col-soacha.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Soacha, Cundinamarca, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-soledad/col-soledad.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Soledad, Atlántico, Colombia"
+  },
+  {
+   "rel": "item",
+   "href": "./col-villavicencio/col-villavicencio.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Villavicencio, Meta, Colombia"
+  }
+ ]
+}

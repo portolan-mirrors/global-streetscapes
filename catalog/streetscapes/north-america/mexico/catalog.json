@@ -1,0 +1,127 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-mexico",
+ "title": "Mexico: Global Streetscapes cities",
+ "description": "The 175,809 Global Streetscapes images in Mexico, grouped by cities: 14 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/mexico/catalog.json",
+   "type": "application/json",
+   "title": "Mexico: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-acapulco-de-juarez/mex-acapulco-de-juarez.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Acapulco de Juárez, Guerrero, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-actopan/mex-actopan.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Actopan, Hidalgo, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-cancun/mex-cancun.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cancún, Quintana Roo, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-chimalhuacan/mex-chimalhuacan.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chimalhuacán, México, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-la-paz/mex-la-paz.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in La Paz, Baja California Sur, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-manzanillo/mex-manzanillo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Manzanillo, Colima, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-mexico-city/mex-mexico-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mexico City, Ciudad de México, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-monterrey/mex-monterrey.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Monterrey, Nuevo León, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-san-cristobal/mex-san-cristobal.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Cristóbal, Chiapas, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-san-diego-de-alejandria/mex-san-diego-de-alejandria.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Diego de Alejandría, Jalisco, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-san-martin-texmelucan-de-labastida/mex-san-martin-texmelucan-de-labastida.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Martin Texmelucan de Labastida, Puebla, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-tlalnepantla/mex-tlalnepantla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tlalnepantla, México, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-tuxtla/mex-tuxtla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tuxtla, Chiapas, Mexico"
+  },
+  {
+   "rel": "item",
+   "href": "./mex-zihuatanejo/mex-zihuatanejo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Zihuatanejo, Guerrero, Mexico"
+  }
+ ]
+}

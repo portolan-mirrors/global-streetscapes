@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "prt-lisbon",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -9.140625,
+     38.702701
+    ],
+    [
+     -9.118663,
+     38.702701
+    ],
+    [
+     -9.118663,
+     38.719805
+    ],
+    [
+     -9.140625,
+     38.719805
+    ],
+    [
+     -9.140625,
+     38.702701
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -9.140625,
+  38.702701,
+  -9.118663,
+  38.719805
+ ],
+ "properties": {
+  "title": "Street-level images in Lisbon, Lisboa, Portugal",
+  "description": "The 87,461 Global Streetscapes images that the publisher assigned to Lisbon (Portugal, simplemaps city_id 1620619017): 87,457 from Mapillary and 4 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2008-04-22T12:51:55Z",
+  "end_datetime": "2022-11-01T17:36:01Z",
+  "table:row_count": 87461,
+  "streetscapes:city_id": 1620619017,
+  "streetscapes:city": "Lisbon",
+  "streetscapes:country": "Portugal",
+  "streetscapes:iso3": "PRT",
+  "streetscapes:admin_name": "Lisboa",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/prt-lisbon.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Lisbon, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 34939685,
+   "file:checksum": "122049e1e521ba6286caedca64240764e66fd24ccd1d7fb4daf5c14b806e9c84135d",
+   "table:row_count": 87461,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/portugal/prt-lisbon/prt-lisbon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lisbon, Lisboa, Portugal"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

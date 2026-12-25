@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "deu-saarbrucken",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     6.987305,
+     49.224776
+    ],
+    [
+     7.009251,
+     49.224776
+    ],
+    [
+     7.009251,
+     49.239121
+    ],
+    [
+     6.987305,
+     49.239121
+    ],
+    [
+     6.987305,
+     49.224776
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  6.987305,
+  49.224776,
+  7.009251,
+  49.239121
+ ],
+ "properties": {
+  "title": "Street-level images in Saarbrücken, Saarland, Germany",
+  "description": "The 11,182 Global Streetscapes images that the publisher assigned to Saarbrücken (Germany, simplemaps city_id 1276419711): 8,177 from Mapillary and 3,005 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2013-02-07T10:16:49Z",
+  "end_datetime": "2022-11-19T15:07:09Z",
+  "table:row_count": 11182,
+  "streetscapes:city_id": 1276419711,
+  "streetscapes:city": "Saarbrücken",
+  "streetscapes:country": "Germany",
+  "streetscapes:iso3": "DEU",
+  "streetscapes:admin_name": "Saarland",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/deu-saarbrucken.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Saarbrücken, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 4896666,
+   "file:checksum": "1220eef6af56ca01f8fe04e12c03952e69a76675cbf937961567e3c47209853b7b70",
+   "table:row_count": 11182,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/saarland/deu-saarbrucken/deu-saarbrucken.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Saarbrücken, Saarland, Germany"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

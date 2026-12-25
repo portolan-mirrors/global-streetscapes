@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "egy-cairo",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     31.223161,
+     30.031079
+    ],
+    [
+     31.245042,
+     30.031079
+    ],
+    [
+     31.245042,
+     30.050067
+    ],
+    [
+     31.223161,
+     30.050067
+    ],
+    [
+     31.223161,
+     30.031079
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  31.223161,
+  30.031079,
+  31.245042,
+  30.050067
+ ],
+ "properties": {
+  "title": "Street-level images in Cairo, Al Qāhirah, Egypt",
+  "description": "The 2,414 Global Streetscapes images that the publisher assigned to Cairo (Egypt, simplemaps city_id 1818253931): 2,414 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2008-09-20T13:35:20Z",
+  "end_datetime": "2021-05-28T09:34:18Z",
+  "table:row_count": 2414,
+  "streetscapes:city_id": 1818253931,
+  "streetscapes:city": "Cairo",
+  "streetscapes:country": "Egypt",
+  "streetscapes:iso3": "EGY",
+  "streetscapes:admin_name": "Al Qāhirah",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/egy-cairo.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Cairo, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1152961,
+   "file:checksum": "12209ee5860941d61b61b96d4289d2529d6c0b90d1f7376f63200d60daa34499a33b",
+   "table:row_count": 2414,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/egypt/egy-cairo/egy-cairo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cairo, Al Qāhirah, Egypt"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

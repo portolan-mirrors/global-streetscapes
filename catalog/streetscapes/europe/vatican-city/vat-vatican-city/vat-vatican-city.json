@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "vat-vatican-city",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     12.438639,
+     41.902281
+    ],
+    [
+     12.458491,
+     41.902281
+    ],
+    [
+     12.458491,
+     41.918604
+    ],
+    [
+     12.438639,
+     41.918604
+    ],
+    [
+     12.438639,
+     41.902281
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  12.438639,
+  41.902281,
+  12.458491,
+  41.918604
+ ],
+ "properties": {
+  "title": "Street-level images in Vatican City, Vatican City",
+  "description": "The 2,169 Global Streetscapes images that the publisher assigned to Vatican City (Vatican City, simplemaps city_id 1336000000): 874 from Mapillary and 1,295 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1994-10-07T00:00:00Z",
+  "end_datetime": "2022-05-12T11:32:18Z",
+  "table:row_count": 2169,
+  "streetscapes:city_id": 1336000000,
+  "streetscapes:city": "Vatican City",
+  "streetscapes:country": "Vatican City",
+  "streetscapes:iso3": "VAT",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/vat-vatican-city.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Vatican City, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 859370,
+   "file:checksum": "12201d628dc580475809e16667a7267bc68dde6a76ec92da3fb74528776a06831d3a",
+   "table:row_count": 2169,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/vatican-city/vat-vatican-city/vat-vatican-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vatican City, Vatican City"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

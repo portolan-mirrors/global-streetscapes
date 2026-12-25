@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "aut-vienna",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     16.369629,
+     48.195391
+    ],
+    [
+     16.391596,
+     48.195391
+    ],
+    [
+     16.391596,
+     48.210032
+    ],
+    [
+     16.369629,
+     48.210032
+    ],
+    [
+     16.369629,
+     48.195391
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  16.369629,
+  48.195391,
+  16.391596,
+  48.210032
+ ],
+ "properties": {
+  "title": "Street-level images in Vienna, Wien, Austria",
+  "description": "The 57,047 Global Streetscapes images that the publisher assigned to Vienna (Austria, simplemaps city_id 1040261752): 56,684 from Mapillary and 363 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2006-05-23T20:43:37Z",
+  "end_datetime": "2022-12-03T11:53:26Z",
+  "table:row_count": 57047,
+  "streetscapes:city_id": 1040261752,
+  "streetscapes:city": "Vienna",
+  "streetscapes:country": "Austria",
+  "streetscapes:iso3": "AUT",
+  "streetscapes:admin_name": "Wien",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/aut-vienna.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Vienna, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 24900689,
+   "file:checksum": "12202b0c2fdbf9a77d616e1a4b8a4a2eb9e40a1179af634bf11247ac12aa1e1fc7ca",
+   "table:row_count": 57047,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/austria/aut-vienna/aut-vienna.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vienna, Wien, Austria"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

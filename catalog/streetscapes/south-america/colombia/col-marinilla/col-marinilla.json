@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "col-marinilla",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.344238,
+     6.16711
+    ],
+    [
+     -75.322271,
+     6.16711
+    ],
+    [
+     -75.322271,
+     6.17822
+    ],
+    [
+     -75.344238,
+     6.17822
+    ],
+    [
+     -75.344238,
+     6.16711
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -75.344238,
+  6.16711,
+  -75.322271,
+  6.17822
+ ],
+ "properties": {
+  "title": "Street-level images in Marinilla, Antioquia, Colombia",
+  "description": "The 10,792 Global Streetscapes images that the publisher assigned to Marinilla (Colombia, simplemaps city_id 1170499821): 10,792 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-08-13T17:56:08Z",
+  "end_datetime": "2021-11-11T21:15:27Z",
+  "table:row_count": 10792,
+  "streetscapes:city_id": 1170499821,
+  "streetscapes:city": "Marinilla",
+  "streetscapes:country": "Colombia",
+  "streetscapes:iso3": "COL",
+  "streetscapes:admin_name": "Antioquia",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/col-marinilla.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Marinilla, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 4245038,
+   "file:checksum": "12200ccdf9272928f8e0cb11847d03f5a40f629d2ff8ee4c5aea2dbb7d001c53d7bf",
+   "table:row_count": 10792,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/colombia/col-marinilla/col-marinilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marinilla, Antioquia, Colombia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

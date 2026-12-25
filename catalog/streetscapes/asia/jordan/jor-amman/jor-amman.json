@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jor-amman",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     35.925293,
+     31.933521
+    ],
+    [
+     35.947239,
+     31.933521
+    ],
+    [
+     35.947239,
+     31.952162
+    ],
+    [
+     35.925293,
+     31.952162
+    ],
+    [
+     35.925293,
+     31.933521
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  35.925293,
+  31.933521,
+  35.947239,
+  31.952162
+ ],
+ "properties": {
+  "title": "Street-level images in Amman, Al ‘Āşimah, Jordan",
+  "description": "The 11,504 Global Streetscapes images that the publisher assigned to Amman (Jordan, simplemaps city_id 1400522593): 10,151 from Mapillary and 1,353 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-12-23T09:11:04Z",
+  "end_datetime": "2023-03-25T09:18:48Z",
+  "table:row_count": 11504,
+  "streetscapes:city_id": 1400522593,
+  "streetscapes:city": "Amman",
+  "streetscapes:country": "Jordan",
+  "streetscapes:iso3": "JOR",
+  "streetscapes:admin_name": "Al ‘Āşimah",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/jor-amman.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Amman, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 4620945,
+   "file:checksum": "1220e11e7253ab0386a52c7ba4dcc9b046cffe6654ac1bc4f0b138eb0e45414bf57d",
+   "table:row_count": 11504,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/jordan/jor-amman/jor-amman.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Amman, Al ‘Āşimah, Jordan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

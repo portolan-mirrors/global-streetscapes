@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "rus-aleksin",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     37.061616,
+     54.495616
+    ],
+    [
+     37.067278,
+     54.495616
+    ],
+    [
+     37.067278,
+     54.508305
+    ],
+    [
+     37.061616,
+     54.508305
+    ],
+    [
+     37.061616,
+     54.495616
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  37.061616,
+  54.495616,
+  37.067278,
+  54.508305
+ ],
+ "properties": {
+  "title": "Street-level images in Aleksin, Tul’skaya Oblast’, Russia",
+  "description": "The 522 Global Streetscapes images that the publisher assigned to Aleksin (Russia, simplemaps city_id 1643013998): 323 from Mapillary and 199 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-11-26T16:52:18Z",
+  "end_datetime": "2021-05-03T15:08:20Z",
+  "table:row_count": 522,
+  "streetscapes:city_id": 1643013998,
+  "streetscapes:city": "Aleksin",
+  "streetscapes:country": "Russia",
+  "streetscapes:iso3": "RUS",
+  "streetscapes:admin_name": "Tul’skaya Oblast’",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/rus-aleksin.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Aleksin, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 320396,
+   "file:checksum": "1220398eca3ceb8cd60fbc79f3b94a7470ea98b5da0db54dd16706d78b78ede25b21",
+   "table:row_count": 522,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/russia/tulskaya-oblast/rus-aleksin/rus-aleksin.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Aleksin, Tul’skaya Oblast’, Russia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

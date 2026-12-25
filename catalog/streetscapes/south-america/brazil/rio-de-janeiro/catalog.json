@@ -1,0 +1,61 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america-brazil-rio-de-janeiro",
+ "title": "Rio de Janeiro, Brazil: Global Streetscapes cities",
+ "description": "The 153,959 Global Streetscapes images in Rio de Janeiro, Brazil, grouped by cities: 3 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/rio-de-janeiro/catalog.json",
+   "type": "application/json",
+   "title": "Rio de Janeiro, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-niteroi/bra-niteroi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Niterói, Rio de Janeiro, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-rio-de-janeiro/bra-rio-de-janeiro.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rio de Janeiro, Rio de Janeiro, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-volta-redonda/bra-volta-redonda.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Volta Redonda, Rio de Janeiro, Brazil"
+  }
+ ]
+}

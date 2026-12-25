@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "rus-orenburg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     55.101086,
+     51.754393
+    ],
+    [
+     55.106349,
+     51.754393
+    ],
+    [
+     55.106349,
+     51.763122
+    ],
+    [
+     55.101086,
+     51.763122
+    ],
+    [
+     55.101086,
+     51.754393
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  55.101086,
+  51.754393,
+  55.106349,
+  51.763122
+ ],
+ "properties": {
+  "title": "Street-level images in Orenburg, Orenburgskaya Oblast’, Russia",
+  "description": "The 79 Global Streetscapes images that the publisher assigned to Orenburg (Russia, simplemaps city_id 1643685056): 79 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-10-06T16:13:22Z",
+  "end_datetime": "2014-10-06T16:28:05Z",
+  "table:row_count": 79,
+  "streetscapes:city_id": 1643685056,
+  "streetscapes:city": "Orenburg",
+  "streetscapes:country": "Russia",
+  "streetscapes:iso3": "RUS",
+  "streetscapes:admin_name": "Orenburgskaya Oblast’",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/rus-orenburg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Orenburg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 118014,
+   "file:checksum": "1220b8c81d026720e6a0194f91979473a11ce19a22c3be55dc1de06d6673c1aa63c1",
+   "table:row_count": 79,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/russia/orenburgskaya-oblast/rus-orenburg/rus-orenburg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Orenburg, Orenburgskaya Oblast’, Russia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hun-debrecen",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     21.621094,
+     47.517204
+    ],
+    [
+     21.643056,
+     47.517204
+    ],
+    [
+     21.643056,
+     47.532035
+    ],
+    [
+     21.621094,
+     47.532035
+    ],
+    [
+     21.621094,
+     47.517204
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  21.621094,
+  47.517204,
+  21.643056,
+  47.532035
+ ],
+ "properties": {
+  "title": "Street-level images in Debrecen, Hajdú-Bihar, Hungary",
+  "description": "The 7,412 Global Streetscapes images that the publisher assigned to Debrecen (Hungary, simplemaps city_id 1348460698): 7,031 from Mapillary and 381 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-03-10T12:12:02Z",
+  "end_datetime": "2022-12-19T13:01:14Z",
+  "table:row_count": 7412,
+  "streetscapes:city_id": 1348460698,
+  "streetscapes:city": "Debrecen",
+  "streetscapes:country": "Hungary",
+  "streetscapes:iso3": "HUN",
+  "streetscapes:admin_name": "Hajdú-Bihar",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hun-debrecen.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Debrecen, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3365377,
+   "file:checksum": "12203a480edf5d796162bb8ecf23244c44e23c76b61cd5ed1877b008696f2608929c",
+   "table:row_count": 7412,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/hungary/hun-debrecen/hun-debrecen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Debrecen, Hajdú-Bihar, Hungary"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

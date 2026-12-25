@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "civ-gagnoa",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -5.954493,
+     6.124618
+    ],
+    [
+     -5.932729,
+     6.124618
+    ],
+    [
+     -5.932729,
+     6.140493
+    ],
+    [
+     -5.954493,
+     6.140493
+    ],
+    [
+     -5.954493,
+     6.124618
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -5.954493,
+  6.124618,
+  -5.932729,
+  6.140493
+ ],
+ "properties": {
+  "title": "Street-level images in Gagnoa, Gôh-Djiboua, Côte d'Ivoire",
+  "description": "The 307 Global Streetscapes images that the publisher assigned to Gagnoa (Côte d'Ivoire, simplemaps city_id 1384138010): 139 from Mapillary and 168 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-06-14T08:35:54Z",
+  "end_datetime": "2020-07-11T15:47:23Z",
+  "table:row_count": 307,
+  "streetscapes:city_id": 1384138010,
+  "streetscapes:city": "Gagnoa",
+  "streetscapes:country": "Côte d'Ivoire",
+  "streetscapes:iso3": "CIV",
+  "streetscapes:admin_name": "Gôh-Djiboua",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/civ-gagnoa.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Gagnoa, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 220984,
+   "file:checksum": "1220be0c030f58adc321c92c993027980a0bfbd08a5e33cac9290c8ff113fb804929",
+   "table:row_count": 307,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/cote-d-ivoire/civ-gagnoa/civ-gagnoa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Gagnoa, Gôh-Djiboua, Côte d'Ivoire"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

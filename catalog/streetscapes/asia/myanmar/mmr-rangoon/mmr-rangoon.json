@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mmr-rangoon",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     96.152354,
+     16.783511
+    ],
+    [
+     96.174309,
+     16.783511
+    ],
+    [
+     96.174309,
+     16.804538
+    ],
+    [
+     96.152354,
+     16.804538
+    ],
+    [
+     96.152354,
+     16.783511
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  96.152354,
+  16.783511,
+  96.174309,
+  16.804538
+ ],
+ "properties": {
+  "title": "Street-level images in Rangoon, Yangon, Myanmar",
+  "description": "The 7,806 Global Streetscapes images that the publisher assigned to Rangoon (Myanmar, simplemaps city_id 1104616656): 4,663 from Mapillary and 3,143 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-06-22T13:43:37Z",
+  "end_datetime": "2022-07-04T11:03:22Z",
+  "table:row_count": 7806,
+  "streetscapes:city_id": 1104616656,
+  "streetscapes:city": "Rangoon",
+  "streetscapes:country": "Myanmar",
+  "streetscapes:iso3": "MMR",
+  "streetscapes:admin_name": "Yangon",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mmr-rangoon.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Rangoon, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3416721,
+   "file:checksum": "122044b8b50a4f1a843b3314c1003ba7db0e72608dc557a0e8b1fc1379d0468ef418",
+   "table:row_count": 7806,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/myanmar/mmr-rangoon/mmr-rangoon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rangoon, Yangon, Myanmar"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

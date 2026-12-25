@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "nzl-wellington",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     174.770508,
+     -41.294317
+    ],
+    [
+     174.792454,
+     -41.294317
+    ],
+    [
+     174.792454,
+     -41.277806
+    ],
+    [
+     174.770508,
+     -41.277806
+    ],
+    [
+     174.770508,
+     -41.294317
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  174.770508,
+  -41.294317,
+  174.792454,
+  -41.277806
+ ],
+ "properties": {
+  "title": "Street-level images in Wellington, Wellington, New Zealand",
+  "description": "The 23,139 Global Streetscapes images that the publisher assigned to Wellington (New Zealand, simplemaps city_id 1554772152): 16,626 from Mapillary and 6,513 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2004-11-08T00:00:00Z",
+  "end_datetime": "2022-12-08T00:58:59Z",
+  "table:row_count": 23139,
+  "streetscapes:city_id": 1554772152,
+  "streetscapes:city": "Wellington",
+  "streetscapes:country": "New Zealand",
+  "streetscapes:iso3": "NZL",
+  "streetscapes:admin_name": "Wellington",
+  "streetscapes:continent": "Oceania",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/nzl-wellington.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Wellington, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 9727177,
+   "file:checksum": "122037680e3b79c18accd2bba01cd9aeb6eb3dc1597f1965ad33df45fa1959e53dbe",
+   "table:row_count": 23139,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/new-zealand/nzl-wellington/nzl-wellington.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Wellington, Wellington, New Zealand"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

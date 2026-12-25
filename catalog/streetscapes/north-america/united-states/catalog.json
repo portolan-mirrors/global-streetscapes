@@ -1,0 +1,229 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-united-states",
+ "title": "United States: Global Streetscapes cities",
+ "description": "The 1,407,559 Global Streetscapes images in United States, grouped by admin areas: 87 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/catalog.json",
+   "type": "application/json",
+   "title": "United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./arizona/catalog.json",
+   "type": "application/json",
+   "title": "Arizona, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./arkansas/catalog.json",
+   "type": "application/json",
+   "title": "Arkansas, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./california/catalog.json",
+   "type": "application/json",
+   "title": "California, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./colorado/catalog.json",
+   "type": "application/json",
+   "title": "Colorado, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./connecticut/catalog.json",
+   "type": "application/json",
+   "title": "Connecticut, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./district-of-columbia/catalog.json",
+   "type": "application/json",
+   "title": "District of Columbia, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./florida/catalog.json",
+   "type": "application/json",
+   "title": "Florida, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./georgia/catalog.json",
+   "type": "application/json",
+   "title": "Georgia, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./illinois/catalog.json",
+   "type": "application/json",
+   "title": "Illinois, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./indiana/catalog.json",
+   "type": "application/json",
+   "title": "Indiana, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./iowa/catalog.json",
+   "type": "application/json",
+   "title": "Iowa, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kansas/catalog.json",
+   "type": "application/json",
+   "title": "Kansas, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./louisiana/catalog.json",
+   "type": "application/json",
+   "title": "Louisiana, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./maryland/catalog.json",
+   "type": "application/json",
+   "title": "Maryland, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./massachusetts/catalog.json",
+   "type": "application/json",
+   "title": "Massachusetts, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./michigan/catalog.json",
+   "type": "application/json",
+   "title": "Michigan, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./missouri/catalog.json",
+   "type": "application/json",
+   "title": "Missouri, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./new-jersey/catalog.json",
+   "type": "application/json",
+   "title": "New Jersey, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./new-york/catalog.json",
+   "type": "application/json",
+   "title": "New York, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./north-carolina/catalog.json",
+   "type": "application/json",
+   "title": "North Carolina, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ohio/catalog.json",
+   "type": "application/json",
+   "title": "Ohio, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./pennsylvania/catalog.json",
+   "type": "application/json",
+   "title": "Pennsylvania, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./rhode-island/catalog.json",
+   "type": "application/json",
+   "title": "Rhode Island, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-carolina/catalog.json",
+   "type": "application/json",
+   "title": "South Carolina, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tennessee/catalog.json",
+   "type": "application/json",
+   "title": "Tennessee, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./texas/catalog.json",
+   "type": "application/json",
+   "title": "Texas, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./utah/catalog.json",
+   "type": "application/json",
+   "title": "Utah, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./virginia/catalog.json",
+   "type": "application/json",
+   "title": "Virginia, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./washington/catalog.json",
+   "type": "application/json",
+   "title": "Washington, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./west-virginia/catalog.json",
+   "type": "application/json",
+   "title": "West Virginia, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./wisconsin/catalog.json",
+   "type": "application/json",
+   "title": "Wisconsin, United States: Global Streetscapes cities"
+  }
+ ]
+}

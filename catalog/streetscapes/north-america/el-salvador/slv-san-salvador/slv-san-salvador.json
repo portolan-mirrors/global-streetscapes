@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "slv-san-salvador",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -89.208984,
+     13.688693
+    ],
+    [
+     -89.187017,
+     13.688693
+    ],
+    [
+     -89.187017,
+     13.710035
+    ],
+    [
+     -89.208984,
+     13.710035
+    ],
+    [
+     -89.208984,
+     13.688693
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -89.208984,
+  13.688693,
+  -89.187017,
+  13.710035
+ ],
+ "properties": {
+  "title": "Street-level images in San Salvador, San Salvador, El Salvador",
+  "description": "The 9,230 Global Streetscapes images that the publisher assigned to San Salvador (El Salvador, simplemaps city_id 1222647454): 9,230 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-01-16T14:50:53Z",
+  "end_datetime": "2022-04-09T00:18:02Z",
+  "table:row_count": 9230,
+  "streetscapes:city_id": 1222647454,
+  "streetscapes:city": "San Salvador",
+  "streetscapes:country": "El Salvador",
+  "streetscapes:iso3": "SLV",
+  "streetscapes:admin_name": "San Salvador",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/slv-san-salvador.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in San Salvador, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3818546,
+   "file:checksum": "122055cc72d3dea1684962c384ba30c31448e3f481f958f8ce8529656582cdabd828",
+   "table:row_count": 9230,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/el-salvador/slv-san-salvador/slv-san-salvador.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Salvador, San Salvador, El Salvador"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-germany-baden-wurttemberg",
+ "title": "Baden-Württemberg, Germany: Global Streetscapes cities",
+ "description": "The 87,724 Global Streetscapes images in Baden-Württemberg, Germany, grouped by cities: 4 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/baden-wurttemberg/catalog.json",
+   "type": "application/json",
+   "title": "Baden-Württemberg, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-eningen-unter-achalm/deu-eningen-unter-achalm.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Eningen unter Achalm, Baden-Württemberg, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-ravensburg/deu-ravensburg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ravensburg, Baden-Württemberg, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-schwabisch-gmund/deu-schwabisch-gmund.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Schwäbisch Gmünd, Baden-Württemberg, Germany"
+  },
+  {
+   "rel": "item",
+   "href": "./deu-stuttgart/deu-stuttgart.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Stuttgart, Baden-Württemberg, Germany"
+  }
+ ]
+}

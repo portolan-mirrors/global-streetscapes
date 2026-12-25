@@ -1,0 +1,151 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-russia",
+ "title": "Russia: Global Streetscapes cities",
+ "description": "The 228,311 Global Streetscapes images in Russia, grouped by admin areas: 20 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/russia/catalog.json",
+   "type": "application/json",
+   "title": "Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./altayskiy-kray/catalog.json",
+   "type": "application/json",
+   "title": "Altayskiy Kray, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./chechnya/catalog.json",
+   "type": "application/json",
+   "title": "Chechnya, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./chelyabinskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Chelyabinskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./irkutskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Irkutskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kabardino-balkariya/catalog.json",
+   "type": "application/json",
+   "title": "Kabardino-Balkariya, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kalmykiya/catalog.json",
+   "type": "application/json",
+   "title": "Kalmykiya, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./krasnodarskiy-kray/catalog.json",
+   "type": "application/json",
+   "title": "Krasnodarskiy Kray, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kurskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Kurskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./moskovskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Moskovskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./moskva/catalog.json",
+   "type": "application/json",
+   "title": "Moskva, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./nizhegorodskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Nizhegorodskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./orenburgskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Orenburgskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./penzenskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Penzenskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sankt-peterburg/catalog.json",
+   "type": "application/json",
+   "title": "Sankt-Peterburg, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./stavropolskiy-kray/catalog.json",
+   "type": "application/json",
+   "title": "Stavropol’skiy Kray, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tomskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Tomskaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tulskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Tul’skaya Oblast’, Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tyumenskaya-oblast/catalog.json",
+   "type": "application/json",
+   "title": "Tyumenskaya Oblast’, Russia: Global Streetscapes cities"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "chl-pucon",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -71.982288,
+     -39.283277
+    ],
+    [
+     -71.960535,
+     -39.283277
+    ],
+    [
+     -71.960535,
+     -39.271908
+    ],
+    [
+     -71.982288,
+     -39.271908
+    ],
+    [
+     -71.982288,
+     -39.283277
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -71.982288,
+  -39.283277,
+  -71.960535,
+  -39.271908
+ ],
+ "properties": {
+  "title": "Street-level images in Pucón, Araucanía, Chile",
+  "description": "The 887 Global Streetscapes images that the publisher assigned to Pucón (Chile, simplemaps city_id 1152377330): 887 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-09-11T09:46:41Z",
+  "end_datetime": "2022-10-30T12:30:54Z",
+  "table:row_count": 887,
+  "streetscapes:city_id": 1152377330,
+  "streetscapes:city": "Pucón",
+  "streetscapes:country": "Chile",
+  "streetscapes:iso3": "CHL",
+  "streetscapes:admin_name": "Araucanía",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/chl-pucon.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Pucón, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 451570,
+   "file:checksum": "122030a2a7c38bb1c95777de906afe6a629ac5d3394c257fdd22226dc28a5c3fef68",
+   "table:row_count": 887,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/chile/chl-pucon/chl-pucon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pucón, Araucanía, Chile"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-germany",
+ "title": "Germany: Global Streetscapes cities",
+ "description": "The 548,120 Global Streetscapes images in Germany, grouped by admin areas: 24 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/germany/catalog.json",
+   "type": "application/json",
+   "title": "Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./baden-wurttemberg/catalog.json",
+   "type": "application/json",
+   "title": "Baden-Württemberg, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bavaria/catalog.json",
+   "type": "application/json",
+   "title": "Bavaria, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./berlin/catalog.json",
+   "type": "application/json",
+   "title": "Berlin, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./brandenburg/catalog.json",
+   "type": "application/json",
+   "title": "Brandenburg, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./hesse/catalog.json",
+   "type": "application/json",
+   "title": "Hesse, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./lower-saxony/catalog.json",
+   "type": "application/json",
+   "title": "Lower Saxony, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./north-rhine-westphalia/catalog.json",
+   "type": "application/json",
+   "title": "North Rhine-Westphalia, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./rhineland-palatinate/catalog.json",
+   "type": "application/json",
+   "title": "Rhineland-Palatinate, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./saarland/catalog.json",
+   "type": "application/json",
+   "title": "Saarland, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./saxony/catalog.json",
+   "type": "application/json",
+   "title": "Saxony, Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./saxony-anhalt/catalog.json",
+   "type": "application/json",
+   "title": "Saxony-Anhalt, Germany: Global Streetscapes cities"
+  }
+ ]
+}

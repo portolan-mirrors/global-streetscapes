@@ -1,32 +1,23 @@
-# Example Catalog
+# Global Streetscapes (NUS Urban Analytics Lab)
 
-TODO(setup): replace this file. It is the front door to the published catalog,
-the page people land on at the public base URL. It is not the same document as
-the README in the repository root, which is never published.
+[Open in data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/catalog.json) · [Source repository](https://github.com/portolan-mirrors/global-streetscapes) · [Report a problem](https://github.com/portolan-mirrors/global-streetscapes/issues) · [Hosting repository](https://source.coop/portolan-mirrors/global-streetscapes)
 
-## What is here
+A Portolan mirror of [Global Streetscapes](https://ual.sg/project/global-streetscapes/), by the [Urban Analytics Lab](https://ual.sg/) of the National University of Singapore: 10,004,551 crowdsourced street-level images from Mapillary and KartaView in 688 cities, each described by the publisher's attribute tables. Here the tables are joined into one GeoParquet per city, with point geometry and map tiles. The images themselves stay on their platforms.
 
-TODO(setup): the datasets, in one paragraph. Say what each collection covers,
-the area and the time range, and what a reader can do with it.
+| Collection | Id | Images | Cities |
+|---|---|---|---|
+| [Global Streetscapes: 10 million street-level images in 688 cities, by city](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/collection.json) ([README](streetscapes/README.md)) | `streetscapes` | 10,004,551 | 688 |
+
+Start with the [agent guide](AGENTS.md).
 
 ## License
 
-TODO(setup): the SPDX identifier, or `other` with a link to the terms. Say who
-holds the rights and what a reuser has to attribute.
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as the publisher released the dataset. Attribute it to the Urban Analytics Lab, NUS, and cite [Hou et al. 2024](https://doi.org/10.1016/j.isprsjprs.2024.06.023); the publisher also asks you to mention Mapillary and KartaView. Share-alike: what you derive from these tables is CC BY-SA 4.0 as well.
+
+## How this mirror stays current
+
+A [weekly workflow](https://github.com/portolan-mirrors/global-streetscapes/blob/main/.github/workflows/sync.yml) asks the Hugging Face API for the dataset's current revision and the hashes of the files this mirror reads. When nothing changed, it stops. When a file changed, it opens an issue in the [source repository](https://github.com/portolan-mirrors/global-streetscapes) for a maintainer rebuild, because a rebuild joins 12 GB of tables, more than a CI runner holds. See the [repository README](https://github.com/portolan-mirrors/global-streetscapes#how-this-mirror-stays-current).
 
 ## Provenance
 
-TODO(setup): where the data came from. Say whether this catalog is the official
-publication from the producing organization, or a mirror of someone else's data.
-If it is a mirror, link the upstream and say how often it syncs.
-
-## Access
-
-TODO(setup): one query someone can run without downloading anything, against a
-real published file. Run it before you paste it.
-
-```sql
--- Example shape. Replace the URL and the columns with your own.
-INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
-SELECT count(*) FROM 'https://example.invalid/prefix/collection/data.parquet';
-```
+Source: the [Global Streetscapes dataset on Hugging Face](https://huggingface.co/datasets/NUS-UAL/global-streetscapes), revision `7bd2e7697a3cb5f74ff05bd718babdb927f8b60d`. See the [collection README](streetscapes/README.md#provenance).

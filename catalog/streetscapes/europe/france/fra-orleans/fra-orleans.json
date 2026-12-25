@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "fra-orleans",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     1.889648,
+     47.901617
+    ],
+    [
+     1.911618,
+     47.901617
+    ],
+    [
+     1.911618,
+     47.916342
+    ],
+    [
+     1.889648,
+     47.916342
+    ],
+    [
+     1.889648,
+     47.901617
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  1.889648,
+  47.901617,
+  1.911618,
+  47.916342
+ ],
+ "properties": {
+  "title": "Street-level images in Orléans, Centre-Val de Loire, France",
+  "description": "The 58,613 Global Streetscapes images that the publisher assigned to Orléans (France, simplemaps city_id 1250441405): 58,461 from Mapillary and 152 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2012-08-19T14:02:34Z",
+  "end_datetime": "2022-07-29T20:22:39Z",
+  "table:row_count": 58613,
+  "streetscapes:city_id": 1250441405,
+  "streetscapes:city": "Orléans",
+  "streetscapes:country": "France",
+  "streetscapes:iso3": "FRA",
+  "streetscapes:admin_name": "Centre-Val de Loire",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/fra-orleans.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Orléans, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 25434659,
+   "file:checksum": "1220a80bec52acab2a5f1a84f600030d5b394d38e27f9abd8c4655dbeab0f8f0263c",
+   "table:row_count": 58613,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/france/fra-orleans/fra-orleans.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Orléans, Centre-Val de Loire, France"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

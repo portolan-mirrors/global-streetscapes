@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ken-nairobi",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     36.80421,
+     -1.296271
+    ],
+    [
+     36.826108,
+     -1.296271
+    ],
+    [
+     36.826108,
+     -1.274314
+    ],
+    [
+     36.80421,
+     -1.274314
+    ],
+    [
+     36.80421,
+     -1.296271
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  36.80421,
+  -1.296271,
+  36.826108,
+  -1.274314
+ ],
+ "properties": {
+  "title": "Street-level images in Nairobi, Nairobi City, Kenya",
+  "description": "The 4,042 Global Streetscapes images that the publisher assigned to Nairobi (Kenya, simplemaps city_id 1404000661): 4,019 from Mapillary and 23 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-07-22T08:21:33Z",
+  "end_datetime": "2020-08-01T15:02:48Z",
+  "table:row_count": 4042,
+  "streetscapes:city_id": 1404000661,
+  "streetscapes:city": "Nairobi",
+  "streetscapes:country": "Kenya",
+  "streetscapes:iso3": "KEN",
+  "streetscapes:admin_name": "Nairobi City",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ken-nairobi.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nairobi, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1851541,
+   "file:checksum": "12207c215fae40501cab51972858e7210f229a143ceb210326ed01a6850dbf5a24d6",
+   "table:row_count": 4042,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/kenya/ken-nairobi/ken-nairobi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nairobi, Nairobi City, Kenya"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "version": 8,
+ "name": "Global Streetscapes: Image source: Mapillary or KartaView",
+ "metadata": {
+  "portolan:collection": "streetscapes",
+  "description": "Each image point coloured by the platform it comes from: Mapillary green, KartaView purple."
+ },
+ "sources": {
+  "streetscapes": {
+   "type": "vector",
+   "url": "pmtiles://../streetscapes.pmtiles",
+   "attribution": "Global Streetscapes, Urban Analytics Lab, National University of Singapore (CC BY-SA 4.0); street-level imagery from Mapillary and KartaView"
+  }
+ },
+ "layers": [
+  {
+   "id": "image-source-points",
+   "type": "circle",
+   "source": "streetscapes",
+   "source-layer": "streetscapes",
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "source"
+     ],
+     "Mapillary",
+     "#05CB63",
+     "KartaView",
+     "#7B2FBE",
+     "#999999"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     0,
+     2,
+     6,
+     2.2,
+     10,
+     2.8,
+     14,
+     4.5
+    ],
+    "circle-opacity": 0.8
+   }
+  }
+ ]
+}

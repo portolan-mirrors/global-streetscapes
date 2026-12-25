@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "idn-kupang",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     123.574219,
+     -10.163557
+    ],
+    [
+     123.59617,
+     -10.163557
+    ],
+    [
+     123.59617,
+     -10.155323
+    ],
+    [
+     123.574219,
+     -10.155323
+    ],
+    [
+     123.574219,
+     -10.163557
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  123.574219,
+  -10.163557,
+  123.59617,
+  -10.155323
+ ],
+ "properties": {
+  "title": "Street-level images in Kupang, Nusa Tenggara Timur, Indonesia",
+  "description": "The 763 Global Streetscapes images that the publisher assigned to Kupang (Indonesia, simplemaps city_id 1360696757): 64 from Mapillary and 699 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-09-03T07:17:21Z",
+  "end_datetime": "2021-04-11T04:48:38Z",
+  "table:row_count": 763,
+  "streetscapes:city_id": 1360696757,
+  "streetscapes:city": "Kupang",
+  "streetscapes:country": "Indonesia",
+  "streetscapes:iso3": "IDN",
+  "streetscapes:admin_name": "Nusa Tenggara Timur",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/idn-kupang.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kupang, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 397528,
+   "file:checksum": "1220030174912ad9dbbf993782ebb8818eee9bc4f1fa8c429bddff0ec6778ed213e0",
+   "table:row_count": 763,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/indonesia/idn-kupang/idn-kupang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kupang, Nusa Tenggara Timur, Indonesia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

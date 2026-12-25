@@ -1,0 +1,133 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-france",
+ "title": "France: Global Streetscapes cities",
+ "description": "The 239,450 Global Streetscapes images in France, grouped by cities: 15 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/france/catalog.json",
+   "type": "application/json",
+   "title": "France: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-ales/fra-ales.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Alès, Occitanie, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-fleury-les-aubrais/fra-fleury-les-aubrais.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Fleury-les-Aubrais, Centre-Val de Loire, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-frejus/fra-frejus.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Fréjus, Provence-Alpes-Côte d’Azur, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-la-seyne-sur-mer/fra-la-seyne-sur-mer.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in La Seyne-sur-Mer, Provence-Alpes-Côte d’Azur, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-marennes/fra-marennes.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marennes, Nouvelle-Aquitaine, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-marseille/fra-marseille.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marseille, Provence-Alpes-Côte d’Azur, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-orleans/fra-orleans.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Orléans, Centre-Val de Loire, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-paris/fra-paris.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Paris, Île-de-France, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-rambervillers/fra-rambervillers.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rambervillers, Grand Est, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-rennes/fra-rennes.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rennes, Bretagne, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-saint-jean-de-la-ruelle/fra-saint-jean-de-la-ruelle.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Saint-Jean-de-la-Ruelle, Centre-Val de Loire, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-thorigny-sur-marne/fra-thorigny-sur-marne.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Thorigny-sur-Marne, Île-de-France, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-toulon/fra-toulon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Toulon, Provence-Alpes-Côte d’Azur, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-vernon/fra-vernon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vernon, Normandie, France"
+  },
+  {
+   "rel": "item",
+   "href": "./fra-vitry-sur-seine/fra-vitry-sur-seine.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vitry-sur-Seine, Île-de-France, France"
+  }
+ ]
+}

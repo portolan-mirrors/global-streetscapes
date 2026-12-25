@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-nabari",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     136.10823,
+     34.63327
+    ],
+    [
+     136.120584,
+     34.63327
+    ],
+    [
+     136.120584,
+     34.650967
+    ],
+    [
+     136.10823,
+     34.650967
+    ],
+    [
+     136.10823,
+     34.63327
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  136.10823,
+  34.63327,
+  136.120584,
+  34.650967
+ ],
+ "properties": {
+  "title": "Street-level images in Nabari, Mie, Japan",
+  "description": "The 273 Global Streetscapes images that the publisher assigned to Nabari (Japan, simplemaps city_id 1392003150): 273 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-10-03T22:03:45Z",
+  "end_datetime": "2023-06-25T09:10:05Z",
+  "table:row_count": 273,
+  "streetscapes:city_id": 1392003150,
+  "streetscapes:city": "Nabari",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Mie",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-nabari.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nabari, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 165983,
+   "file:checksum": "1220b19e70cc96919aa8aed402bcd4e8ba5a818381557e126d00b304f7f523ad653a",
+   "table:row_count": 273,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/mie/jpn-nabari/jpn-nabari.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nabari, Mie, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bel-brussels",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     4.328613,
+     50.833701
+    ],
+    [
+     4.350581,
+     50.833701
+    ],
+    [
+     4.350581,
+     50.847573
+    ],
+    [
+     4.328613,
+     50.847573
+    ],
+    [
+     4.328613,
+     50.833701
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  4.328613,
+  50.833701,
+  4.350581,
+  50.847573
+ ],
+ "properties": {
+  "title": "Street-level images in Brussels, Brussels-Capital Region, Belgium",
+  "description": "The 70,601 Global Streetscapes images that the publisher assigned to Brussels (Belgium, simplemaps city_id 1056469830): 69,660 from Mapillary and 941 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2006-12-17T16:25:26Z",
+  "end_datetime": "2022-11-24T10:41:59Z",
+  "table:row_count": 70601,
+  "streetscapes:city_id": 1056469830,
+  "streetscapes:city": "Brussels",
+  "streetscapes:country": "Belgium",
+  "streetscapes:iso3": "BEL",
+  "streetscapes:admin_name": "Brussels-Capital Region",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bel-brussels.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Brussels, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 30879721,
+   "file:checksum": "122031ecc29ff6434577849609f92e846dde7f7b3737360187543797750c1f05f6f1",
+   "table:row_count": 70601,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/belgium/bel-brussels/bel-brussels.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Brussels, Brussels-Capital Region, Belgium"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

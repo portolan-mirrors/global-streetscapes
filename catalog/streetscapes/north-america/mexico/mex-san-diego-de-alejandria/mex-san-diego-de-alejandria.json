@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mex-san-diego-de-alejandria",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -101.891069,
+     20.858852
+    ],
+    [
+     -101.887255,
+     20.858852
+    ],
+    [
+     -101.887255,
+     20.868727
+    ],
+    [
+     -101.891069,
+     20.868727
+    ],
+    [
+     -101.891069,
+     20.858852
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -101.891069,
+  20.858852,
+  -101.887255,
+  20.868727
+ ],
+ "properties": {
+  "title": "Street-level images in San Diego de Alejandría, Jalisco, Mexico",
+  "description": "The 219 Global Streetscapes images that the publisher assigned to San Diego de Alejandría (Mexico, simplemaps city_id 1484200582): 219 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-06-21T23:38:14Z",
+  "end_datetime": "2023-08-18T17:08:37Z",
+  "table:row_count": 219,
+  "streetscapes:city_id": 1484200582,
+  "streetscapes:city": "San Diego de Alejandría",
+  "streetscapes:country": "Mexico",
+  "streetscapes:iso3": "MEX",
+  "streetscapes:admin_name": "Jalisco",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mex-san-diego-de-alejandria.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in San Diego de Alejandría, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 171547,
+   "file:checksum": "1220abe43f1affea6a56d453a3aa8126185214ac15a858064790234e61723aac74ff",
+   "table:row_count": 219,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/mexico/mex-san-diego-de-alejandria/mex-san-diego-de-alejandria.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Diego de Alejandría, Jalisco, Mexico"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

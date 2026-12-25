@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "swe-stromstad",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     11.184109,
+     58.944089
+    ],
+    [
+     11.19774,
+     58.944089
+    ],
+    [
+     11.19774,
+     58.950005
+    ],
+    [
+     11.184109,
+     58.950005
+    ],
+    [
+     11.184109,
+     58.944089
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  11.184109,
+  58.944089,
+  11.19774,
+  58.950005
+ ],
+ "properties": {
+  "title": "Street-level images in Strömstad, Västra Götaland, Sweden",
+  "description": "The 237 Global Streetscapes images that the publisher assigned to Strömstad (Sweden, simplemaps city_id 1752574047): 178 from Mapillary and 59 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-04-05T10:53:24Z",
+  "end_datetime": "2023-08-20T10:44:19Z",
+  "table:row_count": 237,
+  "streetscapes:city_id": 1752574047,
+  "streetscapes:city": "Strömstad",
+  "streetscapes:country": "Sweden",
+  "streetscapes:iso3": "SWE",
+  "streetscapes:admin_name": "Västra Götaland",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/swe-stromstad.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Strömstad, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 188918,
+   "file:checksum": "12202112adf58a8fe3ce03ffe97119b36ef8681bcbe086adace5a3313ca120699afb",
+   "table:row_count": 237,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/sweden/swe-stromstad/swe-stromstad.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Strömstad, Västra Götaland, Sweden"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

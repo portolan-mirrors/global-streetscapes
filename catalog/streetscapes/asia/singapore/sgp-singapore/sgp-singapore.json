@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "sgp-singapore",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     103.798828,
+     1.296277
+    ],
+    [
+     103.8208,
+     1.296277
+    ],
+    [
+     103.8208,
+     1.318243
+    ],
+    [
+     103.798828,
+     1.318243
+    ],
+    [
+     103.798828,
+     1.296277
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  103.798828,
+  1.296277,
+  103.8208,
+  1.318243
+ ],
+ "properties": {
+  "title": "Street-level images in Singapore, Central Singapore, Singapore",
+  "description": "The 22,579 Global Streetscapes images that the publisher assigned to Singapore (Singapore, simplemaps city_id 1702341327): 12,602 from Mapillary and 9,977 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2005-01-29T11:57:52Z",
+  "end_datetime": "2023-04-05T09:04:25Z",
+  "table:row_count": 22579,
+  "streetscapes:city_id": 1702341327,
+  "streetscapes:city": "Singapore",
+  "streetscapes:country": "Singapore",
+  "streetscapes:iso3": "SGP",
+  "streetscapes:admin_name": "Central Singapore",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/sgp-singapore.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Singapore, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 8320800,
+   "file:checksum": "1220db15011d2f28d6baf99a4581dc5d0a076ec90e068b8581cf3753eb97082543d0",
+   "table:row_count": 22579,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/singapore/sgp-singapore/sgp-singapore.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Singapore, Central Singapore, Singapore"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

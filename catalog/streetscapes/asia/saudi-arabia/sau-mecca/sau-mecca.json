@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "sau-mecca",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     39.814528,
+     21.420606
+    ],
+    [
+     39.835163,
+     21.420606
+    ],
+    [
+     39.835163,
+     21.424493
+    ],
+    [
+     39.814528,
+     21.424493
+    ],
+    [
+     39.814528,
+     21.420606
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  39.814528,
+  21.420606,
+  39.835163,
+  21.424493
+ ],
+ "properties": {
+  "title": "Street-level images in Mecca, Makkah al Mukarramah, Saudi Arabia",
+  "description": "The 66 Global Streetscapes images that the publisher assigned to Mecca (Saudi Arabia, simplemaps city_id 1682169241): 0 from Mapillary and 66 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2023-02-25T10:07:34Z",
+  "end_datetime": "2023-02-25T10:13:18Z",
+  "table:row_count": 66,
+  "streetscapes:city_id": 1682169241,
+  "streetscapes:city": "Mecca",
+  "streetscapes:country": "Saudi Arabia",
+  "streetscapes:iso3": "SAU",
+  "streetscapes:admin_name": "Makkah al Mukarramah",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/sau-mecca.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Mecca, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 111260,
+   "file:checksum": "12208556963a0776e27e0f710ea2ba4491b47fa0b76f66bab75fd65cb9ff026733d2",
+   "table:row_count": 66,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/saudi-arabia/sau-mecca/sau-mecca.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mecca, Makkah al Mukarramah, Saudi Arabia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

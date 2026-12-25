@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gbr-telford",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -2.455321,
+     52.673689
+    ],
+    [
+     -2.439029,
+     52.673689
+    ],
+    [
+     -2.439029,
+     52.683033
+    ],
+    [
+     -2.455321,
+     52.683033
+    ],
+    [
+     -2.455321,
+     52.673689
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -2.455321,
+  52.673689,
+  -2.439029,
+  52.683033
+ ],
+ "properties": {
+  "title": "Street-level images in Telford, Telford and Wrekin, United Kingdom",
+  "description": "The 507 Global Streetscapes images that the publisher assigned to Telford (United Kingdom, simplemaps city_id 1826968934): 492 from Mapillary and 15 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-04-14T12:32:01Z",
+  "end_datetime": "2021-09-01T17:15:50Z",
+  "table:row_count": 507,
+  "streetscapes:city_id": 1826968934,
+  "streetscapes:city": "Telford",
+  "streetscapes:country": "United Kingdom",
+  "streetscapes:iso3": "GBR",
+  "streetscapes:admin_name": "Telford and Wrekin",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gbr-telford.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Telford, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 324169,
+   "file:checksum": "1220b51c904f8562d58d62918c3baeb108b287981bf99fdbb91301d7cad9bc5d4405",
+   "table:row_count": 507,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/gbr-telford/gbr-telford.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Telford, Telford and Wrekin, United Kingdom"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

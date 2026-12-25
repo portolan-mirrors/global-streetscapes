@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ind-marmagao",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     73.788975,
+     15.39524
+    ],
+    [
+     73.806131,
+     15.39524
+    ],
+    [
+     73.806131,
+     15.410647
+    ],
+    [
+     73.788975,
+     15.410647
+    ],
+    [
+     73.788975,
+     15.39524
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  73.788975,
+  15.39524,
+  73.806131,
+  15.410647
+ ],
+ "properties": {
+  "title": "Street-level images in Marmagao, Goa, India",
+  "description": "The 1,330 Global Streetscapes images that the publisher assigned to Marmagao (India, simplemaps city_id 1356764529): 1,330 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2012-11-19T17:20:55Z",
+  "end_datetime": "2019-03-20T05:27:42Z",
+  "table:row_count": 1330,
+  "streetscapes:city_id": 1356764529,
+  "streetscapes:city": "Marmagao",
+  "streetscapes:country": "India",
+  "streetscapes:iso3": "IND",
+  "streetscapes:admin_name": "Goa",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ind-marmagao.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Marmagao, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 645347,
+   "file:checksum": "12203f2e5e69fa6a166087ebce0e1f9ebbb30b15e7e73221eac3bd6980499bf37416",
+   "table:row_count": 1330,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/india/ind-marmagao/ind-marmagao.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marmagao, Goa, India"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

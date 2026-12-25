@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "guf-cayenne",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -52.338299,
+     4.915838
+    ],
+    [
+     -52.3169,
+     4.915838
+    ],
+    [
+     -52.3169,
+     4.937724
+    ],
+    [
+     -52.338299,
+     4.937724
+    ],
+    [
+     -52.338299,
+     4.915838
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -52.338299,
+  4.915838,
+  -52.3169,
+  4.937724
+ ],
+ "properties": {
+  "title": "Street-level images in Cayenne, French Guiana",
+  "description": "The 25,361 Global Streetscapes images that the publisher assigned to Cayenne (French Guiana, simplemaps city_id 1254304969): 25,361 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-08-18T14:04:07Z",
+  "end_datetime": "2022-09-02T15:37:18Z",
+  "table:row_count": 25361,
+  "streetscapes:city_id": 1254304969,
+  "streetscapes:city": "Cayenne",
+  "streetscapes:country": "French Guiana",
+  "streetscapes:iso3": "GUF",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/guf-cayenne.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Cayenne, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 10251523,
+   "file:checksum": "1220be3b735c30c6d24247d9143e130eac8e14627650449c5c2044d7cc4b04f204b0",
+   "table:row_count": 25361,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/french-guiana/guf-cayenne/guf-cayenne.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cayenne, French Guiana"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

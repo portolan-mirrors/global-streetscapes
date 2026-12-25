@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "lby-tripoli",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     13.183594,
+     32.861133
+    ],
+    [
+     13.205566,
+     32.861133
+    ],
+    [
+     13.205566,
+     32.879587
+    ],
+    [
+     13.183594,
+     32.879587
+    ],
+    [
+     13.183594,
+     32.861133
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  13.183594,
+  32.861133,
+  13.205566,
+  32.879587
+ ],
+ "properties": {
+  "title": "Street-level images in Tripoli, Ţarābulus, Libya",
+  "description": "The 19,106 Global Streetscapes images that the publisher assigned to Tripoli (Libya, simplemaps city_id 1434201852): 0 from Mapillary and 19,106 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-09-07T11:19:15Z",
+  "end_datetime": "2022-12-19T09:15:19Z",
+  "table:row_count": 19106,
+  "streetscapes:city_id": 1434201852,
+  "streetscapes:city": "Tripoli",
+  "streetscapes:country": "Libya",
+  "streetscapes:iso3": "LBY",
+  "streetscapes:admin_name": "Ţarābulus",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/lby-tripoli.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tripoli, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 6335894,
+   "file:checksum": "1220ab51aff1dd09e869d7b75b1350c4587690dcd3015b25bc7b0ebc011bb3eb43d8",
+   "table:row_count": 19106,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/libya/lby-tripoli/lby-tripoli.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tripoli, Ţarābulus, Libya"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

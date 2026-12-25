@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mne-podgorica",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     19.24805,
+     42.439678
+    ],
+    [
+     19.270012,
+     42.439678
+    ],
+    [
+     19.270012,
+     42.455881
+    ],
+    [
+     19.24805,
+     42.455881
+    ],
+    [
+     19.24805,
+     42.439678
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  19.24805,
+  42.439678,
+  19.270012,
+  42.455881
+ ],
+ "properties": {
+  "title": "Street-level images in Podgorica, Podgorica, Montenegro",
+  "description": "The 7,113 Global Streetscapes images that the publisher assigned to Podgorica (Montenegro, simplemaps city_id 1499454516): 2,820 from Mapillary and 4,293 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-10-23T08:09:50Z",
+  "end_datetime": "2022-09-15T10:56:07Z",
+  "table:row_count": 7113,
+  "streetscapes:city_id": 1499454516,
+  "streetscapes:city": "Podgorica",
+  "streetscapes:country": "Montenegro",
+  "streetscapes:iso3": "MNE",
+  "streetscapes:admin_name": "Podgorica",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mne-podgorica.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Podgorica, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2371940,
+   "file:checksum": "1220d5088c6cf1bb1efedeb4043dc0ce8c93a1b5859b58f327b7a97a5bfdd1607b92",
+   "table:row_count": 7113,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/montenegro/mne-podgorica/mne-podgorica.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Podgorica, Podgorica, Montenegro"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

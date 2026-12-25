@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "pyf-papeete",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -149.567871,
+     -17.536427
+    ],
+    [
+     -149.545931,
+     -17.536427
+    ],
+    [
+     -149.545931,
+     -17.527025
+    ],
+    [
+     -149.567871,
+     -17.527025
+    ],
+    [
+     -149.567871,
+     -17.536427
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -149.567871,
+  -17.536427,
+  -149.545931,
+  -17.527025
+ ],
+ "properties": {
+  "title": "Street-level images in Papeete, Îles du Vent, French Polynesia",
+  "description": "The 423 Global Streetscapes images that the publisher assigned to Papeete (French Polynesia, simplemaps city_id 1258907380): 423 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-10-13T17:14:26Z",
+  "end_datetime": "2019-10-13T17:20:01Z",
+  "table:row_count": 423,
+  "streetscapes:city_id": 1258907380,
+  "streetscapes:city": "Papeete",
+  "streetscapes:country": "French Polynesia",
+  "streetscapes:iso3": "PYF",
+  "streetscapes:admin_name": "Îles du Vent",
+  "streetscapes:continent": "Oceania",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/pyf-papeete.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Papeete, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 252569,
+   "file:checksum": "122099fe3bb9ebe0c62747be049d3c2a8187ab9cb411602977ce85b3f53cbea6a37f",
+   "table:row_count": 423,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/french-polynesia/pyf-papeete/pyf-papeete.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Papeete, Îles du Vent, French Polynesia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

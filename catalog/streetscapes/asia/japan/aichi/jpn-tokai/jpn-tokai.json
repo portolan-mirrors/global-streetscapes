@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-tokai",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     136.891821,
+     35.012147
+    ],
+    [
+     136.896086,
+     35.012147
+    ],
+    [
+     136.896086,
+     35.028982
+    ],
+    [
+     136.891821,
+     35.028982
+    ],
+    [
+     136.891821,
+     35.012147
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  136.891821,
+  35.012147,
+  136.896086,
+  35.028982
+ ],
+ "properties": {
+  "title": "Street-level images in Tōkai, Aichi, Japan",
+  "description": "The 56 Global Streetscapes images that the publisher assigned to Tōkai (Japan, simplemaps city_id 1392003126): 56 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-04-07T14:37:00Z",
+  "end_datetime": "2019-04-07T14:39:59Z",
+  "table:row_count": 56,
+  "streetscapes:city_id": 1392003126,
+  "streetscapes:city": "Tōkai",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Aichi",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-tokai.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tōkai, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 102435,
+   "file:checksum": "1220bc746612df75887723e6b62959453def28219ea88a9c24e81cd4773cb0b3a649",
+   "table:row_count": 56,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/aichi/jpn-tokai/jpn-tokai.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tōkai, Aichi, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

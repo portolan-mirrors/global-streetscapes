@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "cuw-willemstad",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -68.950195,
+     12.103786
+    ],
+    [
+     -68.928228,
+     12.103786
+    ],
+    [
+     -68.928228,
+     12.125264
+    ],
+    [
+     -68.950195,
+     12.125264
+    ],
+    [
+     -68.950195,
+     12.103786
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -68.950195,
+  12.103786,
+  -68.928228,
+  12.125264
+ ],
+ "properties": {
+  "title": "Street-level images in Willemstad, Curaçao",
+  "description": "The 40,430 Global Streetscapes images that the publisher assigned to Willemstad (Curaçao, simplemaps city_id 1531000000): 39,925 from Mapillary and 505 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2009-04-21T13:45:20Z",
+  "end_datetime": "2022-08-27T16:34:25Z",
+  "table:row_count": 40430,
+  "streetscapes:city_id": 1531000000,
+  "streetscapes:city": "Willemstad",
+  "streetscapes:country": "Curaçao",
+  "streetscapes:iso3": "CUW",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/cuw-willemstad.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Willemstad, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 16078928,
+   "file:checksum": "1220691552bdc1898ef4b698fd67ec7da7bd9fc1b7411d50c161bba2d37c5e5718da",
+   "table:row_count": 40430,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/curacao/cuw-willemstad/cuw-willemstad.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Willemstad, Curaçao"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

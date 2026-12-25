@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "aze-baku",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     49.833984,
+     40.363292
+    ],
+    [
+     49.855952,
+     40.363292
+    ],
+    [
+     49.855952,
+     40.380028
+    ],
+    [
+     49.833984,
+     40.380028
+    ],
+    [
+     49.833984,
+     40.363292
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  49.833984,
+  40.363292,
+  49.855952,
+  40.380028
+ ],
+ "properties": {
+  "title": "Street-level images in Baku, Bakı, Azerbaijan",
+  "description": "The 29,104 Global Streetscapes images that the publisher assigned to Baku (Azerbaijan, simplemaps city_id 1031946365): 28,784 from Mapillary and 320 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-08-13T17:25:59Z",
+  "end_datetime": "2020-02-19T16:49:03Z",
+  "table:row_count": 29104,
+  "streetscapes:city_id": 1031946365,
+  "streetscapes:city": "Baku",
+  "streetscapes:country": "Azerbaijan",
+  "streetscapes:iso3": "AZE",
+  "streetscapes:admin_name": "Bakı",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/aze-baku.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Baku, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 12052994,
+   "file:checksum": "1220eeadedf0aa1bfb6f3698957b6d67a11d67cccfe294e55cb1765f9d894a10391c",
+   "table:row_count": 29104,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/azerbaijan/aze-baku/aze-baku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Baku, Bakı, Azerbaijan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ind-sirsilla",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     78.815923,
+     18.375394
+    ],
+    [
+     78.837821,
+     18.375394
+    ],
+    [
+     78.837821,
+     18.39622
+    ],
+    [
+     78.815923,
+     18.39622
+    ],
+    [
+     78.815923,
+     18.375394
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  78.815923,
+  18.375394,
+  78.837821,
+  18.39622
+ ],
+ "properties": {
+  "title": "Street-level images in Sirsilla, Telangana, India",
+  "description": "The 559 Global Streetscapes images that the publisher assigned to Sirsilla (India, simplemaps city_id 1356360144): 559 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-06-06T10:06:36Z",
+  "end_datetime": "2020-06-10T10:31:16Z",
+  "table:row_count": 559,
+  "streetscapes:city_id": 1356360144,
+  "streetscapes:city": "Sirsilla",
+  "streetscapes:country": "India",
+  "streetscapes:iso3": "IND",
+  "streetscapes:admin_name": "Telangana",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ind-sirsilla.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Sirsilla, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 308893,
+   "file:checksum": "1220d4d558294aafc84fd462685651103d77e21e9b8e01037db72de75b6ff8f40c79",
+   "table:row_count": 559,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/india/ind-sirsilla/ind-sirsilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sirsilla, Telangana, India"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

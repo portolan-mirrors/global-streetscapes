@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "phl-tarlac-city",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     120.592728,
+     15.474898
+    ],
+    [
+     120.60566,
+     15.474898
+    ],
+    [
+     120.60566,
+     15.495558
+    ],
+    [
+     120.592728,
+     15.495558
+    ],
+    [
+     120.592728,
+     15.474898
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  120.592728,
+  15.474898,
+  120.60566,
+  15.495558
+ ],
+ "properties": {
+  "title": "Street-level images in Tarlac City, Tarlac, Philippines",
+  "description": "The 57 Global Streetscapes images that the publisher assigned to Tarlac City (Philippines, simplemaps city_id 1608237027): 41 from Mapillary and 16 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-07-11T09:24:19Z",
+  "end_datetime": "2021-02-13T09:09:49Z",
+  "table:row_count": 57,
+  "streetscapes:city_id": 1608237027,
+  "streetscapes:city": "Tarlac City",
+  "streetscapes:country": "Philippines",
+  "streetscapes:iso3": "PHL",
+  "streetscapes:admin_name": "Tarlac",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/phl-tarlac-city.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tarlac City, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 114701,
+   "file:checksum": "1220695ed63ddbfdf4300caedab3a8dd3d008815af073c7e7a44f8d828b98b28aeaf",
+   "table:row_count": 57,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/philippines/phl-tarlac-city/phl-tarlac-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tarlac City, Tarlac, Philippines"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

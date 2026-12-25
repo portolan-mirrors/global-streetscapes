@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "lux-luxembourg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     6.130371,
+     49.596474
+    ],
+    [
+     6.152338,
+     49.596474
+    ],
+    [
+     6.152338,
+     49.61071
+    ],
+    [
+     6.130371,
+     49.61071
+    ],
+    [
+     6.130371,
+     49.596474
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  6.130371,
+  49.596474,
+  6.152338,
+  49.61071
+ ],
+ "properties": {
+  "title": "Street-level images in Luxembourg, Luxembourg, Luxembourg",
+  "description": "The 31,585 Global Streetscapes images that the publisher assigned to Luxembourg (Luxembourg, simplemaps city_id 1442262731): 31,181 from Mapillary and 404 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-03-20T16:17:08Z",
+  "end_datetime": "2022-12-15T15:18:25Z",
+  "table:row_count": 31585,
+  "streetscapes:city_id": 1442262731,
+  "streetscapes:city": "Luxembourg",
+  "streetscapes:country": "Luxembourg",
+  "streetscapes:iso3": "LUX",
+  "streetscapes:admin_name": "Luxembourg",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/lux-luxembourg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Luxembourg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 13586352,
+   "file:checksum": "12201c2d9f101d1816598be419f871d6ab51027db6b06da2ee133e5024460c0ab212",
+   "table:row_count": 31585,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/luxembourg/lux-luxembourg/lux-luxembourg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Luxembourg, Luxembourg, Luxembourg"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

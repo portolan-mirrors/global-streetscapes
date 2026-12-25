@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hti-saint-marc",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -72.701399,
+     19.103658
+    ],
+    [
+     -72.686754,
+     19.103658
+    ],
+    [
+     -72.686754,
+     19.124404
+    ],
+    [
+     -72.701399,
+     19.124404
+    ],
+    [
+     -72.701399,
+     19.103658
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -72.701399,
+  19.103658,
+  -72.686754,
+  19.124404
+ ],
+ "properties": {
+  "title": "Street-level images in Saint-Marc, Artibonite, Haiti",
+  "description": "The 92 Global Streetscapes images that the publisher assigned to Saint-Marc (Haiti, simplemaps city_id 1332084366): 92 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-10-29T12:21:29Z",
+  "end_datetime": "2018-05-26T17:33:03Z",
+  "table:row_count": 92,
+  "streetscapes:city_id": 1332084366,
+  "streetscapes:city": "Saint-Marc",
+  "streetscapes:country": "Haiti",
+  "streetscapes:iso3": "HTI",
+  "streetscapes:admin_name": "Artibonite",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hti-saint-marc.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Saint-Marc, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 125813,
+   "file:checksum": "1220df1025b7026bded78a47c31c468ead81a4aa97e345fd24f89ac44ca8ab20f685",
+   "table:row_count": 92,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/haiti/hti-saint-marc/hti-saint-marc.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Saint-Marc, Artibonite, Haiti"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "vnm-hanoi",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     105.820312,
+     21.022988
+    ],
+    [
+     105.84228,
+     21.022988
+    ],
+    [
+     105.84228,
+     21.043491
+    ],
+    [
+     105.820312,
+     21.043491
+    ],
+    [
+     105.820312,
+     21.022988
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  105.820312,
+  21.022988,
+  105.84228,
+  21.043491
+ ],
+ "properties": {
+  "title": "Street-level images in Hanoi, Hà Nội, Vietnam",
+  "description": "The 50,188 Global Streetscapes images that the publisher assigned to Hanoi (Vietnam, simplemaps city_id 1704413791): 50,076 from Mapillary and 112 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-02-18T18:09:50Z",
+  "end_datetime": "2022-09-17T06:20:02Z",
+  "table:row_count": 50188,
+  "streetscapes:city_id": 1704413791,
+  "streetscapes:city": "Hanoi",
+  "streetscapes:country": "Vietnam",
+  "streetscapes:iso3": "VNM",
+  "streetscapes:admin_name": "Hà Nội",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/vnm-hanoi.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Hanoi, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 20223642,
+   "file:checksum": "12205fb6a89a31b646b071dab25d875732ee348a29781ce0c647b5f4b830d3467c05",
+   "table:row_count": 50188,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/vietnam/vnm-hanoi/vnm-hanoi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hanoi, Hà Nội, Vietnam"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

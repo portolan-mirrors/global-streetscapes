@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-caxias-do-sul",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -51.19623,
+     -29.166149
+    ],
+    [
+     -51.174386,
+     -29.166149
+    ],
+    [
+     -51.174386,
+     -29.158767
+    ],
+    [
+     -51.19623,
+     -29.158767
+    ],
+    [
+     -51.19623,
+     -29.166149
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -51.19623,
+  -29.166149,
+  -51.174386,
+  -29.158767
+ ],
+ "properties": {
+  "title": "Street-level images in Caxias do Sul, Rio Grande do Sul, Brazil",
+  "description": "The 282 Global Streetscapes images that the publisher assigned to Caxias do Sul (Brazil, simplemaps city_id 1076809957): 282 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-07-15T19:44:11Z",
+  "end_datetime": "2018-08-05T14:16:58Z",
+  "table:row_count": 282,
+  "streetscapes:city_id": 1076809957,
+  "streetscapes:city": "Caxias do Sul",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Rio Grande do Sul",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-caxias-do-sul.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Caxias do Sul, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 208445,
+   "file:checksum": "1220ae16f2c6adc36fb076613cefa83bfa62925cf121d3316f0705b79d16cce32c62",
+   "table:row_count": 282,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/rio-grande-do-sul/bra-caxias-do-sul/bra-caxias-do-sul.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Caxias do Sul, Rio Grande do Sul, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

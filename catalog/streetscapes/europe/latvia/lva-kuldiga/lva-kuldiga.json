@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "lva-kuldiga",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     21.950684,
+     56.95696
+    ],
+    [
+     21.972651,
+     56.95696
+    ],
+    [
+     21.972651,
+     56.968936
+    ],
+    [
+     21.950684,
+     56.968936
+    ],
+    [
+     21.950684,
+     56.95696
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  21.950684,
+  56.95696,
+  21.972651,
+  56.968936
+ ],
+ "properties": {
+  "title": "Street-level images in Kuldīga, Kuldīgas Novads, Latvia",
+  "description": "The 33,992 Global Streetscapes images that the publisher assigned to Kuldīga (Latvia, simplemaps city_id 1428739306): 33,259 from Mapillary and 733 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-06-26T14:22:35Z",
+  "end_datetime": "2023-11-16T08:00:54Z",
+  "table:row_count": 33992,
+  "streetscapes:city_id": 1428739306,
+  "streetscapes:city": "Kuldīga",
+  "streetscapes:country": "Latvia",
+  "streetscapes:iso3": "LVA",
+  "streetscapes:admin_name": "Kuldīgas Novads",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/lva-kuldiga.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kuldīga, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 14389788,
+   "file:checksum": "122092ff7c07d04fdc51149978d7d7dcc5f869a97582d3bd64730c86e8b77205f784",
+   "table:row_count": 33992,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/latvia/lva-kuldiga/lva-kuldiga.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kuldīga, Kuldīgas Novads, Latvia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

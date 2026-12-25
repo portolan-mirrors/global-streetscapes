@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-poland",
+ "title": "Poland: Global Streetscapes cities",
+ "description": "The 76,484 Global Streetscapes images in Poland, grouped by cities: 12 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/poland/catalog.json",
+   "type": "application/json",
+   "title": "Poland: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-bialystok/pol-bialystok.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Białystok, Podlaskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-choszczno/pol-choszczno.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Choszczno, Zachodniopomorskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-gdynia/pol-gdynia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Gdynia, Pomorskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-gorzow-wielkopolski/pol-gorzow-wielkopolski.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Gorzów Wielkopolski, Lubuskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-inowroclaw/pol-inowroclaw.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Inowrocław, Kujawsko-Pomorskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-kolobrzeg/pol-kolobrzeg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kołobrzeg, Zachodniopomorskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-krakow/pol-krakow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kraków, Małopolskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-kutno/pol-kutno.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kutno, Łódzkie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-lebork/pol-lebork.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lębork, Pomorskie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-lubaczow/pol-lubaczow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lubaczów, Podkarpackie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-mszczonow/pol-mszczonow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mszczonów, Mazowieckie, Poland"
+  },
+  {
+   "rel": "item",
+   "href": "./pol-warsaw/pol-warsaw.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Warsaw, Mazowieckie, Poland"
+  }
+ ]
+}

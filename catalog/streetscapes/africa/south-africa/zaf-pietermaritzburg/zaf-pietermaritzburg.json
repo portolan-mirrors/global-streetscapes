@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "zaf-pietermaritzburg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     30.366211,
+     -29.611665
+    ],
+    [
+     30.388173,
+     -29.611665
+    ],
+    [
+     30.388173,
+     -29.592565
+    ],
+    [
+     30.366211,
+     -29.592565
+    ],
+    [
+     30.366211,
+     -29.611665
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  30.366211,
+  -29.611665,
+  30.388173,
+  -29.592565
+ ],
+ "properties": {
+  "title": "Street-level images in Pietermaritzburg, KwaZulu-Natal, South Africa",
+  "description": "The 8,966 Global Streetscapes images that the publisher assigned to Pietermaritzburg (South Africa, simplemaps city_id 1710690280): 8,621 from Mapillary and 345 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-08-28T07:50:03Z",
+  "end_datetime": "2019-08-26T11:08:05Z",
+  "table:row_count": 8966,
+  "streetscapes:city_id": 1710690280,
+  "streetscapes:city": "Pietermaritzburg",
+  "streetscapes:country": "South Africa",
+  "streetscapes:iso3": "ZAF",
+  "streetscapes:admin_name": "KwaZulu-Natal",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/zaf-pietermaritzburg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Pietermaritzburg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 4049197,
+   "file:checksum": "12209f6faa5e87a108b0d7daba601331163b9ae085fd8648fa8d40095f4b3146e38a",
+   "table:row_count": 8966,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/south-africa/zaf-pietermaritzburg/zaf-pietermaritzburg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pietermaritzburg, KwaZulu-Natal, South Africa"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

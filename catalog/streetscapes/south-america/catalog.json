@@ -1,0 +1,139 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america",
+ "title": "South America: Global Streetscapes cities",
+ "description": "The 1,492,598 Global Streetscapes images in South America, grouped by countries: 69 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/catalog.json",
+   "type": "application/json",
+   "title": "South America: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./argentina/catalog.json",
+   "type": "application/json",
+   "title": "Argentina: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./aruba/catalog.json",
+   "type": "application/json",
+   "title": "Aruba: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bolivia/catalog.json",
+   "type": "application/json",
+   "title": "Bolivia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./brazil/catalog.json",
+   "type": "application/json",
+   "title": "Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./chile/catalog.json",
+   "type": "application/json",
+   "title": "Chile: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./colombia/catalog.json",
+   "type": "application/json",
+   "title": "Colombia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./curacao/catalog.json",
+   "type": "application/json",
+   "title": "Curaçao: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ecuador/catalog.json",
+   "type": "application/json",
+   "title": "Ecuador: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./falkland-islands-islas-malvinas/catalog.json",
+   "type": "application/json",
+   "title": "Falkland Islands (Islas Malvinas): Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./guyana/catalog.json",
+   "type": "application/json",
+   "title": "Guyana: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./paraguay/catalog.json",
+   "type": "application/json",
+   "title": "Paraguay: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./peru/catalog.json",
+   "type": "application/json",
+   "title": "Peru: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./south-georgia-and-south-sandwich-islands/catalog.json",
+   "type": "application/json",
+   "title": "South Georgia And South Sandwich Islands: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./suriname/catalog.json",
+   "type": "application/json",
+   "title": "Suriname: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./uruguay/catalog.json",
+   "type": "application/json",
+   "title": "Uruguay: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./venezuela/catalog.json",
+   "type": "application/json",
+   "title": "Venezuela: Global Streetscapes cities"
+  }
+ ]
+}

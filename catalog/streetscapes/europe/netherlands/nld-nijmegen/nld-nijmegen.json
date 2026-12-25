@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "nld-nijmegen",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     5.844727,
+     51.835781
+    ],
+    [
+     5.866694,
+     51.835781
+    ],
+    [
+     5.866694,
+     51.849353
+    ],
+    [
+     5.844727,
+     51.849353
+    ],
+    [
+     5.844727,
+     51.835781
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  5.844727,
+  51.835781,
+  5.866694,
+  51.849353
+ ],
+ "properties": {
+  "title": "Street-level images in Nijmegen, Gelderland, Netherlands",
+  "description": "The 30,793 Global Streetscapes images that the publisher assigned to Nijmegen (Netherlands, simplemaps city_id 1528136727): 30,793 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-10-13T13:20:07Z",
+  "end_datetime": "2022-11-23T13:56:03Z",
+  "table:row_count": 30793,
+  "streetscapes:city_id": 1528136727,
+  "streetscapes:city": "Nijmegen",
+  "streetscapes:country": "Netherlands",
+  "streetscapes:iso3": "NLD",
+  "streetscapes:admin_name": "Gelderland",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/nld-nijmegen.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nijmegen, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 13427784,
+   "file:checksum": "1220af591cbcd2b0bec4e321afd695c39ea27a79ce4d03b718867b9e144a08d16925",
+   "table:row_count": 30793,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/netherlands/nld-nijmegen/nld-nijmegen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nijmegen, Gelderland, Netherlands"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

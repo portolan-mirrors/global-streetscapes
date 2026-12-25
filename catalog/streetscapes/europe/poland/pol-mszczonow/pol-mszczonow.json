@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "pol-mszczonow",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     20.522461,
+     51.9732
+    ],
+    [
+     20.544401,
+     51.9732
+    ],
+    [
+     20.544401,
+     51.98488
+    ],
+    [
+     20.522461,
+     51.98488
+    ],
+    [
+     20.522461,
+     51.9732
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  20.522461,
+  51.9732,
+  20.544401,
+  51.98488
+ ],
+ "properties": {
+  "title": "Street-level images in Mszczonów, Mazowieckie, Poland",
+  "description": "The 2,112 Global Streetscapes images that the publisher assigned to Mszczonów (Poland, simplemaps city_id 1616040914): 2,063 from Mapillary and 49 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1970-01-01T00:00:00Z",
+  "end_datetime": "2024-01-24T14:40:00Z",
+  "table:row_count": 2112,
+  "streetscapes:city_id": 1616040914,
+  "streetscapes:city": "Mszczonów",
+  "streetscapes:country": "Poland",
+  "streetscapes:iso3": "POL",
+  "streetscapes:admin_name": "Mazowieckie",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/pol-mszczonow.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Mszczonów, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1029700,
+   "file:checksum": "122061a364d25ee3e226e89806b20fa1bdde9675e1e4e6d90ea492b3d6c50e490f08",
+   "table:row_count": 2112,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/poland/pol-mszczonow/pol-mszczonow.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Mszczonów, Mazowieckie, Poland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

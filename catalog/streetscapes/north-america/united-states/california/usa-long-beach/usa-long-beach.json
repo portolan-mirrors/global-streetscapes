@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-long-beach",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -118.168945,
+     33.797413
+    ],
+    [
+     -118.146978,
+     33.797413
+    ],
+    [
+     -118.146978,
+     33.815648
+    ],
+    [
+     -118.168945,
+     33.815648
+    ],
+    [
+     -118.168945,
+     33.797413
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -118.168945,
+  33.797413,
+  -118.146978,
+  33.815648
+ ],
+ "properties": {
+  "title": "Street-level images in Long Beach, California, United States",
+  "description": "The 49,630 Global Streetscapes images that the publisher assigned to Long Beach (United States, simplemaps city_id 1840020490): 48,188 from Mapillary and 1,442 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-01-25T15:15:00Z",
+  "end_datetime": "2021-08-27T01:33:00Z",
+  "table:row_count": 49630,
+  "streetscapes:city_id": 1840020490,
+  "streetscapes:city": "Long Beach",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "California",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-long-beach.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Long Beach, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 15880375,
+   "file:checksum": "1220298211bf44f684831666f7a916b64a47be8ae71c19ed947b80fc326d908c254a",
+   "table:row_count": 49630,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/california/usa-long-beach/usa-long-beach.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Long Beach, California, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

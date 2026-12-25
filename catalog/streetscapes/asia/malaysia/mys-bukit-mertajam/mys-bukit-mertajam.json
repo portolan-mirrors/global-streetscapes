@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mys-bukit-mertajam",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     100.458984,
+     5.353523
+    ],
+    [
+     100.480919,
+     5.353523
+    ],
+    [
+     100.480919,
+     5.375398
+    ],
+    [
+     100.458984,
+     5.375398
+    ],
+    [
+     100.458984,
+     5.353523
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  100.458984,
+  5.353523,
+  100.480919,
+  5.375398
+ ],
+ "properties": {
+  "title": "Street-level images in Bukit Mertajam, Pulau Pinang, Malaysia",
+  "description": "The 23,502 Global Streetscapes images that the publisher assigned to Bukit Mertajam (Malaysia, simplemaps city_id 1458619046): 17,568 from Mapillary and 5,934 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-01-12T03:52:41Z",
+  "end_datetime": "2022-12-14T09:43:39Z",
+  "table:row_count": 23502,
+  "streetscapes:city_id": 1458619046,
+  "streetscapes:city": "Bukit Mertajam",
+  "streetscapes:country": "Malaysia",
+  "streetscapes:iso3": "MYS",
+  "streetscapes:admin_name": "Pulau Pinang",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mys-bukit-mertajam.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bukit Mertajam, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 8986818,
+   "file:checksum": "1220ce4de42e154759a7ce7c07b93519861b205dbe15dbef0914f1aae9d8954a5a2a",
+   "table:row_count": 23502,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/malaysia/mys-bukit-mertajam/mys-bukit-mertajam.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bukit Mertajam, Pulau Pinang, Malaysia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

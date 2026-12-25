@@ -1,0 +1,109 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-oceania",
+ "title": "Oceania: Global Streetscapes cities",
+ "description": "The 227,813 Global Streetscapes images in Oceania, grouped by countries: 19 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/catalog.json",
+   "type": "application/json",
+   "title": "Oceania: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./australia/catalog.json",
+   "type": "application/json",
+   "title": "Australia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./fiji/catalog.json",
+   "type": "application/json",
+   "title": "Fiji: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./french-polynesia/catalog.json",
+   "type": "application/json",
+   "title": "French Polynesia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kiribati/catalog.json",
+   "type": "application/json",
+   "title": "Kiribati: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./new-caledonia/catalog.json",
+   "type": "application/json",
+   "title": "New Caledonia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./new-zealand/catalog.json",
+   "type": "application/json",
+   "title": "New Zealand: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./papua-new-guinea/catalog.json",
+   "type": "application/json",
+   "title": "Papua New Guinea: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./samoa/catalog.json",
+   "type": "application/json",
+   "title": "Samoa: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./solomon-islands/catalog.json",
+   "type": "application/json",
+   "title": "Solomon Islands: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./tonga/catalog.json",
+   "type": "application/json",
+   "title": "Tonga: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./vanuatu/catalog.json",
+   "type": "application/json",
+   "title": "Vanuatu: Global Streetscapes cities"
+  }
+ ]
+}

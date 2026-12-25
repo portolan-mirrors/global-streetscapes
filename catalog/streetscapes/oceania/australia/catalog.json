@@ -1,0 +1,91 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-oceania-australia",
+ "title": "Australia: Global Streetscapes cities",
+ "description": "The 191,094 Global Streetscapes images in Australia, grouped by cities: 8 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/australia/catalog.json",
+   "type": "application/json",
+   "title": "Australia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-bundaberg/aus-bundaberg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bundaberg, Queensland, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-canberra/aus-canberra.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Canberra, Australian Capital Territory, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-charleville/aus-charleville.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Charleville, Queensland, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-dubbo/aus-dubbo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dubbo, New South Wales, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-glen-innes/aus-glen-innes.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Glen Innes, New South Wales, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-melbourne/aus-melbourne.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Melbourne, Victoria, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-perth/aus-perth.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Perth, Western Australia, Australia"
+  },
+  {
+   "rel": "item",
+   "href": "./aus-sydney/aus-sydney.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sydney, New South Wales, Australia"
+  }
+ ]
+}

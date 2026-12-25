@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hun-devavanya",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     20.942452,
+     47.027543
+    ],
+    [
+     20.961823,
+     47.027543
+    ],
+    [
+     20.961823,
+     47.040036
+    ],
+    [
+     20.942452,
+     47.040036
+    ],
+    [
+     20.942452,
+     47.027543
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  20.942452,
+  47.027543,
+  20.961823,
+  47.040036
+ ],
+ "properties": {
+  "title": "Street-level images in Dévaványa, Békés, Hungary",
+  "description": "The 91 Global Streetscapes images that the publisher assigned to Dévaványa (Hungary, simplemaps city_id 1348309074): 91 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2020-05-26T12:16:28Z",
+  "end_datetime": "2020-05-26T12:21:09Z",
+  "table:row_count": 91,
+  "streetscapes:city_id": 1348309074,
+  "streetscapes:city": "Dévaványa",
+  "streetscapes:country": "Hungary",
+  "streetscapes:iso3": "HUN",
+  "streetscapes:admin_name": "Békés",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hun-devavanya.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Dévaványa, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 118034,
+   "file:checksum": "12204f0b888797c8acabeeb439374f30694f0016f0ec85db7c2f4661935c6405bec7",
+   "table:row_count": 91,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/hungary/hun-devavanya/hun-devavanya.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dévaványa, Békés, Hungary"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

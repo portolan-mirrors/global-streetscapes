@@ -1,0 +1,73 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america-brazil-santa-catarina",
+ "title": "Santa Catarina, Brazil: Global Streetscapes cities",
+ "description": "The 20,109 Global Streetscapes images in Santa Catarina, Brazil, grouped by cities: 5 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/santa-catarina/catalog.json",
+   "type": "application/json",
+   "title": "Santa Catarina, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-blumenau/bra-blumenau.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Blumenau, Santa Catarina, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-camboriu/bra-camboriu.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Camboriú, Santa Catarina, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-indaial/bra-indaial.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Indaial, Santa Catarina, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-navegantes/bra-navegantes.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Navegantes, Santa Catarina, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-rio-do-sul/bra-rio-do-sul.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rio do Sul, Santa Catarina, Brazil"
+  }
+ ]
+}

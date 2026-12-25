@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mys-kluang",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     103.31543,
+     2.021322
+    ],
+    [
+     103.337305,
+     2.021322
+    ],
+    [
+     103.337305,
+     2.042675
+    ],
+    [
+     103.31543,
+     2.042675
+    ],
+    [
+     103.31543,
+     2.021322
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  103.31543,
+  2.021322,
+  103.337305,
+  2.042675
+ ],
+ "properties": {
+  "title": "Street-level images in Kluang, Johor, Malaysia",
+  "description": "The 88 Global Streetscapes images that the publisher assigned to Kluang (Malaysia, simplemaps city_id 1458692921): 0 from Mapillary and 88 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-07-26T10:19:59Z",
+  "end_datetime": "2021-08-29T03:20:30Z",
+  "table:row_count": 88,
+  "streetscapes:city_id": 1458692921,
+  "streetscapes:city": "Kluang",
+  "streetscapes:country": "Malaysia",
+  "streetscapes:iso3": "MYS",
+  "streetscapes:admin_name": "Johor",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mys-kluang.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kluang, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 123926,
+   "file:checksum": "12200a52fb1cc2eba7e4f942194cf51c3074417a0a9b09bd985427cb29451e1b29c5",
+   "table:row_count": 88,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/malaysia/mys-kluang/mys-kluang.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kluang, Johor, Malaysia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

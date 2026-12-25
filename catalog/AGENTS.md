@@ -1,37 +1,30 @@
-# AGENTS.md — Example Catalog
+# Agent guide: Global Streetscapes catalog
 
-Guidance for AI agents and automated clients working with this catalog.
-
-**One rule survives every edit to this file.** Every claim here is either quoted
-from a source or measured from the data. If you cannot point at where a fact
-came from, it does not belong in this file. An agent acting on an invented join
-key or an invented column name produces a confident wrong answer, and nothing
-downstream catches it.
+Guidance for AI agents and automated clients. Every claim here is quoted from the publisher or measured from the data; a measured claim sits beside a query that returns the rows contradicting it.
 
 ## What this catalog holds
 
-TODO(setup): the collections, and what each one covers. Name the public root
-URL so a client that arrived here by another route can orient itself.
+One collection, [`streetscapes`](streetscapes/collection.json): the attribute tables of [Global Streetscapes](https://ual.sg/project/global-streetscapes/), by the Urban Analytics Lab of the National University of Singapore, joined into one row per street-level image and stored as one GeoParquet per city. The root is <https://data.source.coop/portolan-mirrors/global-streetscapes/catalog.json>.
+
+- One item per city (simplemaps `city_id`), grouped into subcatalogs by continent, country and, for large countries, admin area. Each item's `data` asset is `https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/<item-id>.parquet`.
+- [`streetscapes/items.parquet`](https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet) lists every item with its bbox and data href: use it to find a city's file without walking the tree.
+- [`streetscapes/streetscapes.pmtiles`](https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/streetscapes.pmtiles) draws the image points; it carries only a few columns.
+
+The images themselves are not in the catalog and no column links to one. Read the [collection agent guide](streetscapes/AGENTS.md) before you query: it has the join keys, the column naming rules and the quirks.
 
 ## How to read it
 
-TODO(setup): one worked query per format you publish, each one run against the
-published files before it was written down.
+Find a city's file in the item index, by the city name the publisher uses:
 
-## Join keys
+```sql
+INSTALL httpfs; LOAD httpfs;
+SELECT id, "streetscapes:city", "streetscapes:country", "table:row_count"
+FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet')
+WHERE "streetscapes:city" = 'Singapore';
+```
 
-TODO(setup): the columns that join collections to each other, and their types.
-State which side is unique. If no two collections join, say that instead.
+Then read `streetscapes/data/<id>.parquet`; the [collection agent guide](streetscapes/AGENTS.md) has the recipes.
 
-## Quirks that produce silently wrong answers
+## License
 
-TODO(setup): the traps. A projection that is not WGS84, so lengths come out in
-feet. A column whose name differs from the one the source documentation uses. A
-category field with inconsistent casing. A geometry column that GDAL names
-`geometry_bbox` where the query you copied says `bbox`. These are the entries
-that earn this file, so write them as you find them.
-
-## Structure
-
-Assets and structural links resolve relative to the object that carries them.
-Catalogs here carry no `self` link, so a client tracks its own location.
+CC BY-SA 4.0. The project page says: "The project is licenced according to CC BY-SA 4.0". Anything derived from these tables is CC BY-SA 4.0 as well. The images keep the terms of Mapillary and KartaView.

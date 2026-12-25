@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "hun-koszeg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     16.545437,
+     47.36862
+    ],
+    [
+     16.565307,
+     47.36862
+    ],
+    [
+     16.565307,
+     47.383474
+    ],
+    [
+     16.545437,
+     47.383474
+    ],
+    [
+     16.545437,
+     47.36862
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  16.545437,
+  47.36862,
+  16.565307,
+  47.383474
+ ],
+ "properties": {
+  "title": "Street-level images in Kőszeg, Vas, Hungary",
+  "description": "The 3,111 Global Streetscapes images that the publisher assigned to Kőszeg (Hungary, simplemaps city_id 1348854812): 769 from Mapillary and 2,342 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-08-15T09:34:30Z",
+  "end_datetime": "2022-04-09T16:14:44Z",
+  "table:row_count": 3111,
+  "streetscapes:city_id": 1348854812,
+  "streetscapes:city": "Kőszeg",
+  "streetscapes:country": "Hungary",
+  "streetscapes:iso3": "HUN",
+  "streetscapes:admin_name": "Vas",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/hun-koszeg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kőszeg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 762446,
+   "file:checksum": "12207e293188802e320cbea73fca519a5a74c10722af5d1f89c2d04a33cd2bcbe3e4",
+   "table:row_count": 3111,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/hungary/hun-koszeg/hun-koszeg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kőszeg, Vas, Hungary"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

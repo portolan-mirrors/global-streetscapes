@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "rus-saint-petersburg",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     30.300298,
+     59.94401
+    ],
+    [
+     30.322262,
+     59.94401
+    ],
+    [
+     30.322262,
+     59.955005
+    ],
+    [
+     30.300298,
+     59.955005
+    ],
+    [
+     30.300298,
+     59.94401
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  30.300298,
+  59.94401,
+  30.322262,
+  59.955005
+ ],
+ "properties": {
+  "title": "Street-level images in Saint Petersburg, Sankt-Peterburg, Russia",
+  "description": "The 7,063 Global Streetscapes images that the publisher assigned to Saint Petersburg (Russia, simplemaps city_id 1643616350): 5,107 from Mapillary and 1,956 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2009-08-17T16:30:06Z",
+  "end_datetime": "2022-08-03T17:20:18Z",
+  "table:row_count": 7063,
+  "streetscapes:city_id": 1643616350,
+  "streetscapes:city": "Saint Petersburg",
+  "streetscapes:country": "Russia",
+  "streetscapes:iso3": "RUS",
+  "streetscapes:admin_name": "Sankt-Peterburg",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/rus-saint-petersburg.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Saint Petersburg, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2971806,
+   "file:checksum": "1220c8baa70f28c26c8127bd03a7c74a4774237480205a9504c11f7bd2955ef0f855",
+   "table:row_count": 7063,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/russia/sankt-peterburg/rus-saint-petersburg/rus-saint-petersburg.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Saint Petersburg, Sankt-Peterburg, Russia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

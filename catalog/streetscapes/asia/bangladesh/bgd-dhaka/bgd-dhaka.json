@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bgd-dhaka",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     90.373535,
+     23.725017
+    ],
+    [
+     90.395502,
+     23.725017
+    ],
+    [
+     90.395502,
+     23.745126
+    ],
+    [
+     90.373535,
+     23.745126
+    ],
+    [
+     90.373535,
+     23.725017
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  90.373535,
+  23.725017,
+  90.395502,
+  23.745126
+ ],
+ "properties": {
+  "title": "Street-level images in Dhaka, Dhaka, Bangladesh",
+  "description": "The 20,305 Global Streetscapes images that the publisher assigned to Dhaka (Bangladesh, simplemaps city_id 1050529279): 20,165 from Mapillary and 140 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1970-01-01T00:00:00Z",
+  "end_datetime": "2022-05-06T05:40:38Z",
+  "table:row_count": 20305,
+  "streetscapes:city_id": 1050529279,
+  "streetscapes:city": "Dhaka",
+  "streetscapes:country": "Bangladesh",
+  "streetscapes:iso3": "BGD",
+  "streetscapes:admin_name": "Dhaka",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bgd-dhaka.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Dhaka, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 9073108,
+   "file:checksum": "122040852b302d32e0214c515d9ed8b2f32fa59d9cb779afaa62d9a454281130d948",
+   "table:row_count": 20305,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/bangladesh/bgd-dhaka/bgd-dhaka.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dhaka, Dhaka, Bangladesh"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

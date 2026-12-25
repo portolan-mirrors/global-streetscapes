@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-rockford",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -89.07217,
+     42.244889
+    ],
+    [
+     -89.055181,
+     42.244889
+    ],
+    [
+     -89.055181,
+     42.261045
+    ],
+    [
+     -89.07217,
+     42.261045
+    ],
+    [
+     -89.07217,
+     42.244889
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -89.07217,
+  42.244889,
+  -89.055181,
+  42.261045
+ ],
+ "properties": {
+  "title": "Street-level images in Rockford, Illinois, United States",
+  "description": "The 631 Global Streetscapes images that the publisher assigned to Rockford (United States, simplemaps city_id 1840009132): 631 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-06-10T16:06:20Z",
+  "end_datetime": "2018-07-13T13:20:30Z",
+  "table:row_count": 631,
+  "streetscapes:city_id": 1840009132,
+  "streetscapes:city": "Rockford",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Illinois",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-rockford.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Rockford, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 307189,
+   "file:checksum": "122000f19bd2d58e660893016157192d1b88ff9aeff7ddd48ebf0e6e483b3c657e38",
+   "table:row_count": 631,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/illinois/usa-rockford/usa-rockford.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rockford, Illinois, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "kwt-kuwait-city",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     47.966309,
+     29.363032
+    ],
+    [
+     47.988276,
+     29.363032
+    ],
+    [
+     47.988276,
+     29.382175
+    ],
+    [
+     47.966309,
+     29.382175
+    ],
+    [
+     47.966309,
+     29.363032
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  47.966309,
+  29.363032,
+  47.988276,
+  29.382175
+ ],
+ "properties": {
+  "title": "Street-level images in Kuwait City, Al ‘Āşimah, Kuwait",
+  "description": "The 63,761 Global Streetscapes images that the publisher assigned to Kuwait City (Kuwait, simplemaps city_id 1414102075): 63,761 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-12-15T12:52:22Z",
+  "end_datetime": "2022-11-04T10:36:50Z",
+  "table:row_count": 63761,
+  "streetscapes:city_id": 1414102075,
+  "streetscapes:city": "Kuwait City",
+  "streetscapes:country": "Kuwait",
+  "streetscapes:iso3": "KWT",
+  "streetscapes:admin_name": "Al ‘Āşimah",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/kwt-kuwait-city.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kuwait City, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 24366780,
+   "file:checksum": "12203e59e5c1f971aa9b9b9950a6035b68cbaee0887fd67b96851c8f746a122d0f55",
+   "table:row_count": 63761,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/kuwait/kwt-kuwait-city/kwt-kuwait-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kuwait City, Al ‘Āşimah, Kuwait"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

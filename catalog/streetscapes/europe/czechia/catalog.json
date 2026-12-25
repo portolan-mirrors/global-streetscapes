@@ -1,0 +1,73 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-czechia",
+ "title": "Czechia: Global Streetscapes cities",
+ "description": "The 60,298 Global Streetscapes images in Czechia, grouped by cities: 5 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/czechia/catalog.json",
+   "type": "application/json",
+   "title": "Czechia: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./cze-cesky-krumlov/cze-cesky-krumlov.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Český Krumlov, Jihočeský Kraj, Czechia"
+  },
+  {
+   "rel": "item",
+   "href": "./cze-lanskroun/cze-lanskroun.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Lanškroun, Pardubický Kraj, Czechia"
+  },
+  {
+   "rel": "item",
+   "href": "./cze-liberec/cze-liberec.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Liberec, Liberecký Kraj, Czechia"
+  },
+  {
+   "rel": "item",
+   "href": "./cze-novy-jicin/cze-novy-jicin.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nový Jičín, Moravskoslezský Kraj, Czechia"
+  },
+  {
+   "rel": "item",
+   "href": "./cze-prague/cze-prague.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Prague, Praha, Hlavní Město, Czechia"
+  }
+ ]
+}

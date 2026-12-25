@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "can-vancouver",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -123.112788,
+     49.239123
+    ],
+    [
+     -123.090822,
+     49.239123
+    ],
+    [
+     -123.090822,
+     49.253459
+    ],
+    [
+     -123.112788,
+     49.253459
+    ],
+    [
+     -123.112788,
+     49.239123
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -123.112788,
+  49.239123,
+  -123.090822,
+  49.253459
+ ],
+ "properties": {
+  "title": "Street-level images in Vancouver, British Columbia, Canada",
+  "description": "The 19,568 Global Streetscapes images that the publisher assigned to Vancouver (Canada, simplemaps city_id 1124825478): 881 from Mapillary and 18,687 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1970-01-01T06:34:21Z",
+  "end_datetime": "2020-08-24T22:45:53Z",
+  "table:row_count": 19568,
+  "streetscapes:city_id": 1124825478,
+  "streetscapes:city": "Vancouver",
+  "streetscapes:country": "Canada",
+  "streetscapes:iso3": "CAN",
+  "streetscapes:admin_name": "British Columbia",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/can-vancouver.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Vancouver, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 6301037,
+   "file:checksum": "122078f7adba68e7cd3dd67d96b4eeca73bb179c0903df9ff27e3fcfa2a68d0bda65",
+   "table:row_count": 19568,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/canada/can-vancouver/can-vancouver.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vancouver, British Columbia, Canada"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

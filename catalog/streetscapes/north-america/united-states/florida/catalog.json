@@ -1,0 +1,79 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-united-states-florida",
+ "title": "Florida, United States: Global Streetscapes cities",
+ "description": "The 48,909 Global Streetscapes images in Florida, United States, grouped by cities: 6 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/florida/catalog.json",
+   "type": "application/json",
+   "title": "Florida, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-brandon/usa-brandon.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Brandon, Florida, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-delray-beach/usa-delray-beach.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Delray Beach, Florida, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-orange-city/usa-orange-city.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Orange City, Florida, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-port-orange/usa-port-orange.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Port Orange, Florida, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-st-cloud/usa-st-cloud.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in St. Cloud, Florida, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-west-palm-beach/usa-west-palm-beach.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in West Palm Beach, Florida, United States"
+  }
+ ]
+}

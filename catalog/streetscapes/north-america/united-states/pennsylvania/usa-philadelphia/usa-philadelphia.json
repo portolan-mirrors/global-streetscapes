@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-philadelphia",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.146474,
+     39.99398
+    ],
+    [
+     -75.124522,
+     39.99398
+    ],
+    [
+     -75.124522,
+     40.000736
+    ],
+    [
+     -75.146474,
+     40.000736
+    ],
+    [
+     -75.146474,
+     39.99398
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -75.146474,
+  39.99398,
+  -75.124522,
+  40.000736
+ ],
+ "properties": {
+  "title": "Street-level images in Philadelphia, Pennsylvania, United States",
+  "description": "The 904 Global Streetscapes images that the publisher assigned to Philadelphia (United States, simplemaps city_id 1840000673): 904 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-08-28T19:10:07Z",
+  "end_datetime": "2020-01-13T21:22:33Z",
+  "table:row_count": 904,
+  "streetscapes:city_id": 1840000673,
+  "streetscapes:city": "Philadelphia",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Pennsylvania",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-philadelphia.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Philadelphia, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 478715,
+   "file:checksum": "1220f30ae76633efdbb802313a4ab0c14fb17085b8ef66e4c896f35aea917451b0c0",
+   "table:row_count": 904,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/pennsylvania/usa-philadelphia/usa-philadelphia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Philadelphia, Pennsylvania, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

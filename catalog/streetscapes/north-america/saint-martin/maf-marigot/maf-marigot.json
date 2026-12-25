@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "maf-marigot",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -63.093551,
+     18.062383
+    ],
+    [
+     -63.086013,
+     18.062383
+    ],
+    [
+     -63.086013,
+     18.06808
+    ],
+    [
+     -63.093551,
+     18.06808
+    ],
+    [
+     -63.093551,
+     18.062383
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -63.093551,
+  18.062383,
+  -63.086013,
+  18.06808
+ ],
+ "properties": {
+  "title": "Street-level images in Marigot, Saint Martin",
+  "description": "The 66 Global Streetscapes images that the publisher assigned to Marigot (Saint Martin, simplemaps city_id 1663133172): 3 from Mapillary and 63 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2019-01-30T01:02:31Z",
+  "end_datetime": "2019-02-08T15:38:43Z",
+  "table:row_count": 66,
+  "streetscapes:city_id": 1663133172,
+  "streetscapes:city": "Marigot",
+  "streetscapes:country": "Saint Martin",
+  "streetscapes:iso3": "MAF",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/maf-marigot.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Marigot, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 104359,
+   "file:checksum": "1220516c0bf269e5574a82aa1a8d45091b819b4978da5528f60441645c818812ea28",
+   "table:row_count": 66,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/saint-martin/maf-marigot/maf-marigot.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marigot, Saint Martin"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

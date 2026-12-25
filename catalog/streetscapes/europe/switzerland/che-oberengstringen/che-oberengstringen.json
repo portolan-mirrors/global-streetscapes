@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "che-oberengstringen",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     8.459473,
+     47.398356
+    ],
+    [
+     8.48144,
+     47.398356
+    ],
+    [
+     8.48144,
+     47.413202
+    ],
+    [
+     8.459473,
+     47.413202
+    ],
+    [
+     8.459473,
+     47.398356
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  8.459473,
+  47.398356,
+  8.48144,
+  47.413202
+ ],
+ "properties": {
+  "title": "Street-level images in Oberengstringen, Zürich, Switzerland",
+  "description": "The 5,702 Global Streetscapes images that the publisher assigned to Oberengstringen (Switzerland, simplemaps city_id 1756730955): 5,475 from Mapillary and 227 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-11-02T12:26:41Z",
+  "end_datetime": "2024-01-25T17:58:37Z",
+  "table:row_count": 5702,
+  "streetscapes:city_id": 1756730955,
+  "streetscapes:city": "Oberengstringen",
+  "streetscapes:country": "Switzerland",
+  "streetscapes:iso3": "CHE",
+  "streetscapes:admin_name": "Zürich",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/che-oberengstringen.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Oberengstringen, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2591329,
+   "file:checksum": "12209cab08b4e49e97d4c9d7b8a18e84841ba85f7affc79cf83e7862bf5640b6e86a",
+   "table:row_count": 5702,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/switzerland/che-oberengstringen/che-oberengstringen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Oberengstringen, Zürich, Switzerland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

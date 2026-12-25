@@ -1,0 +1,121 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america-brazil",
+ "title": "Brazil: Global Streetscapes cities",
+ "description": "The 711,840 Global Streetscapes images in Brazil, grouped by admin areas: 33 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/catalog.json",
+   "type": "application/json",
+   "title": "Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./bahia/catalog.json",
+   "type": "application/json",
+   "title": "Bahia, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ceara/catalog.json",
+   "type": "application/json",
+   "title": "Ceará, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./distrito-federal/catalog.json",
+   "type": "application/json",
+   "title": "Distrito Federal, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./goias/catalog.json",
+   "type": "application/json",
+   "title": "Goiás, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./mato-grosso/catalog.json",
+   "type": "application/json",
+   "title": "Mato Grosso, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./minas-gerais/catalog.json",
+   "type": "application/json",
+   "title": "Minas Gerais, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./parana/catalog.json",
+   "type": "application/json",
+   "title": "Paraná, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./para/catalog.json",
+   "type": "application/json",
+   "title": "Pará, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./pernambuco/catalog.json",
+   "type": "application/json",
+   "title": "Pernambuco, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./rio-grande-do-sul/catalog.json",
+   "type": "application/json",
+   "title": "Rio Grande do Sul, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./rio-de-janeiro/catalog.json",
+   "type": "application/json",
+   "title": "Rio de Janeiro, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./santa-catarina/catalog.json",
+   "type": "application/json",
+   "title": "Santa Catarina, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sao-paulo/catalog.json",
+   "type": "application/json",
+   "title": "São Paulo, Brazil: Global Streetscapes cities"
+  }
+ ]
+}

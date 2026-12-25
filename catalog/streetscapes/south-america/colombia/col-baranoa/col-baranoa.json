@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "col-baranoa",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -74.922279,
+     10.790146
+    ],
+    [
+     -74.904791,
+     10.790146
+    ],
+    [
+     -74.904791,
+     10.811719
+    ],
+    [
+     -74.922279,
+     10.811719
+    ],
+    [
+     -74.922279,
+     10.790146
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -74.922279,
+  10.790146,
+  -74.904791,
+  10.811719
+ ],
+ "properties": {
+  "title": "Street-level images in Baranoa, Atlántico, Colombia",
+  "description": "The 13,568 Global Streetscapes images that the publisher assigned to Baranoa (Colombia, simplemaps city_id 1170983977): 13,568 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-09-17T22:44:56Z",
+  "end_datetime": "2021-09-18T18:00:57Z",
+  "table:row_count": 13568,
+  "streetscapes:city_id": 1170983977,
+  "streetscapes:city": "Baranoa",
+  "streetscapes:country": "Colombia",
+  "streetscapes:iso3": "COL",
+  "streetscapes:admin_name": "Atlántico",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/col-baranoa.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Baranoa, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 5138839,
+   "file:checksum": "122022082902daf15365727701b745cb4e3d6028c8aa2bcb57df368cc9c573969ccd",
+   "table:row_count": 13568,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/colombia/col-baranoa/col-baranoa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Baranoa, Atlántico, Colombia"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

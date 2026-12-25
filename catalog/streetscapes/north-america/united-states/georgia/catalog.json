@@ -1,0 +1,61 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-north-america-united-states-georgia",
+ "title": "Georgia, United States: Global Streetscapes cities",
+ "description": "The 3,559 Global Streetscapes images in Georgia, United States, grouped by cities: 3 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/georgia/catalog.json",
+   "type": "application/json",
+   "title": "Georgia, United States: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-atlanta/usa-atlanta.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Atlanta, Georgia, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-gainesville/usa-gainesville.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Gainesville, Georgia, United States"
+  },
+  {
+   "rel": "item",
+   "href": "./usa-south-fulton/usa-south-fulton.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in South Fulton, Georgia, United States"
+  }
+ ]
+}

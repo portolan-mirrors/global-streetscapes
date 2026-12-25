@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "lie-vaduz",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     9.514289,
+     47.129962
+    ],
+    [
+     9.535548,
+     47.129962
+    ],
+    [
+     9.535548,
+     47.144897
+    ],
+    [
+     9.514289,
+     47.144897
+    ],
+    [
+     9.514289,
+     47.129962
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  9.514289,
+  47.129962,
+  9.535548,
+  47.144897
+ ],
+ "properties": {
+  "title": "Street-level images in Vaduz, Vaduz, Liechtenstein",
+  "description": "The 2,103 Global Streetscapes images that the publisher assigned to Vaduz (Liechtenstein, simplemaps city_id 1438317747): 1,772 from Mapillary and 331 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-02-23T12:32:06Z",
+  "end_datetime": "2022-11-26T13:05:41Z",
+  "table:row_count": 2103,
+  "streetscapes:city_id": 1438317747,
+  "streetscapes:city": "Vaduz",
+  "streetscapes:country": "Liechtenstein",
+  "streetscapes:iso3": "LIE",
+  "streetscapes:admin_name": "Vaduz",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/lie-vaduz.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Vaduz, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1014679,
+   "file:checksum": "1220594ea18a6fe0fae7b1e3ae853209412679cbae1dcff8b2e55c0a9e55ac69750f",
+   "table:row_count": 2103,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/liechtenstein/lie-vaduz/lie-vaduz.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vaduz, Vaduz, Liechtenstein"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "tha-chiang-mai",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     98.964844,
+     18.771118
+    ],
+    [
+     98.986816,
+     18.771118
+    ],
+    [
+     98.986816,
+     18.791918
+    ],
+    [
+     98.964844,
+     18.791918
+    ],
+    [
+     98.964844,
+     18.771118
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  98.964844,
+  18.771118,
+  98.986816,
+  18.791918
+ ],
+ "properties": {
+  "title": "Street-level images in Chiang Mai, Chiang Mai, Thailand",
+  "description": "The 89,080 Global Streetscapes images that the publisher assigned to Chiang Mai (Thailand, simplemaps city_id 1764662886): 88,590 from Mapillary and 490 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "1970-01-01T01:00:00Z",
+  "end_datetime": "2024-01-16T04:58:36Z",
+  "table:row_count": 89080,
+  "streetscapes:city_id": 1764662886,
+  "streetscapes:city": "Chiang Mai",
+  "streetscapes:country": "Thailand",
+  "streetscapes:iso3": "THA",
+  "streetscapes:admin_name": "Chiang Mai",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/tha-chiang-mai.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Chiang Mai, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 39503511,
+   "file:checksum": "1220e626a4b7cb5e8e8bde767cbf5959ee1b06e27b20855091d5cf744c46d69e96e1",
+   "table:row_count": 89080,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/thailand/tha-chiang-mai/tha-chiang-mai.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chiang Mai, Chiang Mai, Thailand"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

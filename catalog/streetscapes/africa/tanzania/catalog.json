@@ -1,0 +1,55 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-africa-tanzania",
+ "title": "Tanzania: Global Streetscapes cities",
+ "description": "The 56,264 Global Streetscapes images in Tanzania, grouped by cities: 2 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/tanzania/catalog.json",
+   "type": "application/json",
+   "title": "Tanzania: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./tza-dar-es-salaam/tza-dar-es-salaam.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dar es Salaam, Dar es Salaam, Tanzania"
+  },
+  {
+   "rel": "item",
+   "href": "./tza-dodoma/tza-dodoma.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Dodoma, Dodoma, Tanzania"
+  }
+ ]
+}

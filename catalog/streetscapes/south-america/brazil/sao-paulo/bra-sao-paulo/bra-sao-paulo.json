@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-sao-paulo",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -46.647949,
+     -23.563987
+    ],
+    [
+     -46.625977,
+     -23.563987
+    ],
+    [
+     -46.625977,
+     -23.543845
+    ],
+    [
+     -46.647949,
+     -23.543845
+    ],
+    [
+     -46.647949,
+     -23.563987
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -46.647949,
+  -23.563987,
+  -46.625977,
+  -23.543845
+ ],
+ "properties": {
+  "title": "Street-level images in São Paulo, São Paulo, Brazil",
+  "description": "The 275,854 Global Streetscapes images that the publisher assigned to São Paulo (Brazil, simplemaps city_id 1076532519): 197,964 from Mapillary and 77,890 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2012-02-16T00:10:05Z",
+  "end_datetime": "2023-11-06T19:10:33Z",
+  "table:row_count": 275854,
+  "streetscapes:city_id": 1076532519,
+  "streetscapes:city": "São Paulo",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "São Paulo",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-sao-paulo.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in São Paulo, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 109514560,
+   "file:checksum": "1220ee96b6bc6446d68b2a44c505a32bb40eac88c89977a33fac9774dde2e5b40838",
+   "table:row_count": 275854,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/sao-paulo/bra-sao-paulo/bra-sao-paulo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in São Paulo, São Paulo, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

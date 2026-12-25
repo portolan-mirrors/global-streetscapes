@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "wsm-apia",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -171.844127,
+     -13.834668
+    ],
+    [
+     -171.843461,
+     -13.834668
+    ],
+    [
+     -171.843461,
+     -13.833757
+    ],
+    [
+     -171.844127,
+     -13.833757
+    ],
+    [
+     -171.844127,
+     -13.834668
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -171.844127,
+  -13.834668,
+  -171.843461,
+  -13.833757
+ ],
+ "properties": {
+  "title": "Street-level images in Apia, Tuamasaga, Samoa",
+  "description": "The 83 Global Streetscapes images that the publisher assigned to Apia (Samoa, simplemaps city_id 1882489296): 83 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-10-17T08:24:48Z",
+  "end_datetime": "2019-11-13T22:46:09Z",
+  "table:row_count": 83,
+  "streetscapes:city_id": 1882489296,
+  "streetscapes:city": "Apia",
+  "streetscapes:country": "Samoa",
+  "streetscapes:iso3": "WSM",
+  "streetscapes:admin_name": "Tuamasaga",
+  "streetscapes:continent": "Oceania",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/wsm-apia.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Apia, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 111055,
+   "file:checksum": "12202b54f06968a88153c5ea6abb60a90e54811929328b23ed758e2a5cac3a4bc1b9",
+   "table:row_count": 83,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/samoa/wsm-apia/wsm-apia.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Apia, Tuamasaga, Samoa"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "cub-havana",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -82.375488,
+     23.120159
+    ],
+    [
+     -82.353521,
+     23.120159
+    ],
+    [
+     -82.353521,
+     23.14036
+    ],
+    [
+     -82.375488,
+     23.14036
+    ],
+    [
+     -82.375488,
+     23.120159
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -82.375488,
+  23.120159,
+  -82.353521,
+  23.14036
+ ],
+ "properties": {
+  "title": "Street-level images in Havana, La Habana, Cuba",
+  "description": "The 37,543 Global Streetscapes images that the publisher assigned to Havana (Cuba, simplemaps city_id 1192752771): 37,190 from Mapillary and 353 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2004-10-18T12:00:00Z",
+  "end_datetime": "2022-09-13T13:34:07Z",
+  "table:row_count": 37543,
+  "streetscapes:city_id": 1192752771,
+  "streetscapes:city": "Havana",
+  "streetscapes:country": "Cuba",
+  "streetscapes:iso3": "CUB",
+  "streetscapes:admin_name": "La Habana",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/cub-havana.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Havana, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 14572262,
+   "file:checksum": "1220489db664f1e23e4c3d43aa26aebd495e8ea4e1608559dff499977ed833de6936",
+   "table:row_count": 37543,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/cuba/cub-havana/cub-havana.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Havana, La Habana, Cuba"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

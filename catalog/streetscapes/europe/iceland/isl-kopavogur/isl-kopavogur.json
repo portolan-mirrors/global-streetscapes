@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "isl-kopavogur",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -21.906738,
+     64.110609
+    ],
+    [
+     -21.884771,
+     64.110609
+    ],
+    [
+     -21.884771,
+     64.120195
+    ],
+    [
+     -21.906738,
+     64.120195
+    ],
+    [
+     -21.906738,
+     64.110609
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -21.906738,
+  64.110609,
+  -21.884771,
+  64.120195
+ ],
+ "properties": {
+  "title": "Street-level images in Kópavogur, Iceland",
+  "description": "The 5,978 Global Streetscapes images that the publisher assigned to Kópavogur (Iceland, simplemaps city_id 1352411842): 4,920 from Mapillary and 1,058 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-09-23T16:35:27Z",
+  "end_datetime": "2022-07-20T10:19:57Z",
+  "table:row_count": 5978,
+  "streetscapes:city_id": 1352411842,
+  "streetscapes:city": "Kópavogur",
+  "streetscapes:country": "Iceland",
+  "streetscapes:iso3": "ISL",
+  "streetscapes:admin_name": null,
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/isl-kopavogur.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kópavogur, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 2710473,
+   "file:checksum": "1220e0270278d6d484e88c966b0b470689e8a305971f63ee49e0f0612845c6539d4c",
+   "table:row_count": 5978,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/iceland/isl-kopavogur/isl-kopavogur.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kópavogur, Iceland"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "gbr-london",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -0.131836,
+     51.495068
+    ],
+    [
+     -0.109865,
+     51.495068
+    ],
+    [
+     -0.109865,
+     51.508742
+    ],
+    [
+     -0.131836,
+     51.508742
+    ],
+    [
+     -0.131836,
+     51.495068
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -0.131836,
+  51.495068,
+  -0.109865,
+  51.508742
+ ],
+ "properties": {
+  "title": "Street-level images in London, London, City of, United Kingdom",
+  "description": "The 41,837 Global Streetscapes images that the publisher assigned to London (United Kingdom, simplemaps city_id 1826645935): 38,787 from Mapillary and 3,050 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2004-10-14T09:20:43Z",
+  "end_datetime": "2022-09-12T21:06:37Z",
+  "table:row_count": 41837,
+  "streetscapes:city_id": 1826645935,
+  "streetscapes:city": "London",
+  "streetscapes:country": "United Kingdom",
+  "streetscapes:iso3": "GBR",
+  "streetscapes:admin_name": "London, City of",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/gbr-london.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in London, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 17167035,
+   "file:checksum": "1220417cc06d41eae5d990f57f6e2ca3916a47e86ade9f6efcab033a146ccc26e1a1",
+   "table:row_count": 41837,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/united-kingdom/gbr-london/gbr-london.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in London, London, City of, United Kingdom"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "ind-new-delhi",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     77.190042,
+     28.613469
+    ],
+    [
+     77.211909,
+     28.613469
+    ],
+    [
+     77.211909,
+     28.63274
+    ],
+    [
+     77.190042,
+     28.63274
+    ],
+    [
+     77.190042,
+     28.613469
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  77.190042,
+  28.613469,
+  77.211909,
+  28.63274
+ ],
+ "properties": {
+  "title": "Street-level images in New Delhi, Delhi, India",
+  "description": "The 1,371 Global Streetscapes images that the publisher assigned to New Delhi (India, simplemaps city_id 1356215164): 461 from Mapillary and 910 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-09-06T11:06:12Z",
+  "end_datetime": "2021-12-23T04:49:01Z",
+  "table:row_count": 1371,
+  "streetscapes:city_id": 1356215164,
+  "streetscapes:city": "New Delhi",
+  "streetscapes:country": "India",
+  "streetscapes:iso3": "IND",
+  "streetscapes:admin_name": "Delhi",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/ind-new-delhi.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in New Delhi, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 745659,
+   "file:checksum": "1220ce39adc8f550cbd7432e575339f4440e0bd3cd4f3c275edb96e95f64b5ef1f3a",
+   "table:row_count": 1371,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/india/ind-new-delhi/ind-new-delhi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in New Delhi, Delhi, India"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

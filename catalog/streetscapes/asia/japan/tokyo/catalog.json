@@ -1,0 +1,109 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-japan-tokyo",
+ "title": "Tōkyō, Japan: Global Streetscapes cities",
+ "description": "The 338,280 Global Streetscapes images in Tōkyō, Japan, grouped by cities: 11 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/tokyo/catalog.json",
+   "type": "application/json",
+   "title": "Tōkyō, Japan: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-adachi/jpn-adachi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Adachi, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-akiruno/jpn-akiruno.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Akiruno, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-chuo-ku/jpn-chuo-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chūō-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-koganei/jpn-koganei.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Koganei, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-koto-ku/jpn-koto-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kōtō-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-nakano/jpn-nakano.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nakano, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-ota-ku/jpn-ota-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ōta-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-shinagawa-ku/jpn-shinagawa-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Shinagawa-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-shinjuku/jpn-shinjuku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Shinjuku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-suginami-ku/jpn-suginami-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Suginami-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "item",
+   "href": "./jpn-tokyo/jpn-tokyo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tokyo, Tōkyō, Japan"
+  }
+ ]
+}

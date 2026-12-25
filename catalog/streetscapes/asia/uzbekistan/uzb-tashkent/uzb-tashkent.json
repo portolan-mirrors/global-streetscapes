@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "uzb-tashkent",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     69.257818,
+     41.294366
+    ],
+    [
+     69.27978,
+     41.294366
+    ],
+    [
+     69.27978,
+     41.31082
+    ],
+    [
+     69.257818,
+     41.31082
+    ],
+    [
+     69.257818,
+     41.294366
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  69.257818,
+  41.294366,
+  69.27978,
+  41.31082
+ ],
+ "properties": {
+  "title": "Street-level images in Tashkent, Toshkent, Uzbekistan",
+  "description": "The 1,240 Global Streetscapes images that the publisher assigned to Tashkent (Uzbekistan, simplemaps city_id 1860331871): 1,240 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-11-11T14:22:20Z",
+  "end_datetime": "2022-06-03T01:13:36Z",
+  "table:row_count": 1240,
+  "streetscapes:city_id": 1860331871,
+  "streetscapes:city": "Tashkent",
+  "streetscapes:country": "Uzbekistan",
+  "streetscapes:iso3": "UZB",
+  "streetscapes:admin_name": "Toshkent",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/uzb-tashkent.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Tashkent, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 614265,
+   "file:checksum": "1220ac0e04eb5fe5c592388ebf8bdfbaf77ffdecab398bc4da43fc3732ada9d2c88b",
+   "table:row_count": 1240,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/uzbekistan/uzb-tashkent/uzb-tashkent.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tashkent, Toshkent, Uzbekistan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

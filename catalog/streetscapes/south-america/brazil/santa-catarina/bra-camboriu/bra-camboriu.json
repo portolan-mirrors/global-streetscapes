@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-camboriu",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -48.652074,
+     -27.02407
+    ],
+    [
+     -48.64848,
+     -27.02407
+    ],
+    [
+     -48.64848,
+     -27.019998
+    ],
+    [
+     -48.652074,
+     -27.019998
+    ],
+    [
+     -48.652074,
+     -27.02407
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -48.652074,
+  -27.02407,
+  -48.64848,
+  -27.019998
+ ],
+ "properties": {
+  "title": "Street-level images in Camboriú, Santa Catarina, Brazil",
+  "description": "The 850 Global Streetscapes images that the publisher assigned to Camboriú (Brazil, simplemaps city_id 1076088300): 850 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2021-06-19T17:48:49Z",
+  "end_datetime": "2021-06-19T17:51:23Z",
+  "table:row_count": 850,
+  "streetscapes:city_id": 1076088300,
+  "streetscapes:city": "Camboriú",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Santa Catarina",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-camboriu.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Camboriú, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 416221,
+   "file:checksum": "12200153c62d2e3192f28e7dbdf62f8010e4bbc0a67f5046850ff985dbb1628d1af0",
+   "table:row_count": 850,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/santa-catarina/bra-camboriu/bra-camboriu.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Camboriú, Santa Catarina, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

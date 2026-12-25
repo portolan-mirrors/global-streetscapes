@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "fji-suva",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     178.422137,
+     -18.145831
+    ],
+    [
+     178.439931,
+     -18.145831
+    ],
+    [
+     178.439931,
+     -18.124971
+    ],
+    [
+     178.422137,
+     -18.124971
+    ],
+    [
+     178.422137,
+     -18.145831
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  178.422137,
+  -18.145831,
+  178.439931,
+  -18.124971
+ ],
+ "properties": {
+  "title": "Street-level images in Suva, Rewa, Fiji",
+  "description": "The 3,436 Global Streetscapes images that the publisher assigned to Suva (Fiji, simplemaps city_id 1242615095): 3,436 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2016-01-02T19:38:16Z",
+  "end_datetime": "2022-12-02T05:53:39Z",
+  "table:row_count": 3436,
+  "streetscapes:city_id": 1242615095,
+  "streetscapes:city": "Suva",
+  "streetscapes:country": "Fiji",
+  "streetscapes:iso3": "FJI",
+  "streetscapes:admin_name": "Rewa",
+  "streetscapes:continent": "Oceania",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/fji-suva.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Suva, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1588418,
+   "file:checksum": "1220fe9fbb3d3a0372a0b16c406b78b0fdf81dcd90b4ac22684521f930ea640efc91",
+   "table:row_count": 3436,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/oceania/fiji/fji-suva/fji-suva.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Suva, Rewa, Fiji"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

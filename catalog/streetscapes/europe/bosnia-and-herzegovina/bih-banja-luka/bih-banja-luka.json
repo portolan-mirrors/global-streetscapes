@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bih-banja-luka",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     17.182623,
+     44.76234
+    ],
+    [
+     17.204584,
+     44.76234
+    ],
+    [
+     17.204584,
+     44.777932
+    ],
+    [
+     17.182623,
+     44.777932
+    ],
+    [
+     17.182623,
+     44.76234
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  17.182623,
+  44.76234,
+  17.204584,
+  44.777932
+ ],
+ "properties": {
+  "title": "Street-level images in Banja Luka, Srpska, Republika, Bosnia And Herzegovina",
+  "description": "The 2,637 Global Streetscapes images that the publisher assigned to Banja Luka (Bosnia And Herzegovina, simplemaps city_id 1070859064): 2,531 from Mapillary and 106 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-02-04T13:10:52Z",
+  "end_datetime": "2023-01-15T10:05:04Z",
+  "table:row_count": 2637,
+  "streetscapes:city_id": 1070859064,
+  "streetscapes:city": "Banja Luka",
+  "streetscapes:country": "Bosnia And Herzegovina",
+  "streetscapes:iso3": "BIH",
+  "streetscapes:admin_name": "Srpska, Republika",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/bih-banja-luka.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Banja Luka, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 1338470,
+   "file:checksum": "1220a2bf6883a81992703d6d14c3d5b20792e7e615eece76a77995d240a0cb4a25be",
+   "table:row_count": 2637,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/bosnia-and-herzegovina/bih-banja-luka/bih-banja-luka.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Banja Luka, Srpska, Republika, Bosnia And Herzegovina"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

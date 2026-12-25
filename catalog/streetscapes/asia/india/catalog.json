@@ -1,0 +1,139 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-asia-india",
+ "title": "India: Global Streetscapes cities",
+ "description": "The 23,356 Global Streetscapes images in India, grouped by cities: 16 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/india/catalog.json",
+   "type": "application/json",
+   "title": "India: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-bandlaguda/ind-bandlaguda.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bandlagūda, Telangana, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-bhimunipatnam/ind-bhimunipatnam.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bhīmunipatnam, Andhra Pradesh, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-chandigarh/ind-chandigarh.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chandīgarh, Chandīgarh, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-chennai/ind-chennai.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chennai, Tamil Nādu, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-chicacole/ind-chicacole.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Chicacole, Andhra Pradesh, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-hebbur/ind-hebbur.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Hebbūr, Karnātaka, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-kompalle/ind-kompalle.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kompalle, Telangana, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-marmagao/ind-marmagao.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Marmagao, Goa, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-new-delhi/ind-new-delhi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in New Delhi, Delhi, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-poranki/ind-poranki.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Poranki, Andhra Pradesh, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-salem/ind-salem.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Salem, Tamil Nādu, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-shimla/ind-shimla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Shimla, Himāchal Pradesh, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-sirsilla/ind-sirsilla.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sirsilla, Telangana, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-thane/ind-thane.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Thāne, Mahārāshtra, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-tumkur/ind-tumkur.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Tumkūr, Karnātaka, India"
+  },
+  {
+   "rel": "item",
+   "href": "./ind-vizianagaram/ind-vizianagaram.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Vizianagaram, Andhra Pradesh, India"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-netherlands",
+ "title": "Netherlands: Global Streetscapes cities",
+ "description": "The 87,626 Global Streetscapes images in Netherlands, grouped by cities: 8 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/netherlands/catalog.json",
+   "type": "application/json",
+   "title": "Netherlands: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-amsterdam/nld-amsterdam.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Amsterdam, Noord-Holland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-bergen-op-zoom/nld-bergen-op-zoom.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bergen op Zoom, Noord-Brabant, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-doetinchem/nld-doetinchem.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Doetinchem, Gelderland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-duiven/nld-duiven.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Duiven, Gelderland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-nijmegen/nld-nijmegen.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nijmegen, Gelderland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-sliedrecht/nld-sliedrecht.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Sliedrecht, Zuid-Holland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-the-hague/nld-the-hague.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in The Hague, Zuid-Holland, Netherlands"
+  },
+  {
+   "rel": "item",
+   "href": "./nld-zevenaar/nld-zevenaar.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Zevenaar, Gelderland, Netherlands"
+  }
+ ]
+}

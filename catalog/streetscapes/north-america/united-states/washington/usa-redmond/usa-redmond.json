@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-redmond",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -122.124023,
+     47.665423
+    ],
+    [
+     -122.102056,
+     47.665423
+    ],
+    [
+     -122.102056,
+     47.680183
+    ],
+    [
+     -122.124023,
+     47.680183
+    ],
+    [
+     -122.124023,
+     47.665423
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -122.124023,
+  47.665423,
+  -122.102056,
+  47.680183
+ ],
+ "properties": {
+  "title": "Street-level images in Redmond, Washington, United States",
+  "description": "The 61,162 Global Streetscapes images that the publisher assigned to Redmond (United States, simplemaps city_id 1840019835): 59,596 from Mapillary and 1,566 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-05-13T21:03:18Z",
+  "end_datetime": "2022-07-24T17:58:52Z",
+  "table:row_count": 61162,
+  "streetscapes:city_id": 1840019835,
+  "streetscapes:city": "Redmond",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Washington",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-redmond.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Redmond, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 25499717,
+   "file:checksum": "122038ad1576ff89b8bb50bc84bab19ceefe231cffa6d1a9f299b007bb768412b86d",
+   "table:row_count": 61162,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/washington/usa-redmond/usa-redmond.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Redmond, Washington, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

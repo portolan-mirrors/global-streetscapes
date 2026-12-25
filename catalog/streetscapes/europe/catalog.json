@@ -1,0 +1,343 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe",
+ "title": "Europe: Global Streetscapes cities",
+ "description": "The 3,475,359 Global Streetscapes images in Europe, grouped by countries: 210 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/catalog.json",
+   "type": "application/json",
+   "title": "Europe: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./albania/catalog.json",
+   "type": "application/json",
+   "title": "Albania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./andorra/catalog.json",
+   "type": "application/json",
+   "title": "Andorra: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./austria/catalog.json",
+   "type": "application/json",
+   "title": "Austria: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./belarus/catalog.json",
+   "type": "application/json",
+   "title": "Belarus: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./belgium/catalog.json",
+   "type": "application/json",
+   "title": "Belgium: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bosnia-and-herzegovina/catalog.json",
+   "type": "application/json",
+   "title": "Bosnia And Herzegovina: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./bulgaria/catalog.json",
+   "type": "application/json",
+   "title": "Bulgaria: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./croatia/catalog.json",
+   "type": "application/json",
+   "title": "Croatia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./czechia/catalog.json",
+   "type": "application/json",
+   "title": "Czechia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./denmark/catalog.json",
+   "type": "application/json",
+   "title": "Denmark: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./estonia/catalog.json",
+   "type": "application/json",
+   "title": "Estonia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./faroe-islands/catalog.json",
+   "type": "application/json",
+   "title": "Faroe Islands: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./finland/catalog.json",
+   "type": "application/json",
+   "title": "Finland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./france/catalog.json",
+   "type": "application/json",
+   "title": "France: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./french-guiana/catalog.json",
+   "type": "application/json",
+   "title": "French Guiana: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./germany/catalog.json",
+   "type": "application/json",
+   "title": "Germany: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./greece/catalog.json",
+   "type": "application/json",
+   "title": "Greece: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./hungary/catalog.json",
+   "type": "application/json",
+   "title": "Hungary: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./iceland/catalog.json",
+   "type": "application/json",
+   "title": "Iceland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./ireland/catalog.json",
+   "type": "application/json",
+   "title": "Ireland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./isle-of-man/catalog.json",
+   "type": "application/json",
+   "title": "Isle Of Man: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./italy/catalog.json",
+   "type": "application/json",
+   "title": "Italy: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./jersey/catalog.json",
+   "type": "application/json",
+   "title": "Jersey: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./kosovo/catalog.json",
+   "type": "application/json",
+   "title": "Kosovo: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./latvia/catalog.json",
+   "type": "application/json",
+   "title": "Latvia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./liechtenstein/catalog.json",
+   "type": "application/json",
+   "title": "Liechtenstein: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./lithuania/catalog.json",
+   "type": "application/json",
+   "title": "Lithuania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./luxembourg/catalog.json",
+   "type": "application/json",
+   "title": "Luxembourg: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./macedonia/catalog.json",
+   "type": "application/json",
+   "title": "Macedonia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./malta/catalog.json",
+   "type": "application/json",
+   "title": "Malta: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./moldova/catalog.json",
+   "type": "application/json",
+   "title": "Moldova: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./monaco/catalog.json",
+   "type": "application/json",
+   "title": "Monaco: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./montenegro/catalog.json",
+   "type": "application/json",
+   "title": "Montenegro: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./netherlands/catalog.json",
+   "type": "application/json",
+   "title": "Netherlands: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./norway/catalog.json",
+   "type": "application/json",
+   "title": "Norway: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./poland/catalog.json",
+   "type": "application/json",
+   "title": "Poland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./portugal/catalog.json",
+   "type": "application/json",
+   "title": "Portugal: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./reunion/catalog.json",
+   "type": "application/json",
+   "title": "Reunion: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./romania/catalog.json",
+   "type": "application/json",
+   "title": "Romania: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./russia/catalog.json",
+   "type": "application/json",
+   "title": "Russia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./san-marino/catalog.json",
+   "type": "application/json",
+   "title": "San Marino: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./serbia/catalog.json",
+   "type": "application/json",
+   "title": "Serbia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./slovakia/catalog.json",
+   "type": "application/json",
+   "title": "Slovakia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./slovenia/catalog.json",
+   "type": "application/json",
+   "title": "Slovenia: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./spain/catalog.json",
+   "type": "application/json",
+   "title": "Spain: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./svalbard/catalog.json",
+   "type": "application/json",
+   "title": "Svalbard: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./sweden/catalog.json",
+   "type": "application/json",
+   "title": "Sweden: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./switzerland/catalog.json",
+   "type": "application/json",
+   "title": "Switzerland: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./united-kingdom/catalog.json",
+   "type": "application/json",
+   "title": "United Kingdom: Global Streetscapes cities"
+  },
+  {
+   "rel": "child",
+   "href": "./vatican-city/catalog.json",
+   "type": "application/json",
+   "title": "Vatican City: Global Streetscapes cities"
+  }
+ ]
+}

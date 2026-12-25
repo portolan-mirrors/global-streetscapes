@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "mex-san-cristobal",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -92.654668,
+     16.7204
+    ],
+    [
+     -92.636724,
+     16.7204
+    ],
+    [
+     -92.636724,
+     16.736712
+    ],
+    [
+     -92.654668,
+     16.736712
+    ],
+    [
+     -92.654668,
+     16.7204
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -92.654668,
+  16.7204,
+  -92.636724,
+  16.736712
+ ],
+ "properties": {
+  "title": "Street-level images in San Cristóbal, Chiapas, Mexico",
+  "description": "The 1,051 Global Streetscapes images that the publisher assigned to San Cristóbal (Mexico, simplemaps city_id 1484451215): 1,051 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2017-09-29T01:06:40Z",
+  "end_datetime": "2019-04-20T18:12:59Z",
+  "table:row_count": 1051,
+  "streetscapes:city_id": 1484451215,
+  "streetscapes:city": "San Cristóbal",
+  "streetscapes:country": "Mexico",
+  "streetscapes:iso3": "MEX",
+  "streetscapes:admin_name": "Chiapas",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/mex-san-cristobal.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in San Cristóbal, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 554312,
+   "file:checksum": "12200f6462e9d54ebced9c7dfcd129b0aaffc477bd0ba45e26f95e4f716ab2cba549",
+   "table:row_count": 1051,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/mexico/mex-san-cristobal/mex-san-cristobal.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in San Cristóbal, Chiapas, Mexico"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

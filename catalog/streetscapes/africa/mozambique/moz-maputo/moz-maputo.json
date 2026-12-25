@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "moz-maputo",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     32.563503,
+     -25.918521
+    ],
+    [
+     32.565708,
+     -25.918521
+    ],
+    [
+     32.565708,
+     -25.898796
+    ],
+    [
+     32.563503,
+     -25.898796
+    ],
+    [
+     32.563503,
+     -25.918521
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  32.563503,
+  -25.918521,
+  32.565708,
+  -25.898796
+ ],
+ "properties": {
+  "title": "Street-level images in Maputo, Maputo, Mozambique",
+  "description": "The 1,168 Global Streetscapes images that the publisher assigned to Maputo (Mozambique, simplemaps city_id 1508074843): 1,168 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-05-17T11:44:11Z",
+  "end_datetime": "2022-02-22T04:40:10Z",
+  "table:row_count": 1168,
+  "streetscapes:city_id": 1508074843,
+  "streetscapes:city": "Maputo",
+  "streetscapes:country": "Mozambique",
+  "streetscapes:iso3": "MOZ",
+  "streetscapes:admin_name": "Maputo",
+  "streetscapes:continent": "Africa",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/moz-maputo.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Maputo, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 603211,
+   "file:checksum": "12209051d220125688808e586971249b5090ac5fad55b0a8670a3200a69c8bf9da75",
+   "table:row_count": 1168,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/mozambique/moz-maputo/moz-maputo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Maputo, Maputo, Mozambique"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

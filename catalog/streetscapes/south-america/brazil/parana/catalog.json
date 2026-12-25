@@ -1,0 +1,55 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-south-america-brazil-parana",
+ "title": "Paraná, Brazil: Global Streetscapes cities",
+ "description": "The 1,907 Global Streetscapes images in Paraná, Brazil, grouped by cities: 2 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/parana/catalog.json",
+   "type": "application/json",
+   "title": "Paraná, Brazil: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-almirante-tamandare/bra-almirante-tamandare.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Almirante Tamandaré, Paraná, Brazil"
+  },
+  {
+   "rel": "item",
+   "href": "./bra-campina-grande-do-sul/bra-campina-grande-do-sul.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Campina Grande do Sul, Paraná, Brazil"
+  }
+ ]
+}

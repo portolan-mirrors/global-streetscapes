@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "usa-atlanta",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -84.437791,
+     33.760918
+    ],
+    [
+     -84.418951,
+     33.760918
+    ],
+    [
+     -84.418951,
+     33.779125
+    ],
+    [
+     -84.437791,
+     33.779125
+    ],
+    [
+     -84.437791,
+     33.760918
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -84.437791,
+  33.760918,
+  -84.418951,
+  33.779125
+ ],
+ "properties": {
+  "title": "Street-level images in Atlanta, Georgia, United States",
+  "description": "The 1,201 Global Streetscapes images that the publisher assigned to Atlanta (United States, simplemaps city_id 1840013660): 1,195 from Mapillary and 6 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-12-19T15:38:48Z",
+  "end_datetime": "2021-05-12T14:58:52Z",
+  "table:row_count": 1201,
+  "streetscapes:city_id": 1840013660,
+  "streetscapes:city": "Atlanta",
+  "streetscapes:country": "United States",
+  "streetscapes:iso3": "USA",
+  "streetscapes:admin_name": "Georgia",
+  "streetscapes:continent": "North America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/usa-atlanta.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Atlanta, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 612012,
+   "file:checksum": "1220604a6f390884e5791454e95b4f56229d50e3334bd4e19e9429484832b5430dd2",
+   "table:row_count": 1201,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/north-america/united-states/georgia/usa-atlanta/usa-atlanta.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Atlanta, Georgia, United States"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

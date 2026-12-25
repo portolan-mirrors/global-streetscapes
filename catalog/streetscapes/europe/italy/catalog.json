@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "streetscapes-europe-italy",
+ "title": "Italy: Global Streetscapes cities",
+ "description": "The 42,199 Global Streetscapes images in Italy, grouped by cities: 9 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../AGENTS.md) before you query.",
+ "updated": "2026-12-25T21:40:04Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/italy/catalog.json",
+   "type": "application/json",
+   "title": "Italy: Global Streetscapes cities"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-alessandria/ita-alessandria.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Alessandria, Piedmont, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-bitonto/ita-bitonto.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bitonto, Puglia, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-cava-de-tirreni/ita-cava-de-tirreni.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Cava de’ Tirreni, Campania, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-palermo/ita-palermo.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Palermo, Sicilia, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-pisa/ita-pisa.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Pisa, Tuscany, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-ravenna/ita-ravenna.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Ravenna, Emilia-Romagna, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-recco/ita-recco.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Recco, Liguria, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-rome/ita-rome.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Rome, Lazio, Italy"
+  },
+  {
+   "rel": "item",
+   "href": "./ita-santo-stefano-di-magra/ita-santo-stefano-di-magra.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Santo Stefano di Magra, Massa-Carrara, Italy"
+  }
+ ]
+}

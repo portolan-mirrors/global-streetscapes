@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-nihonmatsu",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     140.427246,
+     37.579425
+    ],
+    [
+     140.449213,
+     37.579425
+    ],
+    [
+     140.449213,
+     37.596824
+    ],
+    [
+     140.427246,
+     37.596824
+    ],
+    [
+     140.427246,
+     37.579425
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  140.427246,
+  37.579425,
+  140.449213,
+  37.596824
+ ],
+ "properties": {
+  "title": "Street-level images in Nihonmatsu, Fukushima, Japan",
+  "description": "The 18,267 Global Streetscapes images that the publisher assigned to Nihonmatsu (Japan, simplemaps city_id 1392003251): 18,267 from Mapillary and 0 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2015-07-14T07:22:21Z",
+  "end_datetime": "2024-01-12T06:42:51Z",
+  "table:row_count": 18267,
+  "streetscapes:city_id": 1392003251,
+  "streetscapes:city": "Nihonmatsu",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Fukushima",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-nihonmatsu.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Nihonmatsu, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 7353904,
+   "file:checksum": "12205d06a49374efc84e2ad5736802acf5581dca85c97a99f49c05aea4c5087e275d",
+   "table:row_count": 18267,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/fukushima/jpn-nihonmatsu/jpn-nihonmatsu.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Nihonmatsu, Fukushima, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

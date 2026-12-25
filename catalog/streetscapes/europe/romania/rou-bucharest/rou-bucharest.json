@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "rou-bucharest",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     26.081543,
+     44.386695
+    ],
+    [
+     26.10351,
+     44.386695
+    ],
+    [
+     26.10351,
+     44.402392
+    ],
+    [
+     26.081543,
+     44.402392
+    ],
+    [
+     26.081543,
+     44.386695
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  26.081543,
+  44.386695,
+  26.10351,
+  44.402392
+ ],
+ "properties": {
+  "title": "Street-level images in Bucharest, Bucureşti, Romania",
+  "description": "The 24,850 Global Streetscapes images that the publisher assigned to Bucharest (Romania, simplemaps city_id 1642414442): 24,669 from Mapillary and 181 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2014-04-15T19:31:05Z",
+  "end_datetime": "2021-08-12T13:10:51Z",
+  "table:row_count": 24850,
+  "streetscapes:city_id": 1642414442,
+  "streetscapes:city": "Bucharest",
+  "streetscapes:country": "Romania",
+  "streetscapes:iso3": "ROU",
+  "streetscapes:admin_name": "Bucureşti",
+  "streetscapes:continent": "Europe",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../data/rou-bucharest.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Bucharest, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 10885136,
+   "file:checksum": "12209d59980e7d888f40fec2951e75017c88878fee26b15c42092a9128c683a20861",
+   "table:row_count": 24850,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/europe/romania/rou-bucharest/rou-bucharest.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Bucharest, Bucureşti, Romania"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

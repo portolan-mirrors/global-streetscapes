@@ -1,0 +1,59 @@
+{
+ "version": 8,
+ "name": "Global Streetscapes: Capture year",
+ "metadata": {
+  "portolan:collection": "streetscapes",
+  "description": "Year in which each image was taken, in five bands: before 2015, 2015 to 2017, 2018 to 2019, 2020 to 2021, and 2022 or later."
+ },
+ "sources": {
+  "streetscapes": {
+   "type": "vector",
+   "url": "pmtiles://../streetscapes.pmtiles",
+   "attribution": "Global Streetscapes, Urban Analytics Lab, National University of Singapore (CC BY-SA 4.0); street-level imagery from Mapillary and KartaView"
+  }
+ },
+ "layers": [
+  {
+   "id": "capture-year-points",
+   "type": "circle",
+   "source": "streetscapes",
+   "source-layer": "streetscapes",
+   "paint": {
+    "circle-color": [
+     "step",
+     [
+      "get",
+      "year"
+     ],
+     "#f1eef6",
+     2015,
+     "#bdc9e1",
+     2018,
+     "#74a9cf",
+     2020,
+     "#2b8cbe",
+     2022,
+     "#045a8d"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     0,
+     2,
+     6,
+     2.2,
+     10,
+     2.8,
+     14,
+     4.5
+    ],
+    "circle-opacity": 0.8
+   }
+  }
+ ]
+}

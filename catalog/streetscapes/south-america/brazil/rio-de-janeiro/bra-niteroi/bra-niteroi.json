@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "bra-niteroi",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -43.110352,
+     -22.89768
+    ],
+    [
+     -43.088384,
+     -22.89768
+    ],
+    [
+     -43.088384,
+     -22.87744
+    ],
+    [
+     -43.110352,
+     -22.87744
+    ],
+    [
+     -43.110352,
+     -22.89768
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  -43.110352,
+  -22.89768,
+  -43.088384,
+  -22.87744
+ ],
+ "properties": {
+  "title": "Street-level images in Niterói, Rio de Janeiro, Brazil",
+  "description": "The 17,526 Global Streetscapes images that the publisher assigned to Niterói (Brazil, simplemaps city_id 1076501425): 17,104 from Mapillary and 422 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2018-03-14T10:50:14Z",
+  "end_datetime": "2021-07-31T11:37:17Z",
+  "table:row_count": 17526,
+  "streetscapes:city_id": 1076501425,
+  "streetscapes:city": "Niterói",
+  "streetscapes:country": "Brazil",
+  "streetscapes:iso3": "BRA",
+  "streetscapes:admin_name": "Rio de Janeiro",
+  "streetscapes:continent": "South America",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/bra-niteroi.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Niterói, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 7295360,
+   "file:checksum": "1220a32090743b038eb0d3d238dfdab4b1aca43dffd8c48d513966b1accbd813c54c",
+   "table:row_count": 17526,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/south-america/brazil/rio-de-janeiro/bra-niteroi/bra-niteroi.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Niterói, Rio de Janeiro, Brazil"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}

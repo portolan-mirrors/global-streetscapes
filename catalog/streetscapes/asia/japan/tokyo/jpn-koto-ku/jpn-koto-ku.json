@@ -1,0 +1,111 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json"
+ ],
+ "id": "jpn-koto-ku",
+ "collection": "streetscapes",
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     139.812012,
+     35.657301
+    ],
+    [
+     139.833979,
+     35.657301
+    ],
+    [
+     139.833979,
+     35.675147
+    ],
+    [
+     139.812012,
+     35.675147
+    ],
+    [
+     139.812012,
+     35.657301
+    ]
+   ]
+  ]
+ },
+ "bbox": [
+  139.812012,
+  35.657301,
+  139.833979,
+  35.675147
+ ],
+ "properties": {
+  "title": "Street-level images in Kōtō-ku, Tōkyō, Japan",
+  "description": "The 9,052 Global Streetscapes images that the publisher assigned to Kōtō-ku (Japan, simplemaps city_id 1392003346): 8,668 from Mapillary and 384 from KartaView, with every attribute of the 21 upstream tables.",
+  "datetime": null,
+  "start_datetime": "2005-10-01T13:44:13Z",
+  "end_datetime": "2024-02-12T07:54:00Z",
+  "table:row_count": 9052,
+  "streetscapes:city_id": 1392003346,
+  "streetscapes:city": "Kōtō-ku",
+  "streetscapes:country": "Japan",
+  "streetscapes:iso3": "JPN",
+  "streetscapes:admin_name": "Tōkyō",
+  "streetscapes:continent": "Asia",
+  "updated": "2026-12-25T21:40:04Z"
+ },
+ "assets": {
+  "data": {
+   "href": "../../../../data/jpn-koto-ku.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "Images in Kōtō-ku, GeoParquet",
+   "description": "One row per image: the point, the image ids at its platform and every attribute. Columns are described in `table:columns` of the collection.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3795776,
+   "file:checksum": "12206edd2b4f18b08c139c21e65f053f7323eeefe5d4547f2b06895fcfe30226a7b4",
+   "table:row_count": 9052,
+   "table:primary_geometry": "geometry"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../../catalog.json",
+   "type": "application/json",
+   "title": "Global Streetscapes (NUS Urban Analytics Lab)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Parent catalog"
+  },
+  {
+   "rel": "collection",
+   "href": "../../../../collection.json",
+   "type": "application/json",
+   "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/asia/japan/tokyo/jpn-koto-ku/jpn-koto-ku.json",
+   "type": "application/geo+json",
+   "title": "Street-level images in Kōtō-ku, Tōkyō, Japan"
+  },
+  {
+   "rel": "via",
+   "href": "https://huggingface.co/datasets/NUS-UAL/global-streetscapes",
+   "type": "text/html",
+   "title": "Global Streetscapes on Hugging Face (original source of the tables)"
+  },
+  {
+   "rel": "license",
+   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "type": "text/html",
+   "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)"
+  }
+ ]
+}
