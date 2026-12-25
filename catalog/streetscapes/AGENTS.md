@@ -18,6 +18,8 @@ One row is one street-level image. The publisher's 21 attribute tables are joine
 ## Where the files are
 
 - One GeoParquet per city: `https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/<item-id>.parquet`. The item id is the publisher's (simplemaps) `iso3` value in lower case and the city's ASCII name, such as `sgp-singapore` or `jpn-urasoe`. `iso3` is the ISO 3166-1 alpha-3 code except for three simplemaps codes: `XKS` (Kosovo), `XSV` (Svalbard) and `XWB` (West Bank). Look up an id in items.parquet rather than building it.
+  <!-- claim check: an X code other than the three simplemaps codes
+  SELECT DISTINCT "streetscapes:iso3" FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet') WHERE "streetscapes:iso3" LIKE 'X%' AND "streetscapes:iso3" NOT IN ('XKS', 'XSV', 'XWB') -->
 - Every city at once: the glob `s3://us-west-2.opendata.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/*.parquet` (DuckDB lists it anonymously). HTTPS URLs cannot be globbed.
 - [items.parquet](https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet) has one row per city item: `id`, the city name in `"streetscapes:city"`, the country, the bbox, `"table:row_count"` and the data href in `assets`.
 - Rows in each file are sorted along a Hilbert curve over the city's extent, so a bbox filter on `bbox` skips row groups.

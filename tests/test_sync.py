@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -49,6 +50,8 @@ check(sync.diff(up["files"], listing)["missing"] == [first], "a missing file is 
 
 check(fetch.UPSTREAM == ROOT / "tools" / "upstream.json",
       "tools/fetch.py defaults to the revision tools/upstream.json records")
+check(re.fullmatch(r"[0-9a-f]{40}", json.loads(fetch.UPSTREAM.read_text())["revision"]) is not None,
+      "tools/upstream.json records a 40-character commit SHA, not a branch")
 
 res = sync.check(listing_fn=lambda rev: up["files"], info_fn=lambda: {"gated": "auto", "sha": "x"})
 check(res["blocked"], "a gated dataset is blocked")

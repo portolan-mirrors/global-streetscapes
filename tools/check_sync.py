@@ -5,7 +5,8 @@
     python3 tools/check_sync.py --allow-behind  # fail only if the bucket is ahead
 
 "Ahead" means the published tools-generated `updated` of a collection is newer
-than the one in git: a sync published and failed to commit. "Behind" is the
+than the one in git: a maintainer published by hand and did not commit the
+metadata. "Behind" is the
 normal state just before a publish. No credentials needed.
 """
 from __future__ import annotations

@@ -47,6 +47,15 @@ def get(url: str, tries: int = 5):
             time.sleep(2 ** i)
 
 
+def resolve(revision: str) -> str:
+    """The 40-character commit SHA of a dataset revision (a SHA or a branch)."""
+    with get(f"{gs.HF_API}/revision/{revision}") as r:
+        sha = json.load(r)["sha"]
+    if len(sha) != 40:
+        raise SystemExit(f"revision {revision} resolved to {sha!r}, not a commit SHA")
+    return sha
+
+
 def tree(revision: str) -> dict[str, dict]:
     """Path -> {size, sha256 or None} for every file at the revision."""
     out = {}
@@ -98,6 +107,9 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     if not args.revision:
         args.revision = json.loads(UPSTREAM.read_text())["revision"]
+    # A branch name moves: resolve it to the commit once, and use that commit
+    # for the listing, the downloads and manifest.json.
+    args.revision = resolve(args.revision)
     listing = tree(args.revision)
     missing = [p for p in wanted() if p not in listing]
     if missing:
