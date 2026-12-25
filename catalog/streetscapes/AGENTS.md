@@ -46,7 +46,7 @@ WHERE bbox.xmin BETWEEN 103.800 AND 103.805 AND bbox.ymin BETWEEN 1.300 AND 1.30
 LIMIT 20;
 ```
 
-Compare cities: the median green view index and the share of daytime images in three cities, listing their files. Each file covers only the city centre: "In total, we have covered the city centres (2 x 2 km) of 688 cities" (project page), so the figures describe the centres, not the whole cities:
+Compare cities: the median green view index and the share of daytime images in three cities, listing their files. Each file covers one small sampled area, not the whole city (see Fitness for use), so the figures describe those areas:
 
 ```sql
 INSTALL httpfs; LOAD httpfs;
@@ -118,7 +118,10 @@ Images keep their platform's licence and attribution terms; this catalog's CC BY
 
 ## Fitness for use
 
-- Coverage: each city file is the city centre. The [project page](https://ual.sg/project/global-streetscapes/) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." The publisher sampled "at least a few cities (always including the capital)" per country.
+- Coverage: each city file covers one small area, not the whole city. The [project page](https://ual.sg/project/global-streetscapes/) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." In the data, no city's images span more than 0.022 degrees of longitude or latitude (about 2.4 km at the equator, less towards the poles), and some span far less. The area is not always the downtown: `usa-new-york` lies in Brooklyn, and `sgp-singapore` lies west of the downtown core. Check an item's bbox before you call a figure a city-centre figure, and do not compare raw image counts between cities as if their areas were equal.
+  <!-- claim check: a city extends beyond about 0.022 degrees
+  SELECT id FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet') WHERE bbox.xmax - bbox.xmin > 0.022 OR bbox.ymax - bbox.ymin > 0.022 -->
+- Sampling: the publisher sampled "at least a few cities (always including the capital)" per country.
 - Accuracy: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept" (project page). Aggregate model outputs over many images; do not trust one image's label.
 - Bias: 8,891,020 of the 10,004,551 images (89%) are from Mapillary. Both platforms are crowdsourced, so images cluster where contributors travelled, and per-city image counts reflect contributor activity, not street length.
   <!-- claim check: the Mapillary count differs from 8,891,020

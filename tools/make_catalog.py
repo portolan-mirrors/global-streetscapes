@@ -521,6 +521,8 @@ def column_groups(cols: list[dict]) -> str:
 def coll_readme(coll: dict, rep: dict, cols: list[dict]) -> str:
     prof = rep["profiles"]
     src = dict(map(tuple, prof["source"]))
+    max_span = max(max(p["bbox"][2] - p["bbox"][0], p["bbox"][3] - p["bbox"][1])
+                   for p in rep["partitions"].values())
     prof_source = f"{src.get('Mapillary', 0):,} of {rep['rows']:,} ({src.get('Mapillary', 0) / rep['rows']:.0%})"
     big = sorted(rep["partitions"].items(), key=lambda kv: -kv[1]["rows"])[:10]
     big_rows = "\n".join(f"| [{p['city']}, {p['country']}]({gs.BROWSER}/{gs.COLL}/"
@@ -585,7 +587,7 @@ All three styles read [{gs.COLL}.pmtiles]({gs.PUBLIC}/{gs.COLL}/{gs.COLL}.pmtile
 
 ## Fitness for use
 
-- Each city file covers the city centre, not the whole city. The [project page]({gs.PROJECT_PAGE}) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." Do not read a city's image count or median as a figure for the whole city.
+- Each city file covers one small area, not the whole city. The [project page]({gs.PROJECT_PAGE}) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." In the data, no city spans more than {max_span:.3f} degrees of longitude or latitude (about 2.4 km at the equator, less towards the poles), and the area is not always the downtown: `usa-new-york` lies in Brooklyn. Check an item's bbox, and do not read a city's image count or median as a figure for the whole city or compare raw counts between cities.
 - The publisher's suggested uses: street view imagery "has been used widely by researchers globally in a variety of domains, e.g. for assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments, and assessing parks and other open spaces" (project page). The attributes let you select the images fit for one purpose, such as pedestrian views for walkability.
 - The labels are model predictions. The project page says: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept". Do not treat a single image's label or perception score as ground truth; aggregate, and check the accuracy in the paper's Table 3.
 - Coverage is uneven: {prof_source} of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
