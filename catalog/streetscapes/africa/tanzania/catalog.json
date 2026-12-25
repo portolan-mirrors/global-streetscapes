@@ -40,6 +40,30 @@
    "title": "Catalog agent guide"
   },
   {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/africa/tanzania/catalog.json",
+   "type": "text/html",
+   "title": "Tanzania: Global Streetscapes cities in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/global-streetscapes/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/global-streetscapes",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  },
+  {
    "rel": "item",
    "href": "./tza-dar-es-salaam/tza-dar-es-salaam.json",
    "type": "application/geo+json",

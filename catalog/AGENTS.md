@@ -27,4 +27,4 @@ Then read `streetscapes/data/<id>.parquet`; the [collection agent guide](streets
 
 ## License
 
-CC BY-SA 4.0. The project page says: "The project is licenced according to CC BY-SA 4.0". Anything derived from these tables is CC BY-SA 4.0 as well. The images keep the terms of Mapillary and KartaView.
+`CC-BY-SA-4.0` (share-alike: derived tables keep it). The images are not here and keep the platforms' terms; see the [collection README](streetscapes/README.md#license-and-attribution).

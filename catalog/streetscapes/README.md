@@ -87,12 +87,20 @@ All three styles read [streetscapes.pmtiles](https://data.source.coop/portolan-m
 | Green view index | Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over. Images with no segmentation result are grey. |
 | Capture year | Year in which each image was taken, in five bands: before 2015, 2015 to 2017, 2018 to 2019, 2020 to 2021, and 2022 or later. |
 
+## Fitness for use
+
+- Each city file covers the city centre, not the whole city. The [project page](https://ual.sg/project/global-streetscapes/) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." Do not read a city's image count or median as a figure for the whole city.
+- The publisher's suggested uses: street view imagery "has been used widely by researchers globally in a variety of domains, e.g. for assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments, and assessing parks and other open spaces" (project page). The attributes let you select the images fit for one purpose, such as pedestrian views for walkability.
+- The labels are model predictions. The project page says: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept". Do not treat a single image's label or perception score as ground truth; aggregate, and check the accuracy in the paper's Table 3.
+- Coverage is uneven: 8,891,020 of 10,004,551 (89%) of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
+- Not suited to: counting streets, buildings or people in a whole city; measuring change in a city that has few images per year; identifying individuals (the images are not here, and platform terms apply to them).
+
 ## Known limitations
 
 - `datetime_local` in the publisher's Parquet files is the UTC instant with the local offset dropped; this mirror restores the local time from metadata_common_attributes.csv. The ephem table's `utc_offset_s` does not always match the offset in that CSV; see [AGENTS.md](AGENTS.md#time).
 - `instances`, `perception` and `segmentation` store `orig_id` as a floating-point number, which rounds Mapillary ids above 2^53. This mirror takes `orig_id` from metadata_common_attributes, where it is an integer.
 - info.csv names places365's column `Safe`; the column is `place`. info.csv lists one `mly_computed_geometry` field; the files hold `mly_computed_geometry.type` and `mly_computed_geometry.coordinates`.
-- The image URL columns (`kv_fileurl*`, `mly_mesh.url`, `mly_sfm_cluster.url`) are copied as the publisher recorded them and do not serve the files: the Mapillary URLs are signed links that expired, and the KartaView storage host did not answer on 2026-12-25.
+- The image URL columns (`kv_fileurl*`, `mly_mesh.url`, `mly_sfm_cluster.url`) are copied as the publisher recorded them and do not serve the files: the Mapillary URLs are signed links that expired, and the KartaView API and storage hosts did not answer when this mirror was built (2026-12-25). Check again with `curl -s -o /dev/null -w '%{http_code}\n' --max-time 30 'https://api.openstreetcam.org/2.0/photo/?id=1'`.
 - Some capture dates come from wrong device clocks: the earliest `datetime_utc` is 1910-07-01, and 2,121 images carry the year 1970, the start of Unix time. The temporal extent keeps them; filter on `year` before you study change over time.
 - Many KartaView fields are described in info.csv as "[insufficient documentation]"; those descriptions are kept as they are.
 

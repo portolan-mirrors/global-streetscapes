@@ -292,13 +292,7 @@ def sub_readme(title: str, json_rel: str, desc: str, rows: list[tuple[str, str, 
 
 {glob_hint}
 
-## License
-
-[CC BY-SA 4.0]({gs.LICENSE_URL}), as the publisher released Global Streetscapes. The images themselves are not in this mirror; they stay on [Mapillary]({gs.MAPILLARY}) and [KartaView]({gs.KARTAVIEW}) under those platforms' terms.
-
-## Provenance
-
-Built from the [Global Streetscapes tables on Hugging Face]({gs.HF_PAGE}) by the [Urban Analytics Lab]({gs.UAL_HOME}), National University of Singapore. Grouping by continent, country and admin area uses the publisher's own `continent`, `country` and `admin_name` columns from `cities688.csv`. Last synced {synced}. See the [collection README]({'../' * (json_rel.count('/') - 1)}README.md).
+Grouped by the publisher's `continent`, `country` and `admin_name` (cities688.csv). Last synced {synced}. Licence, provenance and limitations: the [collection README]({'../' * (json_rel.count('/') - 1)}README.md).
 """
 
 
@@ -373,6 +367,7 @@ def build_tree(parts: dict, synced: str) -> tuple[list[dict], list[tuple[str, st
             link("self", f"{gs.PUBLIC}/{gs.COLL}/{rel}/catalog.json", "application/json", title),
             link("describedby", "./README.md", "text/markdown", "Catalog README"),
             link("agents", "./AGENTS.md", "text/markdown", "Catalog agent guide"),
+            *nav_links(f"{gs.COLL}/{rel}/catalog.json", title),
             *[link("child", f"./{k[-1]}/catalog.json", "application/json",
                    group_title(nodes[k]["kind"], nodes[k]["name"], nodes[k]["parent_name"]))
               for k in children],
@@ -525,6 +520,8 @@ def column_groups(cols: list[dict]) -> str:
 
 def coll_readme(coll: dict, rep: dict, cols: list[dict]) -> str:
     prof = rep["profiles"]
+    src = dict(map(tuple, prof["source"]))
+    prof_source = f"{src.get('Mapillary', 0):,} of {rep['rows']:,} ({src.get('Mapillary', 0) / rep['rows']:.0%})"
     big = sorted(rep["partitions"].items(), key=lambda kv: -kv[1]["rows"])[:10]
     big_rows = "\n".join(f"| [{p['city']}, {p['country']}]({gs.BROWSER}/{gs.COLL}/"
                          f"{'/'.join(p['group'])}/{i}/{i}.json) | `{i}` | {p['rows']:,} |"
@@ -586,12 +583,20 @@ All three styles read [{gs.COLL}.pmtiles]({gs.PUBLIC}/{gs.COLL}/{gs.COLL}.pmtile
 |---|---|
 {styles}
 
+## Fitness for use
+
+- Each city file covers the city centre, not the whole city. The [project page]({gs.PROJECT_PAGE}) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." Do not read a city's image count or median as a figure for the whole city.
+- The publisher's suggested uses: street view imagery "has been used widely by researchers globally in a variety of domains, e.g. for assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments, and assessing parks and other open spaces" (project page). The attributes let you select the images fit for one purpose, such as pedestrian views for walkability.
+- The labels are model predictions. The project page says: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept". Do not treat a single image's label or perception score as ground truth; aggregate, and check the accuracy in the paper's Table 3.
+- Coverage is uneven: {prof_source} of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
+- Not suited to: counting streets, buildings or people in a whole city; measuring change in a city that has few images per year; identifying individuals (the images are not here, and platform terms apply to them).
+
 ## Known limitations
 
 - `datetime_local` in the publisher's Parquet files is the UTC instant with the local offset dropped; this mirror restores the local time from metadata_common_attributes.csv. The ephem table's `utc_offset_s` does not always match the offset in that CSV; see [AGENTS.md](AGENTS.md#time).
 - `instances`, `perception` and `segmentation` store `orig_id` as a floating-point number, which rounds Mapillary ids above 2^53. This mirror takes `orig_id` from metadata_common_attributes, where it is an integer.
 - info.csv names places365's column `Safe`; the column is `place`. info.csv lists one `mly_computed_geometry` field; the files hold `mly_computed_geometry.type` and `mly_computed_geometry.coordinates`.
-- The image URL columns (`kv_fileurl*`, `mly_mesh.url`, `mly_sfm_cluster.url`) are copied as the publisher recorded them and do not serve the files: the Mapillary URLs are signed links that expired, and the KartaView storage host did not answer on 2026-12-25.
+- The image URL columns (`kv_fileurl*`, `mly_mesh.url`, `mly_sfm_cluster.url`) are copied as the publisher recorded them and do not serve the files: the Mapillary URLs are signed links that expired, and the KartaView API and storage hosts did not answer when this mirror was built (2026-12-25). Check again with `curl -s -o /dev/null -w '%{{http_code}}\\n' --max-time 30 'https://api.openstreetcam.org/2.0/photo/?id=1'`.
 - Some capture dates come from wrong device clocks: the earliest `datetime_utc` is {rep['start'][:10]}, and {dict(map(tuple, prof['year'])).get(1970, 0):,} images carry the year 1970, the start of Unix time. The temporal extent keeps them; filter on `year` before you study change over time.
 - Many KartaView fields are described in info.csv as "[insufficient documentation]"; those descriptions are kept as they are.
 

@@ -11,10 +11,4 @@ The 349 Global Streetscapes images in Rio Grande do Sul, Brazil, grouped by citi
 
 The data browser opens each city from its row above. Item JSON sits in `<item-id>/<item-id>.json` below this folder; the GeoParquet is at `https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/<item-id>.parquet`.
 
-## License
-
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as the publisher released Global Streetscapes. The images themselves are not in this mirror; they stay on [Mapillary](https://www.mapillary.com/) and [KartaView](https://kartaview.org/) under those platforms' terms.
-
-## Provenance
-
-Built from the [Global Streetscapes tables on Hugging Face](https://huggingface.co/datasets/NUS-UAL/global-streetscapes) by the [Urban Analytics Lab](https://ual.sg/), National University of Singapore. Grouping by continent, country and admin area uses the publisher's own `continent`, `country` and `admin_name` columns from `cities688.csv`. Last synced 2026-12-25T21:40:04Z. See the [collection README](../../../README.md).
+Grouped by the publisher's `continent`, `country` and `admin_name` (cities688.csv). Last synced 2026-12-25T21:40:04Z. Licence, provenance and limitations: the [collection README](../../../README.md).

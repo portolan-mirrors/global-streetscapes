@@ -46,7 +46,7 @@ WHERE bbox.xmin BETWEEN 103.800 AND 103.805 AND bbox.ymin BETWEEN 1.300 AND 1.30
 LIMIT 20;
 ```
 
-Compare cities: the median green view index and the share of daytime images in three cities, listing their files:
+Compare cities: the median green view index and the share of daytime images in three cities, listing their files. Each file covers only the city centre: "In total, we have covered the city centres (2 x 2 km) of 688 cities" (project page), so the figures describe the centres, not the whole cities:
 
 ```sql
 INSTALL httpfs; LOAD httpfs;
@@ -111,10 +111,20 @@ FROM read_parquet('s3://us-west-2.opendata.source.coop/portolan-mirrors/global-s
 The images are not in this catalog, and the publisher's tables do not hold them. To fetch one, use the platform with `source` and `orig_id`, as the publisher's [download code](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs) does:
 
 - Mapillary: the code calls `mapillary.interface.image_thumbnail(orig_id, 2048)` after `set_access_token`. The [download guide](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images) says: "An access token is required to download data from Mapillary. You can register one for free from Mapillary."
-- KartaView: the code requests `https://api.openstreetcam.org/2.0/photo/?id=<orig_id>` and reads `fileurlProc` from the answer. That API and the `storage*.openstreetcam.org` hosts in `kv_fileurl*` did not answer on 2026-12-25.
+- KartaView: the code requests `https://api.openstreetcam.org/2.0/photo/?id=<orig_id>` and reads `fileurlProc` from the answer. That API and the `storage*.openstreetcam.org` hosts in `kv_fileurl*` did not answer when this mirror was built (2026-12-25). Check again with `curl -s -o /dev/null -w '%{http_code}\n' --max-time 30 'https://api.openstreetcam.org/2.0/photo/?id=1'` (000 means no answer).
 - `mly_mesh.url` and `mly_sfm_cluster.url` are signed Mapillary CDN links recorded when the publisher collected the data; they have expired.
 
 Images keep their platform's licence and attribution terms; this catalog's CC BY-SA 4.0 covers the attribute tables.
+
+## Fitness for use
+
+- Coverage: each city file is the city centre. The [project page](https://ual.sg/project/global-streetscapes/) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." The publisher sampled "at least a few cities (always including the capital)" per country.
+- Accuracy: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept" (project page). Aggregate model outputs over many images; do not trust one image's label.
+- Bias: 8,891,020 of the 10,004,551 images (89%) are from Mapillary. Both platforms are crowdsourced, so images cluster where contributors travelled, and per-city image counts reflect contributor activity, not street length.
+  <!-- claim check: the Mapillary count differs from 8,891,020
+  SELECT 1 WHERE (SELECT count(*) FROM read_parquet('s3://us-west-2.opendata.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/*.parquet') WHERE source = 'Mapillary') <> 8891020 -->
+- Suited to: the publisher's named uses, "assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments" (project page), by selecting the images that fit the purpose, such as pedestrian views (`platform`) in daylight (`lighting_condition`).
+- Not suited to: city-wide totals, change detection in a city with few images per year, or anything about individuals.
 
 ## Joins to other data
 
