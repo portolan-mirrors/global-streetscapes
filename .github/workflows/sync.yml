@@ -90,7 +90,7 @@ jobs:
         run: |
           title="Upstream dataset changed: rebuild needed"
           case "$STATUS" in
-            changed) body="The weekly check found a changed file in NUS-UAL/global-streetscapes: $RUN (artifact sync-result lists the files). Rebuild by hand as AGENTS.md 'Rebuild by hand' describes: tools/fetch.py --revision <new>, tools/build_data.py, tools/make_catalog.py --data-dir, tools/upload_data.py --confirm --force, tools/sync.py --record, commit, then tools/publish.py runs on merge." ;;
+            changed) body="The weekly check found a changed file in NUS-UAL/global-streetscapes: $RUN (artifact sync-result lists the files). Rebuild by hand as AGENTS.md 'Rebuild by hand' describes: tools/fetch.py --src <src> --revision <new>, tools/build_data.py, tools/sync.py --record --src <src>, tools/make_catalog.py --data-dir, tools/thumbnail.py, tools/make_catalog.py --data-dir, tools/upload_data.py --confirm --force, then commit; tools/publish.py runs on merge." ;;
             blocked) body="The dataset is now gated, private or disabled on Hugging Face: $RUN. Stop and review the licence and access terms before any rebuild." ;;
             *) body="The sync check failed to run: $RUN" ;;
           esac

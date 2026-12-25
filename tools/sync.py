@@ -14,8 +14,11 @@ tools/upstream.json. A new dataset revision that touches only other files
 When a file changed, a rebuild is a maintainer job, not a CI job: it joins
 12 GB of tables in about 40 GB of memory, more than a GitHub runner holds.
 The weekly workflow then opens (or updates) an issue with the output; the
-maintainer runs tools/fetch.py --revision <new>, tools/build_data.py,
-tools/make_catalog.py, uploads, and records the new state with --record.
+maintainer runs tools/fetch.py --src <src> --revision <new>,
+tools/build_data.py, then tools/sync.py --record --src <src> (which writes
+the new revision to tools/upstream.json), then tools/make_catalog.py, and
+uploads. tools/fetch.py fetches the revision in tools/upstream.json when no
+--revision is given.
 
 tools/upstream.json:
   revision  the dataset revision the published files were built from

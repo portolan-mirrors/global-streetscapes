@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Download the Global Streetscapes attribute tables from Hugging Face.
 
-    python3 tools/fetch.py --src /scratch/work/global-streetscapes/src [--revision SHA]
+    python3 tools/fetch.py --src /scratch/work/global-streetscapes/src [--revision SHA|main]
 
-Fetches, at one dataset revision (tools/gs.py HF_REVISION by default):
+Fetches, at one dataset revision (by default the one tools/upstream.json
+records, the revision the published files were built from):
 
 - data/parquet/<table>.parquet for every table in gs.TABLES;
 - info.csv (the data dictionary), cities688.csv;
@@ -30,6 +31,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import gs  # noqa: E402
+
+UPSTREAM = Path(__file__).resolve().parent / "upstream.json"
 
 
 def get(url: str, tries: int = 5):
@@ -91,8 +94,10 @@ def fetch_one(src: Path, revision: str, path: str, meta: dict) -> dict:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--src", type=Path, required=True)
-    ap.add_argument("--revision", default=gs.HF_REVISION)
+    ap.add_argument("--revision", help="dataset revision (default: tools/upstream.json)")
     args = ap.parse_args(argv)
+    if not args.revision:
+        args.revision = json.loads(UPSTREAM.read_text())["revision"]
     listing = tree(args.revision)
     missing = [p for p in wanted() if p not in listing]
     if missing:

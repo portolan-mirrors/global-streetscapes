@@ -3,7 +3,7 @@
  "name": "Global Streetscapes: Green view index",
  "metadata": {
   "portolan:collection": "streetscapes",
-  "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over."
+  "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over. Images with no segmentation result are grey."
  },
  "sources": {
   "streetscapes": {
@@ -20,26 +20,30 @@
    "source-layer": "streetscapes",
    "paint": {
     "circle-color": [
-     "step",
+     "case",
      [
-      "coalesce",
+      "has",
+      "gvi"
+     ],
+     [
+      "step",
       [
        "get",
        "gvi"
       ],
-      0
+      "#ffffcc",
+      0.05,
+      "#d9f0a3",
+      0.1,
+      "#addd8e",
+      0.2,
+      "#78c679",
+      0.3,
+      "#31a354",
+      0.4,
+      "#006837"
      ],
-     "#ffffcc",
-     0.05,
-     "#d9f0a3",
-     0.1,
-     "#addd8e",
-     0.2,
-     "#78c679",
-     0.3,
-     "#31a354",
-     0.4,
-     "#006837"
+     "#9e9e9e"
     ],
     "circle-radius": [
      "interpolate",

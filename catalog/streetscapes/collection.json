@@ -5,7 +5,8 @@
   "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
   "https://stac-extensions.github.io/file/v2.1.0/schema.json",
   "https://stac-extensions.github.io/table/v1.2.0/schema.json",
-  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+  "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
  ],
  "id": "streetscapes",
  "title": "Global Streetscapes: 10 million street-level images in 688 cities, by city",
@@ -54,6 +55,7 @@
  ],
  "attribution": "Global Streetscapes, Urban Analytics Lab, National University of Singapore (CC BY-SA 4.0); street-level imagery from Mapillary and KartaView",
  "sci:citation": "Hou Y, Quintana M, Khomiakov M, Yap W, Ouyang J, Ito K, Wang Z, Zhao T, Biljecki F (2024): Global Streetscapes — A comprehensive dataset of 10 million street-level images across 688 cities for urban science and analytics. ISPRS Journal of Photogrammetry and Remote Sensing 215: 216-238. doi:10.1016/j.isprsjprs.2024.06.023",
+ "sci:doi": "10.1016/j.isprsjprs.2024.06.023",
  "extent": {
   "spatial": {
    "bbox": [
@@ -75,7 +77,7 @@
   }
  },
  "updated": "2026-12-25T21:40:04Z",
- "processing_notes": "tools/fetch.py downloads data/parquet/<table>.parquet for the 21 tables, info.csv, cities688.csv and data/metadata_common_attributes.csv from the Hugging Face dataset NUS-UAL/global-streetscapes at revision 7bd2e7697a3cb5f74ff05bd718babdb927f8b60d, checking each file's sha256 against the revision's LFS listing. tools/build_data.py joins the tables on uuid (left joins from metadata_common_attributes, one row per image; it stops on a repeated uuid, an orphan uuid, or a source or orig_id that differs from the base table), renames the columns two tables share (osm tunnel and bridge to tunnel_1 and bridge_1, as the publisher's combined streetscapes.parquet names them; gadm COUNTRY to gadm_COUNTRY; the 65 instances class columns get the prefix instances_), replaces lat and lon with a point geometry, and takes datetime_local from the CSV, because the Parquet copy keeps the UTC instant and drops the local offset. It writes one GeoParquet 1.1 (zstd, bbox covering) per simplemaps city, rows sorted along a Hilbert curve over the city's extent, and stops when a city's row count differs from img_count in cities688.csv. Tiles: tippecanoe, zoom 0 to 14, base zoom 10, drop rate 2. Last data change: 2026-12-25T21:40:04Z.",
+ "processing_notes": "tools/fetch.py downloads data/parquet/<table>.parquet for the 21 tables, info.csv, cities688.csv and data/metadata_common_attributes.csv from the Hugging Face dataset NUS-UAL/global-streetscapes at revision 7bd2e7697a3cb5f74ff05bd718babdb927f8b60d, checking each file's sha256 against the revision's LFS listing. tools/build_data.py joins the tables on uuid (left joins from metadata_common_attributes, one row per image; it stops on a repeated uuid, an orphan uuid, or a source or orig_id that differs from the base table), renames the columns two tables share (osm tunnel and bridge to tunnel_1 and bridge_1, as the publisher's combined streetscapes.parquet names them; gadm COUNTRY to gadm_COUNTRY; the 65 instances class columns get the prefix instances_), replaces lat and lon with a point geometry, and takes datetime_local from the CSV, because the Parquet copy keeps the UTC instant and drops the local offset. It writes one GeoParquet 1.1 (zstd, bbox covering) per simplemaps city, rows sorted along a Hilbert curve over the city's extent, and stops when a city's row count differs from img_count in cities688.csv. Tiles: tippecanoe, zoom 0 to 14, base zoom 10, drop rate 2, and --drop-densest-as-needed, which thins dense tiles at every zoom. Last data change: 2026-12-25T21:40:04Z.",
  "assets": {
   "items": {
    "href": "./items.parquet",
@@ -92,7 +94,7 @@
    "href": "./streetscapes.pmtiles",
    "type": "application/vnd.pmtiles",
    "title": "Image points, PMTiles (layer: streetscapes)",
-   "description": "Vector tiles of every image point, zoom 0 to 14; below zoom 10 tippecanoe keeps a thinned sample, so dense cities show fewer points than they hold. Carries only `uuid`, `source`, `year`, `city`, `country`, `platform`, `gvi` (`gvi` is `green_view_index` rounded to 3 decimals); query the GeoParquet for the rest.",
+   "description": "Vector tiles of the image points, zoom 0 to 14. The tiles are a thinned sample at every zoom, including the highest: below zoom 10 tippecanoe keeps a share of the points, and at every zoom it drops points from dense tiles to keep each tile small, so a dense city shows far fewer points than it holds. Count and look up images in the GeoParquet, the only complete copy. Carries only `uuid`, `source`, `year`, `city`, `country`, `platform`, `gvi` (`gvi` is `green_view_index` rounded to 3 decimals); query the GeoParquet for the rest.",
    "roles": [
     "visual",
     "overview"
@@ -119,12 +121,12 @@
    "href": "./styles/green-view-index.json",
    "type": "application/vnd.mapbox.style+json",
    "title": "Green view index",
-   "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over.",
+   "description": "Share of each image's pixels that the segmentation model labels Vegetation (green_view_index), in six classes from under 0.05 to 0.4 and over. Images with no segmentation result are grey.",
    "roles": [
     "style"
    ],
-   "file:size": 1204,
-   "file:checksum": "1220a4e8e90403edc9288942e3aefb746118bcdb49889c34e152aa86bd3fb7de0cb7"
+   "file:size": 1303,
+   "file:checksum": "12200e1ed39b67c0a016d3a76ca7edb6536469b26eee39bed13c320cbc000245e220"
   },
   "style-capture-year": {
    "href": "./styles/capture-year.json",

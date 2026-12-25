@@ -6,7 +6,7 @@
  ],
  "id": "streetscapes-europe-germany-hesse",
  "title": "Hesse, Germany: Global Streetscapes cities",
- "description": "The 8,541 Global Streetscapes images in Hesse, Germany, grouped by cities: 1 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "description": "The 8,541 Global Streetscapes images in Hesse, Germany, grouped by cities: 1 city in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
  "updated": "2026-12-25T21:40:04Z",
  "links": [
   {

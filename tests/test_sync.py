@@ -47,6 +47,9 @@ check(sync.diff(up["files"], listing)["changed"] == [first], "a changed hash is 
 del listing[first]
 check(sync.diff(up["files"], listing)["missing"] == [first], "a missing file is reported")
 
+check(fetch.UPSTREAM == ROOT / "tools" / "upstream.json",
+      "tools/fetch.py defaults to the revision tools/upstream.json records")
+
 res = sync.check(listing_fn=lambda rev: up["files"], info_fn=lambda: {"gated": "auto", "sha": "x"})
 check(res["blocked"], "a gated dataset is blocked")
 res = sync.check(listing_fn=lambda rev: up["files"], info_fn=lambda: {"gated": False, "sha": "x"})

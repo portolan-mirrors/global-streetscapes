@@ -6,7 +6,7 @@
  ],
  "id": "streetscapes-south-america-brazil-distrito-federal",
  "title": "Distrito Federal, Brazil: Global Streetscapes cities",
- "description": "The 104,284 Global Streetscapes images in Distrito Federal, Brazil, grouped by cities: 1 cities in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
+ "description": "The 104,284 Global Streetscapes images in Distrito Federal, Brazil, grouped by cities: 1 city in all. Each city is one item whose data asset is a GeoParquet of its images. Read the [collection agent guide](../../../AGENTS.md) before you query.",
  "updated": "2026-12-25T21:40:04Z",
  "links": [
   {

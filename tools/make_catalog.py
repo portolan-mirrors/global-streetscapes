@@ -45,6 +45,7 @@ PORTOLAN = "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
 FILE_EXT = "https://stac-extensions.github.io/file/v2.1.0/schema.json"
 TABLE_EXT = "https://stac-extensions.github.io/table/v1.2.0/schema.json"
 WEBMAP_EXT = "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+SCI_EXT = "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
 PARQUET = "application/vnd.apache.parquet"
 ROOT_TITLE = "Global Streetscapes (NUS Urban Analytics Lab)"
 COLL_TITLE = "Global Streetscapes: 10 million street-level images in 688 cities, by city"
@@ -57,6 +58,7 @@ TYPE_NAMES = {"VARCHAR": "string", "BIGINT": "int64", "INTEGER": "int32", "DOUBL
 GVI_STEPS = [(0.05, "#d9f0a3"), (0.1, "#addd8e"), (0.2, "#78c679"), (0.3, "#31a354"),
              (0.4, "#006837")]
 GVI_LOW = "#ffffcc"
+GVI_NONE = "#9e9e9e"  # no segmentation result for the image
 # Capture year bands (ColorBrewer PuBu, 5 classes): oldest pale, newest dark.
 YEAR_STEPS = [(2015, "#bdc9e1"), (2018, "#74a9cf"), (2020, "#2b8cbe"), (2022, "#045a8d")]
 YEAR_LOW = "#f1eef6"
@@ -68,7 +70,8 @@ STYLES = [
      True),
     ("green-view-index", "Green view index",
      "Share of each image's pixels that the segmentation model labels Vegetation "
-     "(green_view_index), in six classes from under 0.05 to 0.4 and over.", False),
+     "(green_view_index), in six classes from under 0.05 to 0.4 and over. Images with no "
+     "segmentation result are grey.", False),
     ("capture-year", "Capture year",
      "Year in which each image was taken, in five bands: before 2015, 2015 to 2017, 2018 to 2019, "
      "2020 to 2021, and 2022 or later.", False),
@@ -177,9 +180,11 @@ def styles() -> dict[str, dict]:
     for k, v in gs.SOURCE_COLOURS.items():
         src += [k, v]
     src.append("#999999")
-    gvi = ["step", ["coalesce", ["get", "gvi"], 0], GVI_LOW]
+    steps = ["step", ["get", "gvi"], GVI_LOW]
     for t, c in GVI_STEPS:
-        gvi += [t, c]
+        steps += [t, c]
+    # An image with no segmentation result has no gvi: grey, not the lowest class.
+    gvi = ["case", ["has", "gvi"], steps, GVI_NONE]
     year = ["step", ["get", "year"], YEAR_LOW]
     for t, c in YEAR_STEPS:
         year += [t, c]
@@ -357,7 +362,8 @@ def build_tree(parts: dict, synced: str) -> tuple[list[dict], list[tuple[str, st
                 "admin areas", "admin": "cities"}[n["kind"]]
         desc = (f"The {n['rows']:,} Global Streetscapes images in {n['name']}"
                 + (f", {n['parent_name']}" if n["kind"] == "admin" else "")
-                + f", grouped by {what}: {len(n['files'])} cities in all. Each city is one item "
+                + f", grouped by {what}: {len(n['files'])} "
+                + ("city" if len(n["files"]) == 1 else "cities") + " in all. Each city is one item "
                   "whose data asset is a GeoParquet of its images. Read the "
                   f"[collection agent guide]({up}AGENTS.md) before you query.")
         links = [
@@ -404,9 +410,12 @@ def collection(rep: dict, cols: list[dict], up: dict, mirror: dict, children) ->
             "href": f"./{gs.COLL}.pmtiles", "type": "application/vnd.pmtiles",
             "title": f"Image points, PMTiles (layer: {gs.TILE_LAYER})",
             "description": (
-                f"Vector tiles of every image point, zoom {pm['minzoom']} to {pm['maxzoom']}; "
-                "below zoom 10 tippecanoe keeps a thinned sample, so dense cities show fewer "
-                "points than they hold. Carries only "
+                f"Vector tiles of the image points, zoom {pm['minzoom']} to {pm['maxzoom']}. "
+                "The tiles are a thinned sample at every zoom, including the highest: below "
+                "zoom 10 tippecanoe keeps a share of the points, and at every zoom it drops "
+                "points from dense tiles to keep each tile small, so a dense city shows far "
+                "fewer points than it holds. Count and look up images in the GeoParquet, the "
+                "only complete copy. Carries only "
                 + ", ".join(f"`{c}`" for c in pm["tile_columns"])
                 + " (`gvi` is `green_view_index` rounded to 3 decimals); query the GeoParquet "
                   "for the rest."),
@@ -443,7 +452,7 @@ def collection(rep: dict, cols: list[dict], up: dict, mirror: dict, children) ->
     ]
     return {
         "type": "Collection", "stac_version": STAC,
-        "stac_extensions": [PORTOLAN, FILE_EXT, TABLE_EXT, WEBMAP_EXT],
+        "stac_extensions": [PORTOLAN, FILE_EXT, TABLE_EXT, WEBMAP_EXT, SCI_EXT],
         "id": gs.COLL, "title": COLL_TITLE,
         "description": (
             f"Global Streetscapes, by the [Urban Analytics Lab]({gs.UAL_HOME}) of the National "
@@ -464,6 +473,7 @@ def collection(rep: dict, cols: list[dict], up: dict, mirror: dict, children) ->
         "providers": providers(),
         "attribution": gs.ATTRIBUTION,
         "sci:citation": gs.CITATION,
+        "sci:doi": "10.1016/j.isprsjprs.2024.06.023",
         "extent": {"spatial": {"bbox": [rep["bbox"]]},
                    "temporal": {"interval": [[rep["start"], rep["end"]]]}},
         "updated": synced,
@@ -482,7 +492,8 @@ def collection(rep: dict, cols: list[dict], up: dict, mirror: dict, children) ->
             "writes one GeoParquet 1.1 (zstd, bbox covering) per simplemaps city, rows sorted "
             "along a Hilbert curve over the city's extent, and stops when a city's row count "
             "differs from img_count in cities688.csv. Tiles: tippecanoe, zoom "
-            f"{pm['minzoom']} to {pm['maxzoom']}, base zoom 10, drop rate 2. "
+            f"{pm['minzoom']} to {pm['maxzoom']}, base zoom 10, drop rate 2, and "
+            "--drop-densest-as-needed, which thins dense tiles at every zoom. "
             f"Last data change: {synced}."),
         "assets": assets,
         "item_assets": {"data": {"type": PARQUET, "roles": ["data"],
@@ -538,7 +549,7 @@ Rows by source: {profile_line(prof['source'])}. Rows by continent: {profile_line
 
 ## Partitions
 
-One item per city: {rep['cities']} items, grouped into subcatalogs by continent, country and, for the {len({tuple(p['group'][:2]) for p in rep['partitions'].values() if len(p['group']) == 3})} countries with {gs.ADMIN_SPLIT} or more cities, admin area. Each item's `data` asset is `{gs.PUBLIC}/{gs.COLL}/data/<item-id>.parquet`; the item id is the country's ISO 3166-1 alpha-3 code and the city name, such as `sgp-singapore`. [items.parquet]({gs.PUBLIC}/{gs.COLL}/items.parquet) indexes every item with its bbox and file.
+One item per city: {rep['cities']} items, grouped into subcatalogs by continent, country and, for the {len({tuple(p['group'][:2]) for p in rep['partitions'].values() if len(p['group']) == 3})} countries with {gs.ADMIN_SPLIT} or more cities, admin area. Each item's `data` asset is `{gs.PUBLIC}/{gs.COLL}/data/<item-id>.parquet`; the item id is the publisher's (simplemaps) `iso3` code in lower case and the city name, such as `sgp-singapore`. `iso3` is the ISO 3166-1 alpha-3 code except for three simplemaps codes: `xks` (Kosovo), `xsv` (Svalbard) and `xwb` (West Bank). Look up an id in items.parquet rather than building it. [items.parquet]({gs.PUBLIC}/{gs.COLL}/items.parquet) indexes every item with its bbox and file.
 
 The ten largest cities:
 

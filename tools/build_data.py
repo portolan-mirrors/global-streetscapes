@@ -62,6 +62,7 @@ REPORT = ROOT / "tools" / "build_report.json"
 COLUMNS = ROOT / "tools" / "columns.json"
 TILE_MINZOOM, TILE_MAXZOOM, TILE_BASEZOOM = 0, 14, 10
 ROW_GROUP = 50_000
+MARKER = ".promotion-incomplete"  # tools/upload_data.py checks for it
 
 
 def lit(value) -> str:
@@ -146,6 +147,9 @@ def connect(memory: str, tmp: Path):
     con.execute("SET preserve_insertion_order=true")
     con.execute("INSTALL spatial; LOAD spatial")
     con.execute("SET geometry_always_xy = true")
+    # TIMESTAMPTZ values reach Python in the session zone; keep it UTC so the
+    # item and collection time bounds are UTC on any machine.
+    con.execute("SET TimeZone = 'UTC'")
     return con
 
 
@@ -478,7 +482,12 @@ def main(argv: list[str] | None = None) -> int:
         "table_notes": {t: {"overview": o, "notes": n} for t, (o, n) in table_notes.items()},
     }
     con.close()
-    # Promote: replace the partitions and tiles in <out>; leave items.parquet alone.
+    # Promote: replace the partitions and tiles in <out>; leave items.parquet
+    # alone. tools/upload_data.py refuses to upload while the marker exists,
+    # so an interrupted promotion cannot publish mixed files.
+    args.out.mkdir(parents=True, exist_ok=True)
+    marker = args.out / MARKER
+    marker.write_text("tools/build_data.py is promoting a build; rerun it\n")
     for sub in (staging / gs.COLL).iterdir():
         target = args.out / gs.COLL / sub.name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -493,6 +502,7 @@ def main(argv: list[str] | None = None) -> int:
         + [{"name": "bbox", "type": "STRUCT", "table": None, "description": gs.DERIVED["bbox"]}],
         indent=1, ensure_ascii=False) + "\n")
     REPORT.write_text(json.dumps(report, indent=1, ensure_ascii=False, default=str) + "\n")
+    marker.unlink()
     (args.tmp / "build.duckdb").unlink(missing_ok=True)
     print(f"done: {total:,} rows, {len(partitions)} partitions ({time.time() - t0:.0f}s)")
     return 0

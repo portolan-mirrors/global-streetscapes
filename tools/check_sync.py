@@ -11,6 +11,7 @@ normal state just before a publish. No credentials needed.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import sys
 import urllib.error
@@ -20,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
-from publish import is_publishable, load_config  # noqa: E402
+from publish import MAX_UPLOAD_WORKERS, is_publishable, load_config  # noqa: E402
 
 
 def fetch(url: str) -> bytes | None:
@@ -42,11 +43,13 @@ def main() -> int:
     base = config["public_base"].rstrip("/")
     pub = ROOT / config["publish_dir"]
     differ, ahead = [], []
-    for path in sorted(pub.rglob("*")):
+    paths = [p for p in sorted(pub.rglob("*"))
+             if p.is_file() and is_publishable(p.relative_to(pub))]
+    # About 1,600 files: fetch them with a bounded pool, as publish.py uploads.
+    with ThreadPoolExecutor(max_workers=MAX_UPLOAD_WORKERS) as pool:
+        remotes = list(pool.map(lambda p: fetch(f"{base}/{p.relative_to(pub).as_posix()}"), paths))
+    for path, remote in zip(paths, remotes):
         rel = path.relative_to(pub)
-        if not path.is_file() or not is_publishable(rel):
-            continue
-        remote = fetch(f"{base}/{rel.as_posix()}")
         if remote == path.read_bytes():
             continue
         differ.append(rel.as_posix())
@@ -63,7 +66,8 @@ def main() -> int:
     for d in differ:
         print(f"differs  {d}")
     if ahead:
-        print("The bucket holds a newer sync than git. Commit the sync run's metadata first.")
+        print("The bucket holds newer metadata than git: a manual publish that was not "
+              "committed. Commit that metadata first.")
         return 1
     if differ and not args.allow_behind:
         print(f"{len(differ)} published file(s) differ from git")

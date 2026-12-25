@@ -1,9 +1,9 @@
 name: Publish
 
 # Publish on merge: a change to catalog/ on main reaches the bucket with no
-# maintainer step. Metadata only; the data files are uploaded by hand or by
-# the sync workflow. Shares the "publish" concurrency group with sync.yml, so
-# the two never write at once.
+# maintainer step. Metadata only; a maintainer uploads the data files by hand
+# (tools/upload_data.py). sync.yml is a read-only weekly check and never
+# writes the bucket, so this is the only workflow that does.
 
 on:
   push:
@@ -27,8 +27,8 @@ jobs:
       contents: read
       id-token: write
     steps:
-      # The tip of main, not the trigger commit: a publish queued behind a
-      # sync must include the sync's commit.
+      # The tip of main, not the trigger commit: a publish queued behind
+      # another merge must include that merge's commit.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
@@ -53,8 +53,8 @@ jobs:
           CI_LIGHT: "1"
         run: python3 tests/run_all.py
 
-      # Stop if the bucket holds metadata that main does not: a sync that
-      # published and then failed to commit. Commit the sync's artifact first.
+      # Stop if the bucket holds metadata that main does not: a manual
+      # publish that was not committed. Commit that metadata first.
       - name: Check the bucket is not ahead of main
         run: python3 tools/check_sync.py --allow-behind
 

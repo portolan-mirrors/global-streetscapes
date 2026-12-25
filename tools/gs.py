@@ -19,9 +19,6 @@ BROWSER = f"https://browser.portolan-sdi.org/#/external/data.source.coop/portola
 HF_DATASET = "NUS-UAL/global-streetscapes"
 HF_PAGE = f"https://huggingface.co/datasets/{HF_DATASET}"
 HF_API = f"https://huggingface.co/api/datasets/{HF_DATASET}"
-# The dataset revision this mirror is built from. tools/sync.py compares it
-# with the dataset's current revision every week.
-HF_REVISION = "7bd2e7697a3cb5f74ff05bd718babdb927f8b60d"
 PROJECT_PAGE = "https://ual.sg/project/global-streetscapes/"
 CODE_REPO = "https://github.com/ualsg/global-streetscapes"
 WIKI_IMAGES = "https://github.com/ualsg/global-streetscapes/wiki/2-Download-images"
@@ -55,7 +52,7 @@ TABLES = [
     "metadata_mly5", "metadata_kv",
 ]
 KEYS = ("uuid", "source", "orig_id")
-# Files fetched from the dataset at HF_REVISION, besides data/parquet/<table>.parquet.
+# Files tools/fetch.py reads at one revision, besides data/parquet/<table>.parquet.
 EXTRA_FILES = ["info.csv", "cities688.csv", "data/metadata_common_attributes.csv"]
 
 # Column renames, applied only where two upstream tables share a name
