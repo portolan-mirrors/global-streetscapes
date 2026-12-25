@@ -10,7 +10,7 @@ One row is one street-level image. The publisher's 21 attribute tables are joine
   <!-- claim check: uuid repeats across cities
   SELECT uuid FROM read_parquet('s3://us-west-2.opendata.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/*.parquet') GROUP BY uuid HAVING count(*) > 1 LIMIT 5 -->
 - `source` is `Mapillary` or `KartaView`; `orig_id` is "Original ID of the image as specified by Mapillary or KartaView" (info.csv). `source` and `orig_id` together identify the image at its platform.
-- `geometry` is the image location (the publisher's `lat` and `lon`) as a point in OGC:CRS84 (longitude, latitude). `bbox` is the GeoParquet 1.1 covering column for bbox-filtered reads.
+- `geometry` is the image location (the publisher's `lat` and `lon`) as a point in OGC:CRS84 (longitude, latitude). The coordinates are degrees: for distances in metres, transform to a projected CRS first, such as the city's UTM zone (`ST_Transform(geometry, 'OGC:CRS84', 'EPSG:32648', always_xy := true)` for Singapore; recipe below). `bbox` is the GeoParquet 1.1 covering column for bbox-filtered reads.
 - Each city file holds the images the publisher assigned to that simplemaps city (`city_id`), so `city_id` is constant within a file.
   <!-- claim check: a city file holds more than one city_id
   SELECT count(DISTINCT city_id) FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/sgp-singapore.parquet') HAVING count(DISTINCT city_id) <> 1 -->
@@ -44,6 +44,19 @@ SELECT uuid, source, orig_id, datetime_local, green_view_index, geometry
 FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/sgp-singapore.parquet')
 WHERE bbox.xmin BETWEEN 103.800 AND 103.805 AND bbox.ymin BETWEEN 1.300 AND 1.305
 LIMIT 20;
+```
+
+Distances in metres: the images within 200 m of a point in Singapore, in UTM zone 48N:
+
+```sql
+INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+SELECT uuid, source,
+       round(ST_Distance(ST_Transform(geometry, 'OGC:CRS84', 'EPSG:32648', always_xy := true),
+                         ST_Transform(ST_Point(103.81, 1.307), 'OGC:CRS84', 'EPSG:32648', always_xy := true)), 1) AS metres
+FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/data/sgp-singapore.parquet')
+WHERE metres < 200
+ORDER BY metres
+LIMIT 10;
 ```
 
 Compare cities: the median green view index and the share of daytime images in three cities, listing their files. Each file covers one small sampled area, not the whole city (see Fitness for use), so the figures describe those areas:

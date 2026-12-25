@@ -12,6 +12,8 @@ Global Streetscapes is "a comprehensive dataset of 10 million street-level image
 - **The images are not here.** The publisher's tables do not contain them, and this mirror does not copy them. Mapillary serves images through its API, which needs an access token; the [download guide](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images) says: "An access token is required to download data from Mapillary." See [AGENTS.md](AGENTS.md#finding-the-image).
 - **Model outputs are predictions.** `contextual`, `segmentation`, `instances`, `perception` and `places365` columns come from computer-vision models; info.csv says their "Accuracy depends on model performance".
 
+When: the images were captured between 1910 and 2024 (99% of them in 2015 or later), the paper was published in 2024, and this mirror is built from the Hugging Face revision of 2025-02-19 (`7bd2e76`).
+
 Rows by source: Mapillary (8,891,020); KartaView (1,113,531). Rows by continent: Europe (3,475,359); Asia (2,291,768); North America (2,105,003); South America (1,492,598); Africa (412,010); Oceania (227,813).
 
 ## Partitions
@@ -92,7 +94,7 @@ All three styles read [streetscapes.pmtiles](https://data.source.coop/portolan-m
 - Each city file covers one small area, not the whole city. The [project page](https://ual.sg/project/global-streetscapes/) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." In the data, no city spans more than 0.022 degrees of longitude or latitude (about 2.4 km at the equator, less towards the poles), and the area is not always the downtown: `usa-new-york` lies in Brooklyn. Check an item's bbox, and do not read a city's image count or median as a figure for the whole city or compare raw counts between cities.
 - The publisher's suggested uses: street view imagery "has been used widely by researchers globally in a variety of domains, e.g. for assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments, and assessing parks and other open spaces" (project page). The attributes let you select the images fit for one purpose, such as pedestrian views for walkability.
 - The labels are model predictions. The project page says: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept". Do not treat a single image's label or perception score as ground truth; aggregate, and check the accuracy in the paper's Table 3.
-- Coverage is uneven: 8,891,020 of 10,004,551 (89%) of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
+- Coverage is uneven: 89% of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
 - Not suited to: counting streets, buildings or people in a whole city; measuring change in a city that has few images per year; identifying individuals (the images are not here, and platform terms apply to them).
 
 ## Known limitations

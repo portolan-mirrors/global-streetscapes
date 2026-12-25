@@ -27,4 +27,4 @@ Then read `streetscapes/data/<id>.parquet`; the [collection agent guide](streets
 
 ## License
 
-`CC-BY-SA-4.0` (share-alike: derived tables keep it). The images are not here and keep the platforms' terms; see the [collection README](streetscapes/README.md#license-and-attribution).
+The images are not here and keep the platforms' terms; see the [collection README](streetscapes/README.md#license-and-attribution).

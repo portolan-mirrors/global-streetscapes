@@ -74,7 +74,8 @@ def check(listing_fn=fetch.tree, info_fn=None) -> dict:
 
 def record(src: Path) -> None:
     manifest = json.loads((src / "manifest.json").read_text())
-    up = {"revision": manifest["revision"], "synced": now(),
+    up = {"revision": manifest["revision"], "revision_date": manifest["revision_date"],
+          "synced": now(),
           "files": {p: manifest["files"][p] for p in fetch.wanted()}}
     UPSTREAM.write_text(json.dumps(up, indent=1) + "\n")
     print(f"recorded revision {up['revision']} at {up['synced']}")

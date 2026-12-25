@@ -40,6 +40,17 @@ jobs:
       - name: Bucket matches main
         run: python3 tools/check_sync.py
 
+      # The collection README and AGENTS.md say the KartaView API did not
+      # answer when the mirror was built. If it answers now, that text is stale.
+      - name: KartaView API still silent, as the docs say
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 'https://api.openstreetcam.org/2.0/photo/?id=1' || true)
+          echo "api.openstreetcam.org answered: $code"
+          if [ "$code" != "000" ]; then
+            echo "The KartaView API answers again: update 'Finding the image' in catalog/streetscapes/AGENTS.md and the limitation in tools/make_catalog.py"
+            exit 1
+          fi
+
   report:
     needs: docs
     if: failure()

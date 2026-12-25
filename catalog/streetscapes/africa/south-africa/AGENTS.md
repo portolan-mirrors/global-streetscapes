@@ -15,5 +15,6 @@ FROM read_parquet([
 ])
 GROUP BY ALL
 ORDER BY images DESC;
--- 4 more cities in this group: see catalog.json
+-- 4 more cities in this group. List every item id with:
+-- SELECT id FROM read_parquet('https://data.source.coop/portolan-mirrors/global-streetscapes/streetscapes/items.parquet') WHERE "streetscapes:continent" = 'Africa' AND "streetscapes:country" = 'South Africa'
 ```

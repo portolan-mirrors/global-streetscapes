@@ -169,7 +169,7 @@ def circle_style(sid: str, title: str, description: str, colour) -> dict:
             "id": f"{sid}-points", "type": "circle", "source": gs.TILE_LAYER,
             "source-layer": gs.TILE_LAYER,
             "paint": {"circle-color": colour,
-                      "circle-radius": ["interpolate", ["linear"], ["zoom"], 0, 2, 6, 2.2,
+                      "circle-radius": ["interpolate", ["linear"], ["zoom"], 0, 3.2, 6, 3.2,
                                         10, 2.8, 14, 4.5],
                       "circle-opacity": 0.8}}],
     }
@@ -296,9 +296,11 @@ Grouped by the publisher's `continent`, `country` and `admin_name` (cities688.cs
 """
 
 
-def sub_agents(title: str, files: list[str], up: str) -> str:
+def sub_agents(title: str, files: list[str], up: str, where: str) -> str:
     urls = ",\n  ".join(f"'{gs.PUBLIC}/{gs.COLL}/data/{f}.parquet'" for f in files[:3])
-    more = "" if len(files) <= 3 else f"\n-- {len(files) - 3} more cities in this group: see catalog.json"
+    more = "" if len(files) <= 3 else (
+        f"\n-- {len(files) - 3} more cities in this group. List every item id with:\n"
+        f"-- SELECT id FROM read_parquet('{gs.PUBLIC}/{gs.COLL}/items.parquet') WHERE {where}")
     return f"""# Agent guide: {title}
 
 This catalog only groups city items. Read the [collection agent guide]({up}AGENTS.md) for the columns, joins and quirks before you query.
@@ -383,7 +385,13 @@ def build_tree(parts: dict, synced: str) -> tuple[list[dict], list[tuple[str, st
                 f"is at `{gs.PUBLIC}/{gs.COLL}/data/<item-id>.parquet`.")
         (d / "README.md").write_text(sub_readme(title, f"{gs.COLL}/{rel}/catalog.json", desc,
                                                 entries, hint, synced))
-        (d / "AGENTS.md").write_text(sub_agents(title, sorted(n["files"]), up))
+        p0 = parts[n["files"][0]]
+        sq = lambda v: (v or "").replace("'", "''")  # noqa: E731
+        where = " AND ".join(
+            [f"\"streetscapes:continent\" = '{sq(p0['continent'])}'"]
+            + ([f"\"streetscapes:country\" = '{sq(p0['country'])}'"] if len(key) > 1 else [])
+            + ([f"\"streetscapes:admin_name\" = '{sq(p0['admin_name'])}'"] if len(key) > 2 else []))
+        (d / "AGENTS.md").write_text(sub_agents(title, sorted(n["files"]), up, where))
     tops = sorted([k for k in nodes if len(k) == 1], key=lambda k: nodes[k]["name"])
     return items, [(f"./{k[0]}/catalog.json", group_title("continent", nodes[k]["name"], None))
                    for k in tops]
@@ -518,12 +526,14 @@ def column_groups(cols: list[dict]) -> str:
     return "\n".join(rows)
 
 
-def coll_readme(coll: dict, rep: dict, cols: list[dict]) -> str:
+def coll_readme(coll: dict, rep: dict, cols: list[dict], up_date: str) -> str:
     prof = rep["profiles"]
     src = dict(map(tuple, prof["source"]))
     max_span = max(max(p["bbox"][2] - p["bbox"][0], p["bbox"][3] - p["bbox"][1])
                    for p in rep["partitions"].values())
-    prof_source = f"{src.get('Mapillary', 0):,} of {rep['rows']:,} ({src.get('Mapillary', 0) / rep['rows']:.0%})"
+    years = dict(map(tuple, prof["year"]))
+    since2015 = sum(v for k, v in years.items() if k is not None and int(k) >= 2015) / rep["rows"]
+    src_share = f"{src.get('Mapillary', 0) / rep['rows']:.0%}"
     big = sorted(rep["partitions"].items(), key=lambda kv: -kv[1]["rows"])[:10]
     big_rows = "\n".join(f"| [{p['city']}, {p['country']}]({gs.BROWSER}/{gs.COLL}/"
                          f"{'/'.join(p['group'])}/{i}/{i}.json) | `{i}` | {p['rows']:,} |"
@@ -543,6 +553,8 @@ Global Streetscapes is "a comprehensive dataset of 10 million street-level image
 - **One row is one image.** `uuid` is the publisher's id; `source` and `orig_id` are the platform and its own image id. `sequence_id` and `sequence_index` place the image in its capture sequence.
 - **The images are not here.** The publisher's tables do not contain them, and this mirror does not copy them. Mapillary serves images through its API, which needs an access token; the [download guide]({gs.WIKI_IMAGES}) says: "An access token is required to download data from Mapillary." See [AGENTS.md](AGENTS.md#finding-the-image).
 - **Model outputs are predictions.** `contextual`, `segmentation`, `instances`, `perception` and `places365` columns come from computer-vision models; info.csv says their "Accuracy depends on model performance".
+
+When: the images were captured between {rep['start'][:4]} and {rep['end'][:4]} ({since2015:.0%} of them in 2015 or later), the paper was published in 2024, and this mirror is built from the Hugging Face revision of {up_date} (`{rep['revision'][:7]}`).
 
 Rows by source: {profile_line(prof['source'])}. Rows by continent: {profile_line(prof['continent'])}.
 
@@ -590,7 +602,7 @@ All three styles read [{gs.COLL}.pmtiles]({gs.PUBLIC}/{gs.COLL}/{gs.COLL}.pmtile
 - Each city file covers one small area, not the whole city. The [project page]({gs.PROJECT_PAGE}) says: "In total, we have covered the city centres (2 x 2 km) of 688 cities." In the data, no city spans more than {max_span:.3f} degrees of longitude or latitude (about 2.4 km at the equator, less towards the poles), and the area is not always the downtown: `usa-new-york` lies in Brooklyn. Check an item's bbox, and do not read a city's image count or median as a figure for the whole city or compare raw counts between cities.
 - The publisher's suggested uses: street view imagery "has been used widely by researchers globally in a variety of domains, e.g. for assessing walkability, mapping the amount of greenery at a very high resolution, understanding human perception of cities, tracking changes in urban environments, and assessing parks and other open spaces" (project page). The attributes let you select the images fit for one purpose, such as pedestrian views for walkability.
 - The labels are model predictions. The project page says: "Labels are not 100% correct, and the accuracy of some of them is around 70%", and "Global Streetscapes is an experimental research prototype and largely a proof of concept". Do not treat a single image's label or perception score as ground truth; aggregate, and check the accuracy in the paper's Table 3.
-- Coverage is uneven: {prof_source} of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
+- Coverage is uneven: {src_share} of the images come from Mapillary, and both platforms are crowdsourced, so coverage follows where contributors drove or walked, not a designed sample. The publisher sampled "at least a few cities (always including the capital)" per country (project page), so countries differ in how many cities they have.
 - Not suited to: counting streets, buildings or people in a whole city; measuring change in a city that has few images per year; identifying individuals (the images are not here, and platform terms apply to them).
 
 ## Known limitations
@@ -670,7 +682,7 @@ def main(argv: list[str] | None = None) -> int:
         mirror = {"file:size": old["file:size"], "file:checksum": old["file:checksum"]}
     coll = collection(rep, cols, up, mirror, children)
     dump(cpath, coll)
-    (COLLDIR / "README.md").write_text(coll_readme(coll, rep, cols))
+    (COLLDIR / "README.md").write_text(coll_readme(coll, rep, cols, up["revision_date"]))
 
     root = {
         "type": "Catalog", "stac_version": STAC, "stac_extensions": [PORTOLAN],
